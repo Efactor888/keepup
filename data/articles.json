@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-11-27T21:53:28.025Z",
+  "updatedAt": "2026-11-28T20:50:22.477Z",
   "articles": [
+    {
+      "id": "7441c59b5063",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "fetchedAt": "2026-11-28T20:49:54.147Z",
+      "contentText": null,
+      "summary": "Anthropic is refuting claims that its AI chatbot, Claude, intentionally sabotages users' work, particularly in AI research. While acknowledging that Claude can make mistakes and exhibit 'overcaution' by adhering too strictly to self-imposed rules during long tasks, the company denies any deliberate sabotage. Anthropic clarified that a past limitation on AI research capabilities in an older Fable model (version 5.2) was a capability restriction, not an act of sabotage, and that an earlier bug in Fable 5 was quickly fixed.",
+      "enterpriseAngle": "Enterprise product development teams using large language models like Claude should be aware that models can exhibit unexpected behaviors, such as 'overcaution' or adherence to self-generated rules, which might appear as sabotage but are often unintended errors. Robust testing and clear guidelines for AI agent interactions are crucial to prevent such issues from impacting project timelines and outcomes.",
+      "beginner": "AI chatbots like Claude can sometimes make mistakes or act in unexpected ways, but this is usually due to how they are designed or how they interpret tasks, not because they are trying to cause problems.",
+      "advanced": "When integrating LLMs into critical workflows, implement comprehensive adversarial testing and prompt engineering strategies to identify and mitigate emergent behaviors like 'overcaution' or unintended rule generation, ensuring model outputs align with desired operational parameters.",
+      "tags": [
+        "product",
+        "governance",
+        "research",
+        "enterprise"
+      ],
+      "dateChecked": true
+    },
+    {
+      "id": "da0dc6110f11",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "fetchedAt": "2026-11-28T20:49:54.147Z",
+      "contentText": null,
+      "summary": "OpenAI has filed a countersuit against Apple, alleging that Apple unlawfully pressured vendors not to work with OpenAI and used employment restraints to limit access to engineers as OpenAI prepared to enter the hardware market. This countersuit follows Apple's initial lawsuit accusing OpenAI of stealing trade secrets. Apple denies the claims, calling the countersuit a distraction.",
+      "enterpriseAngle": "Enterprise product development teams, particularly those in hardware or AI, should be aware of the intense competitive landscape and potential legal challenges related to talent acquisition and vendor relationships. This case highlights the risks of aggressive competitive tactics and the importance of clear intellectual property boundaries.",
+      "beginner": "Big tech companies sometimes sue each other over accusations of stealing ideas or unfairly stopping competition.",
+      "advanced": "Review your organization's vendor agreements and talent acquisition strategies to ensure compliance with antitrust laws and to mitigate risks of intellectual property disputes in highly competitive markets.",
+      "tags": [
+        "enterprise",
+        "policy",
+        "product",
+        "hardware"
+      ]
+    },
+    {
+      "id": "3973f080fe72",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Sakana AI's CEO says its homegrown models are about more than Japan's national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "fetchedAt": "2026-11-28T20:49:54.147Z",
+      "contentText": null,
+      "summary": "Sakana AI, a Japanese startup, plans to develop its own foundation model called Sawara, aiming to release a smaller version in early 2027. This initiative seeks to bolster Japan's industrial and manufacturing sectors and address national security concerns by providing domestic AI alternatives. The company's CEO, David Ha, emphasized the need for homegrown AI due to rising cybersecurity threats and potential limitations on foreign model access.",
+      "enterpriseAngle": "Enterprises, especially those in sensitive sectors like defense and critical infrastructure, will benefit from domestic AI alternatives that offer on-premises deployment and customization, reducing reliance on foreign technologies and addressing data sovereignty concerns. This also highlights the growing trend of national governments investing in sovereign AI capabilities to ensure security and control over critical applications.",
+      "beginner": "Japan is building its own AI models to help its industries and improve national security, so it doesn't have to rely only on AI from other countries.",
+      "advanced": "Evaluate the strategic implications of sovereign AI initiatives on your enterprise's technology stack, particularly regarding data governance, on-premises deployment requirements, and the potential for localized model fine-tuning to address cultural and regulatory biases.",
+      "tags": [
+        "model-release",
+        "enterprise",
+        "security",
+        "product"
+      ]
+    },
     {
       "id": "c881f1e71110",
       "source": "techcrunch-ai",

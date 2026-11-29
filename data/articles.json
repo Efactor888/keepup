@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-11-29T01:56:27.758Z",
+  "updatedAt": "2026-11-29T21:13:24.556Z",
   "articles": [
+    {
+      "id": "bd47087ce50d",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "fetchedAt": "2026-11-29T21:13:15.235Z",
+      "contentText": null,
+      "summary": "Rocket, an Indian AI startup specializing in \"vibe-coding\" tools, is shutting down by the end of December. The company cited the cancellation of a funding round due to a serious medical condition suffered by co-founder and CEO Vishal Virani as the primary reason. Users have been advised to download their data before the shutdown date of December 31.",
+      "enterpriseAngle": "The shutdown of Rocket highlights the significant risks and dependencies associated with key personnel in startups, where the health of a founder can directly impact funding and operational continuity. Enterprise product development teams should consider the stability and long-term viability of third-party AI tools and platforms, especially those from early-stage startups, when integrating them into their workflows.",
+      "beginner": "An AI startup called Rocket is closing because its CEO got sick, causing investors to pull out of a funding deal.",
+      "advanced": "When evaluating AI tool vendors, conduct thorough due diligence beyond initial funding announcements, scrutinizing financial health, leadership stability, and contingency plans for critical personnel to mitigate supply chain risks.",
+      "tags": [
+        "enterprise",
+        "funding",
+        "product"
+      ]
+    },
     {
       "id": "7441c59b5063",
       "source": "techcrunch-ai",

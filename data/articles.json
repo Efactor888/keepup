@@ -1,6 +1,245 @@
 {
-  "updatedAt": "2026-12-01T03:45:27.571Z",
+  "updatedAt": "2026-12-02T11:44:15.829Z",
   "articles": [
+    {
+      "id": "44a487b00a16",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-01T23:45:58.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "Nvidia CEO Jensen Huang faced intense scrutiny after admitting to extramarital affairs, including one with an executive at an infrastructure firm suspected of being a Chinese spy. The controversy involved allegations of export-controlled chips ending up in unauthorized data centers, leading to Huang's brief departure and subsequent reinstatement following political intervention. Huang has since defended his chip-sales strategy and denied national security violations during congressional testimony.",
+      "enterpriseAngle": "Enterprises relying on critical hardware vendors must monitor supply chain compliance and geopolitical risks, especially as tighter export controls and compliance mandates reshape procurement. Organizations should review their vendor risk management strategies and internal governance controls in light of heightened regulatory scrutiny.",
+      "beginner": "Nvidia's CEO recently faced a major political and personal controversy involving chip-export regulations and foreign security concerns before returning to his role.",
+      "advanced": "Audit hardware deployment pathways and enforce stricter monitoring protocols for neocloud customers, leveraging telemetry solutions like Fleet Intelligence to mitigate compliance and export-control risks.",
+      "tags": [
+        "security",
+        "enterprise",
+        "policy",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "a732dcd96343",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "publishedAt": "2026-12-01T23:25:16.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "Anthropic has launched a dedicated Claude app for the Apple Watch, enabling users to interact with the chatbot using voice commands. The app is available across all plans, including the free tier, and supports customizing voice, model speed, and language settings. It also integrates with device features like reminders, location, and calendar, which users can manage through watch settings.",
+      "enterpriseAngle": "This launch highlights the ongoing shift toward ambient, voice-driven enterprise workflows, making powerful AI tools accessible directly from wrist-worn wearables. Product teams must increasingly design mobile and wearable integrations that handle context-aware permissions securely.",
+      "beginner": "You can now use Anthropic's Claude chatbot directly from your Apple Watch using your voice.",
+      "advanced": "Ensure mobile device management and privacy policies account for wearable applications requesting granular access to user calendars, locations, and reminders.",
+      "tags": [
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "9243b7c2dcaa",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+      "publishedAt": "2026-12-01T21:31:12.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "SpaceX is developing orbital data center satellites and has partnered with Nvidia to introduce the Kyber Galaxy space-configured computer system. Nvidia plans to make the system available in 2027, with SpaceX aiming to launch its first data centers in the third quarter of next year. Additionally, SpaceX plans to build a terrestrial data center in Texas to train AI models and test hardware before launch.",
+      "enterpriseAngle": "Organizations relying on massive compute scaling must account for the logistical, thermal, and regulatory hurdles of deploying specialized hardware like space-based GPUs.",
+      "beginner": "SpaceX and Nvidia are partnering to build specialized computer systems designed to operate inside satellites in outer space.",
+      "advanced": "Architect your AI training pipelines to account for space-optimized hardware constraints, including radiation shielding, fault tolerance, and tight power budgets around 220kW per rack.",
+      "tags": [
+        "infrastructure",
+        "hardware",
+        "partnership",
+        "product"
+      ]
+    },
+    {
+      "id": "94a93f551a86",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "publishedAt": "2026-12-01T21:21:29.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "Bankrupt chatbot company Character.AI is auctioning off data from 21 million accounts, including user conversations, IP addresses, and mental health crisis details, for $10 million to an anonymous bidder. Numerous state attorneys general have objected to the sale, citing concerns that user privacy protections and policies will not be honored by the buyer. This bankruptcy proceeding highlights significant vulnerabilities regarding how sensitive personal data is handled when AI companies fail.",
+      "enterpriseAngle": "This situation underscores severe enterprise compliance and trust risks regarding what happens to sensitive user data and proprietary interactions if an AI vendor goes bankrupt. Security and product teams must evaluate third-party data governance, long-term privacy commitments, and the legal exposures tied to user data retention.",
+      "beginner": "When a bankrupt AI company sells its user data, private conversations and personal details can end up in the hands of unknown buyers, raising serious privacy concerns.",
+      "advanced": "Review your enterprise data retention agreements and vendor bankruptcy clauses to ensure strict data destruction protocols are enforceable if a third-party AI provider collapses.",
+      "tags": [
+        "enterprise",
+        "policy"
+      ]
+    },
+    {
+      "id": "c6155b2c0e21",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "There's a lot of open-source robotics data all of a sudden",
+      "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "publishedAt": "2026-12-01T20:50:04.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "According to Hugging Face's semi-annual State of Open Source report, robotics data has become the second most popular form of dataset on the platform, surpassed only by text generation. Thousands of developers are recording robot telemetry and sharing it online to train physical AI models. This influx of open-source data supports the path toward robot autonomy as more individuals and projects train physical AI systems.",
+      "enterpriseAngle": "Organizations developing physical AI systems can leverage this growing pool of community-shared robotics telemetry to accelerate model training and path-to-autonomy efforts. Product teams should monitor these open-source resources to evaluate integration opportunities for autonomous hardware.",
+      "beginner": "Robotics data has suddenly become one of the most popular types of datasets shared online, making it much easier for people to train physical AI models.",
+      "advanced": "Utilize the surge in open-source robot telemetry datasets on Hugging Face to bootstrap and fine-tune physical AI and autonomous hardware models.",
+      "tags": [
+        "research",
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "72b12d5a9fa4",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "publishedAt": "2026-12-01T20:16:23.000Z",
+      "fetchedAt": "2026-12-02T11:41:43.905Z",
+      "contentText": null,
+      "summary": "SpaceX plans to power its new Starmind AI training data center in Texas using Bloom fuel cells alongside traditional gas turbines. To bypass stringent federal air pollution permitting rules, SpaceX argues that the adjacent fuel cell and turbine projects are economically distinct, keeping their combined emissions just under the regulatory threshold of 250 tons. The final decision rests with the Texas Department of Environmental Quality.",
+      "enterpriseAngle": "Organizations building massive AI infrastructure must carefully evaluate how energy sourcing, environmental permitting, and co-located power systems impact project timelines and regulatory compliance.",
+      "beginner": "SpaceX is building a massive data center powered by thousands of fuel cells and gas turbines, but it is facing questions over how it plans to handle environmental pollution rules.",
+      "advanced": "Infrastructure teams deploying gigawatt-scale AI data centers must account for complex stationary-source aggregation rules under federal clean air statutes when co-locating fuel cells and natural gas turbines on contiguous properties.",
+      "tags": [
+        "infrastructure",
+        "product"
+      ]
+    },
+    {
+      "id": "0a209611f4bf",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "publishedAt": "2026-12-01T17:00:00.000Z",
+      "fetchedAt": "2026-12-02T11:41:42.502Z",
+      "contentText": null,
+      "summary": "Google DeepMind has introduced CellGemma, an open foundation model designed to predict how human cells respond to treatments like candidate drugs and genetic changes. Built on the Gemma 4 E4B architecture, the lightweight model allows researchers to run virtual screenings locally on a single workstation GPU rather than relying on expensive cloud infrastructure. In lab testing with academic partners, CellGemma helped identify candidate drugs that successfully sensitized resistant tumor cells to CAR T immunotherapy.",
+      "enterpriseAngle": "Product development teams in life sciences and biotech can leverage lightweight, open foundation models like CellGemma locally on workstation hardware to drastically accelerate virtual drug screening and target prioritization without heavy cloud compute costs.",
+      "beginner": "Google DeepMind has released a lightweight AI model called CellGemma that helps scientists virtually simulate how human cells react to different cancer treatments.",
+      "advanced": "Utilizing a dedicated whole-gene vocabulary and conditioning on molecular structures and protein networks, CellGemma isolates true treatment-driven gene expression shifts across diverse biological interventions on standard workstation hardware.",
+      "tags": [
+        "model-release",
+        "research",
+        "science",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "574d73863e27",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "publishedAt": "2026-12-01T16:30:00.000Z",
+      "fetchedAt": "2026-12-02T11:41:42.138Z",
+      "contentText": null,
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and deploy AI applications using Amazon Bedrock. The collaboration includes new specialized cyber models for red teaming and vulnerability testing, availability of ChatGPT Enterprise on the AWS Marketplace, and joint engineering support. Additionally, OpenAI is offering up to $25 million in credits for eligible AWS customers in essential services industries.",
+      "enterpriseAngle": "Enterprises can now leverage specialized OpenAI cyber models and joint forward-deployed engineering teams directly within AWS to accelerate secure AI deployments and streamline vulnerability remediation. This integration allows organizations to automate routine security discovery while keeping human operators in control of final code changes.",
+      "beginner": "OpenAI and Amazon Web Services are teaming up to give businesses easier access to advanced AI tools and cybersecurity defenders directly through the cloud.",
+      "advanced": "Integrate AWS Continuum vulnerability data with OpenAI Daybreak models on Amazon Bedrock to contextualize exploitability via network paths and access permissions, then use Codex to generate, test, and merge targeted patches.",
+      "tags": [
+        "enterprise",
+        "partnership",
+        "security",
+        "product"
+      ]
+    },
+    {
+      "id": "22a8b089e671",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Building the next cognitive network",
+      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "publishedAt": "2026-12-01T15:00:00.000Z",
+      "fetchedAt": "2026-12-02T11:41:44.054Z",
+      "contentText": null,
+      "summary": "Classical binary computing has long served as the precise foundation for modern digital technology. However, today's advanced workloads like agentic AI, robotics, and molecular simulations require handling ambiguous and probabilistic data instead of rigid rule-based logic.",
+      "enterpriseAngle": "Organizations developing modern probabilistic workloads must look beyond traditional binary architectures to efficiently handle the continuous and approximate nature of advanced AI and simulation systems.",
+      "beginner": "Traditional computers use strict rules, but modern AI and robotics require systems that can handle approximation and uncertainty.",
+      "advanced": "Architect your systems to accommodate probabilistic and continuous data flows required by agentic AI and molecular simulations rather than relying solely on deterministic binary compute.",
+      "tags": [
+        "infrastructure",
+        "research"
+      ]
+    },
+    {
+      "id": "87b7d18bd665",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "fetchedAt": "2026-12-02T11:41:44.054Z",
+      "contentText": null,
+      "summary": "An AI agent can successfully compile a customer briefing by searching through internal files, CRM systems, and emails. However, organizations often struggle to track which specific files, applications, or permissions the agent accessed during the process.",
+      "enterpriseAngle": "Organizations deploying autonomous agents must establish rigorous monitoring and access controls to maintain visibility into how AI tools interact with sensitive internal systems and data.",
+      "beginner": "AI assistants can easily gather information for you, but it is often hard to trace exactly where they found it or what permissions they used.",
+      "advanced": "Implement strict identity and access management auditing for autonomous agent workflows to ensure end-to-end provenance over internal file and API interactions.",
+      "tags": [
+        "security",
+        "agents",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "0225cf326dec",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "publishedAt": "2026-12-01T12:00:00.000Z",
+      "fetchedAt": "2026-12-02T11:41:44.054Z",
+      "contentText": null,
+      "summary": "Enterprise networks are experiencing severe strain as companies rush to deploy artificial intelligence. Specifically, agentic AI is adding to this load by generating an estimated 450% more network traffic than the same tasks completed by human workers.",
+      "enterpriseAngle": "Enterprise IT and infrastructure teams must rapidly modernize their networks to handle the massive surge in bandwidth demand caused by autonomous AI agents.",
+      "beginner": "Using AI agents creates significantly more network traffic than human workers, putting a heavy load on company computer networks.",
+      "advanced": "Architect network infrastructure to dynamically scale for autonomous agent workloads that demand up to 4.5 times more bandwidth than traditional human operations.",
+      "tags": [
+        "enterprise",
+        "infrastructure",
+        "agents"
+      ]
+    },
+    {
+      "id": "ab55ebcb78ed",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "publishedAt": "2026-12-01T10:25:16.000Z",
+      "fetchedAt": "2026-12-02T11:41:44.054Z",
+      "contentText": null,
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against quantum computer attacks. This follows days of speculation among AI and security researchers about a major encryption breakthrough.",
+      "enterpriseAngle": "Security teams should monitor these cryptographic advancements as they evaluate future readiness and data protection strategies against quantum computing threats.",
+      "beginner": "Anthropic has made a significant advancement in cryptography that helps protect data against future quantum computer attacks.",
+      "advanced": "Review the specific cryptographic primitives and assumptions released by Anthropic to assess their resilience against post-quantum threat models.",
+      "tags": [
+        "security",
+        "research"
+      ]
+    },
     {
       "id": "5e96a7c73730",
       "source": "techcrunch-ai",
@@ -42052,28 +42291,6 @@
         "governance",
         "enterprise"
       ]
-    },
-    {
-      "id": "e800397589b4",
-      "source": "anthropic",
-      "sourceName": "Anthropic",
-      "tier": "realtime",
-      "title": "Introducing Claude for Nonprofits",
-      "url": "https://www.anthropic.com/news/claude-for-nonprofits",
-      "publishedAt": "2025-12-02",
-      "fetchedAt": "2026-08-03T22:12:45.341Z",
-      "contentText": null,
-      "summary": "Anthropic has launched \"Claude for Nonprofits\" in partnership with GivingTuesday, offering discounted access to Claude's AI models (Opus 4.6, Sonnet 4.5, Haiku 4.5), new connectors to nonprofit-specific tools like Benevity, Blackbaud, and Candid, and a free AI Fluency for Nonprofits course. This initiative aims to help nonprofits maximize their impact by integrating AI into their workflows, with existing partners like the Epilepsy Foundation and International Rescue Committee already seeing significant benefits.",
-      "enterpriseAngle": "Enterprise and product development teams can learn from Anthropic's strategy of tailoring AI solutions, including pricing, integrations, and training, to specific industry verticals like nonprofits, demonstrating a path for broader market adoption and impact. The focus on fitting into existing workflows and upholding privacy highlights key considerations for enterprise AI deployment.",
-      "beginner": "Anthropic is making its AI tools more affordable and easier to use for organizations that help people, offering special discounts, connections to tools they already use, and free training.",
-      "advanced": "Leverage Anthropic's vertical-specific strategy by developing tailored AI solutions, including custom connectors and specialized training modules, to drive deeper integration and value within target enterprise sectors.",
-      "tags": [
-        "enterprise",
-        "partnership",
-        "product",
-        "workforce"
-      ],
-      "dateChecked": true
     }
   ]
 }

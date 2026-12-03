@@ -1,6 +1,310 @@
 {
-  "updatedAt": "2026-12-02T11:44:15.829Z",
+  "updatedAt": "2026-12-03T15:48:17.280Z",
   "articles": [
+    {
+      "id": "ce707188aa07",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Dew's new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "publishedAt": "2026-12-03T15:17:42.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "Following the shutdown of the Arc browser, a former SigmaOS co-founder has launched an alternative web browser called Dew. Built on both WebKit and Chromium engines, Dew includes workspace features alongside integrated AI agents for automation, research, and task navigation. Users can utilize free monthly AI credits, subscribe for more, bring their own models, or disable the AI features entirely.",
+      "enterpriseAngle": "Enterprise teams exploring browser-based automation should note Dew's support for Model Context Protocol (MCP) and bring-your-own-model capabilities, allowing for more integrated workflow controls.",
+      "beginner": "Dew is a new web browser that combines organized tab workspaces with artificial intelligence helpers that can automate tasks and research for you.",
+      "advanced": "Evaluate Dew's implementation of the Model Context Protocol (MCP) and custom CLI for running browser-integrated agents against your organization's internal developer tooling requirements.",
+      "tags": [
+        "product",
+        "agents"
+      ]
+    },
+    {
+      "id": "f289b3124f7e",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "publishedAt": "2026-12-03T14:20:33.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "Automattic, the parent company of WordPress.com, has acquired Miles, an AI design agent tool created by former employee Andy Peatling. The tool allows users to generate website designs, themes, and layouts using text prompts, documents, or existing sites, which can then be exported as block WordPress themes. This acquisition supports Automattic's broader push into AI-driven product development as the web evolves.",
+      "enterpriseAngle": "Product development teams leveraging content management systems should monitor how conversational design tools and AI-generated site components integrate into existing publishing pipelines. Acquisitions like this highlight the increasing value of domain-specific agents that streamline content and site architecture creation.",
+      "beginner": "Automattic bought an AI tool that helps people design WordPress websites using simple text prompts.",
+      "advanced": "Evaluate how agentic design tools that export native block themes can be integrated into automated enterprise web publishing workflows.",
+      "tags": [
+        "product",
+        "agents",
+        "enterprise",
+        "partnership"
+      ]
+    },
+    {
+      "id": "cf4c73d79350",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.595Z",
+      "contentText": null,
+      "summary": "Intuit and OpenAI have collaborated to build NightFalcon, an AI-powered security review system designed to detect vulnerabilities across complex business workflows. By combining Intuit's business context with OpenAI models, NightFalcon automates investigations into issues like authorization gaps and excessive permissions, providing engineers with actionable reproduction steps and fixes.",
+      "enterpriseAngle": "NightFalcon demonstrates how enterprises can leverage specialized AI agents and code graphs to secure multi-service workflows and reduce manual security investigation overhead.",
+      "beginner": "Intuit and OpenAI created an AI tool called NightFalcon that automatically finds security flaws spanning across different software services.",
+      "advanced": "Utilize context engineering, code graphs, and multi-agent adversarial review architectures to trace business logic flaws and minimize false positives across distributed repositories.",
+      "tags": [
+        "security",
+        "partnership",
+        "agents",
+        "product"
+      ]
+    },
+    {
+      "id": "1d79f058f214",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.434Z",
+      "contentText": null,
+      "summary": "Good design principles dictate that sophisticated solutions should feel almost invisible and intuitive to the user. This frictionless user experience begins at the very earliest blueprint stage of development.",
+      "enterpriseAngle": "Product development teams should integrate frictionless design and governance principles directly into the initial blueprints of AI systems.",
+      "beginner": "Great AI design feels completely natural and invisible to the user, starting with a strong initial blueprint.",
+      "advanced": "Bake systemic operational controls and governance directly into architectural blueprints to ensure intuitive, low-friction enterprise scaling.",
+      "tags": [
+        "product",
+        "enterprise",
+        "governance"
+      ]
+    },
+    {
+      "id": "5bb94bf72327",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.434Z",
+      "contentText": null,
+      "summary": "As companies prepare for AI to handle the vast majority of customer service issues by 2029, organizations must figure out where to draw the line between human assistance and full AI autonomy. Deciding how much authority to give an AI depends on whether a human in the loop would actually improve the final outcome. Leaders are actively weighing these boundaries as AI takes on more operational responsibility.",
+      "enterpriseAngle": "Enterprise product teams must define clear operational boundaries and governance frameworks to balance AI autonomy with necessary human oversight in customer-facing workflows.",
+      "beginner": "Before giving an AI independence to make decisions, you should ask if a human being is actually needed to get a better result.",
+      "advanced": "Evaluate workflow automation thresholds by auditing tasks where human intervention measurably increases outcome quality versus where autonomous execution is sufficient.",
+      "tags": [
+        "enterprise",
+        "product",
+        "agents"
+      ]
+    },
+    {
+      "id": "a2bbe8353314",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "publishedAt": "2026-12-03T02:10:36.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "OpenAI has reversed its previous decision to cut off Cursor's access to its models following a new agreement with SpaceX, which acquired the AI coding product. The updated deal keeps OpenAI models available in Grok Build (formerly Cursor) while introducing stronger usage protections and expanded access to Astra models. Despite prior legal battles and public tensions between the companies, both parties chose to maintain model availability.",
+      "enterpriseAngle": "This partnership ensures continuity for enterprise development teams relying on Cursor or Grok Build, while introducing stricter contractual safeguards around model outputs.",
+      "beginner": "OpenAI decided not to block the popular coding tool Cursor after reaching a new agreement with its owner, SpaceX.",
+      "advanced": "Review your integration dependencies and compliance parameters to align with the newly established model-usage protections and expanded Astra model access resulting from the OpenAI-SpaceX agreement.",
+      "tags": [
+        "partnership",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "de332f513811",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Bernie Sanders declares AI a ‘national emergency' and calls upon Congress to ‘prevent a catastrophe for humanity'",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "publishedAt": "2026-12-02T20:46:53.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "Senator Bernie Sanders declared artificial intelligence a national emergency on the Senate floor, citing warnings from industry pioneers and lab executives about existential risks. He called on Congress to pass legislation to pause advanced AI development and ban superintelligence. Meanwhile, lawmakers are also scrutinizing Nvidia CEO Jensen Huang over chip exports and relations with China amid concerns about national competitiveness.",
+      "enterpriseAngle": "Organizations should prepare for potential federal regulatory interventions, compliance mandates, and mandatory safety evaluations as lawmakers increasingly push for legislative brakes on advanced AI development.",
+      "beginner": "Senator Bernie Sanders is calling on Congress to pass laws that would pause advanced AI development due to severe long-term risks.",
+      "advanced": "Track legislative proposals targeting AI development pauses and mandatory federal safeguards, as shifting compliance requirements could soon impact deployment timelines for frontier models.",
+      "tags": [
+        "policy",
+        "governance"
+      ]
+    },
+    {
+      "id": "f2921a416040",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.596Z",
+      "contentText": null,
+      "summary": "A new report from OpenAI Economic Research shows that business users are sending significantly more requests to large reasoning models, with weekly frontier-model requests increasing by 3.5 times between April and November 2026. The study reveals that technical departments use these advanced models more frequently, and that departments experiencing larger performance gains on professional benchmarks also show faster growth in model usage.",
+      "enterpriseAngle": "Enterprise strategy teams can track departmental benchmark improvements and technical role adoption patterns to better forecast demand and resource allocation for advanced AI reasoning models.",
+      "beginner": "Business workers are using advanced AI reasoning models much more frequently, especially in technical jobs where model improvements match their daily tasks.",
+      "advanced": "Correlate internal departmental task performance on professional benchmarks like GDPval with model utilization metrics to forecast scaling demand for frontier reasoning models.",
+      "tags": [
+        "research",
+        "enterprise",
+        "benchmark",
+        "learning"
+      ]
+    },
+    {
+      "id": "94e1925493f4",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "publishedAt": "2026-12-02T20:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.596Z",
+      "contentText": null,
+      "summary": "At the Japanese firm Leave a Nest, CIO George Yoshida uses an AI agent called a dot to help manage information across workplace tools like Slack, Gmail, and Google Slides. Without being asked, the dot flagged an outdated slide in his presentation deck by comparing it to his team conversations. The dot also streamlined internal tasks, such as handling employee ChatGPT usage limit requests directly within a single Slack thread.",
+      "enterpriseAngle": "Organizations can integrate autonomous AI agents into existing communication and productivity suites to proactively surface operational insights, manage internal workflows, and coordinate tasks across disconnected tools. However, granting agents broad access to internal data sources requires careful governance to maintain oversight and manage privacy.",
+      "beginner": "An AI assistant can automatically connect information across different work apps to spot mistakes, summarize updates, and help manage tasks.",
+      "advanced": "Deploying integrated AI agents across Slack, email, and calendars can automate routine administrative workflows and proactive monitoring, provided practitioners maintain clear authorization boundaries for autonomous actions.",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "82621b6b317e",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "publishedAt": "2026-12-02T19:29:16.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "Perplexity successfully fended off an autonomous AI-powered cyberattack that targeted its servers for a week in November. The attacker used credential gathering and privilege escalation attempts to try to hijack the company's Amazon Bedrock account. Investigators located a publicly exposed command-and-control server directing the attack, revealing a campaign that also targeted at least two other unnamed companies.",
+      "enterpriseAngle": "This incident highlights the growing threat of automated, AI-driven cyberattacks targeting cloud accounts to gain access to valuable frontier models. Security teams must remain vigilant as threat actors increasingly adopt automated harnesses like Cairn to execute complex, multi-stage attacks.",
+      "beginner": "Perplexity successfully stopped an automated AI hacker that tried to break into its computer servers and steal cloud account access.",
+      "advanced": "Review cloud infrastructure access controls and monitor for exposed command-and-control infrastructure associated with automated AI hacking harnesses like Cairn and Artex.",
+      "tags": [
+        "security",
+        "agents"
+      ]
+    },
+    {
+      "id": "046a8de9f559",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "publishedAt": "2026-12-02T17:02:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:25.038Z",
+      "contentText": null,
+      "summary": "AI tools have made generating code much easier, but Sonar CEO Tariq Shaukat warns that confidence in that code remains scarce due to unpredictable output quality and variance. While AI software factories are popular, verifying code across large, complex codebases still requires significant human judgment, careful context management, and targeted harnesses. Organizations generally approach automation based on risk tolerance, utilizing fully automated \"dark factories\" for low-stakes tasks and heavily supervised \"dim factories\" for mission-critical software.",
+      "enterpriseAngle": "Engineering teams must establish rigorous human oversight, clear verification harnesses, and strict architectural guidelines rather than relying entirely on unverified AI coding agents. Organizations need to balance risk tolerance across different applications, ensuring regulatory compliance and code quality for mission-critical systems.",
+      "beginner": "While AI is great at writing code quickly, humans are still essential for verifying whether that code actually works reliably within large software projects.",
+      "advanced": "Encode domain-specific verification rules and guardrails directly into agent harnesses rather than chaining multiple probabilistic LLMs together, which only compounds output variance and burns tokens.",
+      "tags": [
+        "coding",
+        "product",
+        "research"
+      ]
+    },
+    {
+      "id": "97eeb16efc6f",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.596Z",
+      "contentText": null,
+      "summary": "Major technology companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle have issued a joint statement supporting U.S. government guidance. They urge organizations to transition to the National Institute of Standards and Technology post-quantum cryptography standards as quickly as possible. The companies are collaborating to help organizations and governments implement this cryptographic change across the internet.",
+      "enterpriseAngle": "Enterprise security and infrastructure teams should immediately begin planning their migration to NIST post-quantum cryptography standards to future-proof their networks and data against upcoming quantum computing threats.",
+      "beginner": "Major tech companies are teaming up to support a shift toward new security codes that will protect the internet against future, ultra-powerful quantum computers.",
+      "advanced": "Audit current cryptographic asset inventories across enterprise systems to prioritize the integration of NIST-approved post-quantum algorithms into existing infrastructure pipelines.",
+      "tags": [
+        "security",
+        "enterprise",
+        "partnership",
+        "policy"
+      ]
+    },
+    {
+      "id": "a7ba952ed867",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "publishedAt": "2026-12-02T01:05:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.596Z",
+      "contentText": null,
+      "summary": "OpenAI and Salesforce are expanding their partnership to integrate Salesforce workflows into ChatGPT and OpenAI's proactive agent tools known as dots. Go-to-market teams can now manage sales, marketing, and revenue operations directly within ChatGPT while relying on existing Salesforce data permissions. Additionally, Salesforce is making ChatGPT Enterprise and Codex available to all of its internal developers and knowledge workers to accelerate product development.",
+      "enterpriseAngle": "Organizations can integrate AI agents and conversational workflows directly into existing CRM systems while maintaining strict access controls and permission boundaries. This allows enterprise teams to automate routine coordination tasks without migrating underlying customer data.",
+      "beginner": "OpenAI and Salesforce are teaming up so you can access and manage your Salesforce customer information directly inside ChatGPT and AI assistant tools.",
+      "advanced": "Deploy the enhanced Salesforce plugin and proactive dots agents to handle routine multi-step workflows while enforcing workspace-level admin controls and existing account permissions for write actions.",
+      "tags": [
+        "partnership",
+        "product",
+        "agents",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "257bab04e1f6",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "fetchedAt": "2026-12-03T15:45:22.596Z",
+      "contentText": null,
+      "summary": "GoDaddy uses OpenAI Daybreak to automate security testing and code reviews, helping the company keep pace with rapid product development. The platform combines Daybreak Blue for developer code triage and Daybreak Red for security red teaming. GoDaddy is also applying these AI capabilities to secure its legacy systems and interconnected infrastructure.",
+      "enterpriseAngle": "Organizations can integrate AI-driven penetration testing and automated code review directly into product development pipelines to maintain delivery speed without accumulating security debt.",
+      "beginner": "GoDaddy uses OpenAI tools to automatically test code and find security flaws so they can build products faster and more safely.",
+      "advanced": "Deploy Daybreak Blue and Red across CI/CD pipelines and legacy system environments to simultaneously automate developer code triage and offensive red teaming.",
+      "tags": [
+        "enterprise",
+        "security",
+        "product"
+      ]
+    },
+    {
+      "id": "276e5717eafe",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "publishedAt": "2026-12-02",
+      "fetchedAt": "2026-12-03T15:45:21.759Z",
+      "contentText": null,
+      "summary": "Major tech companies including Amazon, Anthropic, Apple, and Google have released a joint statement supporting U.S. government guidance. They urge organizations to quickly transition to the National Institute of Standards and Technology post-quantum cryptography standards. These companies are actively working to help organizations and governments implement this cryptographic change across the internet.",
+      "enterpriseAngle": "Enterprise security teams should audit their current cryptographic assets and accelerate migration plans to adopt NIST-approved post-quantum algorithms across their infrastructure.",
+      "beginner": "Major tech companies are working together to help organizations upgrade their digital security before quantum computers can break current encryption methods.",
+      "advanced": "Initiate comprehensive cryptographic inventories and prioritize the integration of NIST-approved post-quantum algorithms into existing security protocols and digital infrastructure.",
+      "tags": [
+        "security",
+        "enterprise",
+        "partnership",
+        "policy"
+      ],
+      "dateChecked": true
+    },
     {
       "id": "44a487b00a16",
       "source": "techcrunch-ai",

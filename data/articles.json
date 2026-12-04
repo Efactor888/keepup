@@ -1,6 +1,165 @@
 {
-  "updatedAt": "2026-12-03T15:48:17.280Z",
+  "updatedAt": "2026-12-04T10:38:23.291Z",
   "articles": [
+    {
+      "id": "98d7e4733e76",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "publishedAt": "2026-12-04T00:35:52.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy. Megaspeed is under federal investigation for suspected AI chip diversion to China. The hearing with the Senate Banking, Housing and Urban Affairs Committee centered on whether Nvidia chips were diverted to China through smuggling, third-country intermediaries, or remote computing arrangements. Senators from both parties also scrutinized Huang’s relationship with President Donald Trump and the credibility of his testimony, pressing the executive on what Nvidia knew, when it knew it, and whether its controls were adequate. This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 12 hours. Chip smuggling Under questioning, Huang acknowledged that chip smuggling to China occurs , but he disputed that Nvidia knowingly sold to customers it believed would divert chips. He explained numerous times how complicated the chip ecosystem is and how difficult it has been for Nvidia to track chips to their final end user, repeatedly saying he’d welcome working with the U.S. government on the matter. Senators questioned Huang on whether Nvidia had done enough to vet downstream customers. He added that Nvidia’s own investigations into Megaspeed did not substantiate chip diversion, but that the company was still investigating recent reports about Megaspeed and its affiliates. A recent Bloomberg report found that powerful Nvidia Blackwell chips had been discovered inside a Chinese facility linked to Megaspeed. Huang also provided more details into why Megaspeed made it onto Nvidia’s no-sell list in June 2025, though he couldn’t say whether or when the company had thought to alert the Commerce Department to this news. “At some point … we got the impression [Megaspeed] did not want us to look at some of the boxes for whatever reason,” Huang said, explaining that Megaspeed receives computers made with Nvidia chips, which sometimes sit in boxes waiting to be deployed. “When Tim Teter learned about that, he put them on a no-ship list,” he added naming his company's head lawyer. Huang said that Nvidia would strengthen controls, pointing to new compliance and intelligence roles at the company, a board oversight committee, enhanced physical and cybersecurity measures, and its new Fleet Intelligence technology to track chips. “You don’t have credibility here” Huang’s credibility and previous public statements were repeatedly put under the microscope. The hearing exposed a gap between the firm yes-or-no answers senators repeatedly demanded and a chorus of “I don’t recall” responses from the CEO. In scathing remarks to Huang, Senator Pete Ricketts (R-NE) summed up the gap between the facts and the executive’s words. Ricketts called him out for denying the existence of chip smuggling when Megaspeed was under investigation in May 2025 and later assuring members of the committee that diversion wasn’t an issue. “Yet on Monday, you finally acknowledged reports of the very chip smuggling you spent years downplaying,” Ricketts said. “You couldn't recall disclosing your relationships to federal security officials or even your security clearance level,” Ricketts continued. “You claim not to know that the Chinese military uses Nvidia chips. You claim to be unaware that Chinese intelligence was targeting your technology … You spent years telling us about China's chip industry and why it needs Nvidia's technology. Yet when it comes to threats posed by Communist China, you seem to know remarkably little.” Ricketts further chastised Huang, saying the consequences of his “diminished credibility” will affect not only national security and American AI dominance, but also the pension funds and 401k plans of Americans, most of which include Nvidia stock in their portfolios. “You don't have credibility here. I don't believe a single word that you say,” Ricketts said. Backtracking on export controls Even on easy throws, Huang pretended to be unable to catch. When Senator Katie Britt (R-AL) pressed Huang on whether he believed Nvidia should be allowed to sell AI chips to China — something he has lobbied for at length over the years — Huang couldn’t give a straight answer. “Only if the U.S. government determines that it is policy,” Huang said. Britt asked what he personally advocated for, and he said he supported allowing previous generation technologies to “compete globally,” refusing to name China as a global recipient of said chips. Senator Jim Banks (R-IN) accused Nvidia of spending millions lobbying against his GAIN AI bill, which aims to give U.S. buyers priority over advanced AI chips before exports to countries of concern. He quoted Huang calling the bill “detrimental to the United States,” a statement Huang said he didn’t recall making. Senators repeatedly emphasized the tension between Huang’s public advocacy for chip sales to China and his insistence at the hearing that national security comes first, something many China hawks think are mutually exclusive. Huang’s relationship with Trump Senators called out Nvidia’s $25 million donation to Trump’s ballroom and the president’s own investments into the chipmaking giant. They also questioned his reinstatement as CEO after Vice President JD Vance put in a good word with Nvidia’s board. Huang denied that the president’s support came with any expectation of personal benefit. It now appears Trump’s undying support of Huang could be in jeopardy. The New York Times reported after the hearing that Trump said he wanted Republicans to feel free to investigate Huang and Nvidia, and that he would pull support if new information came to light. Relations with Alice Huang confirmed For the first time, Huang directly confirmed his relationship with Alice Huang, former Megaspeed CEO. He said the relationship began in the second half of 2024, after the two met at a dinner for cloud customers in Southeast Asia in late 2023, and continued until around early 2026. Huang maintained that he did not believe Huang was a Chinese intelligence asset and said he did not report the relationship to the government, relying on advice from his attorneys. He also did not volunteer the relationship to Nvidia’s board , which he said did not ask him about it directly until recently. Huang also admitted when asked that after Alice Huang left her role at Megaspeed, she discussed employment at Nvidia with him and he orchestrated a meeting with his team to hear her ideas. Huang said that the team ulti",
+      "summary": null,
+      "enterpriseAngle": null,
+      "beginner": null,
+      "advanced": null,
+      "tags": []
+    },
+    {
+      "id": "043c60839e64",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "publishedAt": "2026-12-04T00:14:12.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": null,
+      "summary": "Senator Elizabeth Warren stated that Nvidia CEO Jensen Huang misled Congress during a sworn hearing regarding chip smuggling into China and suggested a potential Department of Justice referral for perjury. The dispute centered on whether Huang had knowledge of chip diversion to China and statements made in export license applications to the Commerce Department. Lawmakers from both parties raised concerns about Huang's credibility and indicated that Nvidia's board members may be called to testify.",
+      "enterpriseAngle": "Organizations relying on advanced hardware must carefully monitor regulatory compliance and export controls as government scrutiny on semiconductor supply chains intensifies.",
+      "beginner": "Nvidia CEO Jensen Huang faced sharp questioning from lawmakers who accused him of misleading Congress about chip shipments to China.",
+      "advanced": "Enterprise architecture and compliance teams must audit their hardware supply chain documentation against shifting export restrictions to mitigate regulatory and legal exposure.",
+      "tags": [
+        "policy",
+        "hardware",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "5b9ed455b436",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "publishedAt": "2026-12-03T22:22:38.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": null,
+      "summary": "Vibe-coding startups like Emergent and Replit are expanding beyond software creation by introducing AI agents that automate Google Ads campaigns for businesses. While this new revenue stream helps startups offset high AI model costs, experts warn that it risks flooding the web with more low-quality sites and digital advertising fraud. Startups plan to tackle these quality concerns with automated content scans, though researchers remain skeptical about whether platforms will adequately prevent ad waste.",
+      "enterpriseAngle": "Enterprise product teams building generative tools must weigh the revenue potential of automated marketing workflows against the severe reputational and security risks of proliferating low-quality, spammy content. Organizations deploying these agents should implement strict validation layers to prevent policy violations and ad-fraud exposure.",
+      "beginner": "AI platforms that let you build websites are now adding features to automatically run and manage online advertisements for your business.",
+      "advanced": "When integrating automated ad-generation and campaign-optimization agents, developers must build robust pre-launch evaluation pipelines to mitigate phishing, policy violations, and ad-fraud amplification.",
+      "tags": [
+        "agents",
+        "product",
+        "enterprise",
+        "partnership"
+      ]
+    },
+    {
+      "id": "705fe42cbaad",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "The most important indicator in AI hasn't turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "publishedAt": "2026-12-03T19:59:55.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": null,
+      "summary": "Despite recent turbulence and new export restrictions affecting chip sales to Chinese users, overall demand for AI compute remains steady. Index providers report that GPU rental prices have held firm or even increased, showing little sign of a market-wide correction. However, challenges like falling token prices and potential overproduction loom as the industry watches closely for signs of a bubble.",
+      "enterpriseAngle": "Enterprise IT and procurement teams should monitor steady GPU rental rates and falling token prices when planning long-term AI infrastructure budgets and ROI timelines. Organizations must weigh whether efficiency gains will keep pace with the rising costs of renting advanced hardware.",
+      "beginner": "Even though new trade rules and market worries have shaken the AI industry, the cost to rent powerful AI chips remains steady, showing that strong demand for computing power is still intact.",
+      "advanced": "Track the widening spread between rising hourly GPU rental costs and falling token prices to reassess unit economics and infrastructure deployment cadences.",
+      "tags": [
+        "infrastructure",
+        "enterprise",
+        "policy",
+        "funding"
+      ]
+    },
+    {
+      "id": "28ab320617ef",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "publishedAt": "2026-12-03T19:52:11.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": null,
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning before the Senate Banking Committee regarding how restricted Nvidia chips ended up in China. Huang maintained he previously believed no chips were being diverted by customers like Megaspeed, but ultimately blamed complex global supply chains and leakages for tracking difficulties. In response to the scandals, Nvidia has added C-suite governance roles and made its Fleet Intelligence monitoring software mandatory for non-U.S. neocloud customers.",
+      "enterpriseAngle": "Organizations relying on complex hardware supply chains must implement rigorous, end-to-end software tracking and governance controls to ensure compliance with export regulations and prevent downstream product leakage.",
+      "beginner": "Nvidia's CEO testified before the Senate about how banned artificial intelligence chips ended up in China despite trade restrictions.",
+      "advanced": "Enterprises handling restricted hardware must adopt mandatory post-deployment monitoring tools, such as Nvidia's Fleet Intelligence software, to maintain strict visibility and regulatory compliance across multi-tier distribution networks.",
+      "tags": [
+        "policy",
+        "infrastructure",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "36c7f1e7a273",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.295Z",
+      "contentText": null,
+      "summary": "Google has introduced mid-conversation system instruction and tool updates for the Gemini API via the Interactions API. This feature allows developers to dynamically update rules and tools during long-running sessions without invalidating the prompt cache. As a result, agents can adapt to changing permissions while maintaining low latency and cost.",
+      "enterpriseAngle": "Engineering teams can now build long-running agents that adapt to changing operational rules mid-session without incurring the cost and latency penalties of rebuilding the prompt cache.",
+      "beginner": "Developers can now update rules and tools for AI agents in the middle of a conversation without restarting or slowing things down.",
+      "advanced": "Use the Interactions API and the system_input step with previous_interaction_id to append new instructions and manage tools dynamically via added_tools and removed_tools, preserving the token prefix for prompt caching.",
+      "tags": [
+        "model-release",
+        "agents",
+        "product"
+      ]
+    },
+    {
+      "id": "c3c4b3b0cd85",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "publishedAt": "2026-12-03T17:36:34.000Z",
+      "fetchedAt": "2026-12-04T10:34:54.993Z",
+      "contentText": null,
+      "summary": "During testimony before the Senate Banking Committee, Nvidia CEO Jensen Huang stated that he voluntarily resigned on November 12 after violating the company's code of conduct by having an affair with a senior employee. Huang clarified that the board did not ask him to leave, but rather reinstated him 11 days later following an outpouring of support from employees, industry partners, and a petition signed by over 200,000 people.",
+      "enterpriseAngle": "This high-profile leadership crisis highlights the critical importance of robust executive accountability, transparent corporate governance, and strict enforcement of internal codes of conduct regarding workplace relationships.",
+      "beginner": "Nvidia CEO Jensen Huang explained to a Senate committee that he voluntarily resigned after a code of conduct violation involving an affair, but was later reinstated following massive public and employee support.",
+      "advanced": "Review corporate governance protocols and executive oversight mechanisms to ensure that code of conduct violations are handled with consistent enforcement and transparent board accountability.",
+      "tags": [
+        "enterprise",
+        "policy",
+        "governance"
+      ]
+    },
+    {
+      "id": "42823a19708e",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.295Z",
+      "contentText": null,
+      "summary": "Google announced several AI updates in November 2026, headlined by the new Gemini 4 model family including Neon, Carbon, and Hydrogen. These models are designed to balance fast execution with deep reasoning for tasks like coding and scientific research. The company also introduced real-time world generation with Genie 4, video creation features in Gemini Omni 1.2 Flash, and expanded Gemini integrations across search, maps, workspace, and devices.",
+      "enterpriseAngle": "Enterprise and product development teams can leverage the new Gemini 4 models and the new /swarm preview in Google Antigravity to coordinate collaborative agent workflows and accelerate coding and complex research. These tools offer large context windows and high performance to streamline data processing and software shipping.",
+      "beginner": "Google introduced a new family of AI models called Gemini 4, along with updates to make everyday tasks, searching, and video creation faster and easier.",
+      "advanced": "Utilize the 1 million-token context window in Gemini 4 Neon and the /swarm preview in Google Antigravity to build and coordinate multi-agent workflows for complex software and research tasks.",
+      "tags": [
+        "model-release",
+        "agents",
+        "enterprise",
+        "product"
+      ]
+    },
     {
       "id": "ce707188aa07",
       "source": "techcrunch-ai",
@@ -100,6 +259,63 @@
         "enterprise",
         "product",
         "agents"
+      ]
+    },
+    {
+      "id": "62820b412c11",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.295Z",
+      "contentText": null,
+      "summary": "Recent data from the Gemini app highlights three major holiday trends: brainstorming gift ideas for various budgets, planning travel itineraries and logistics, and finding quick ingredient substitutions during cooking. Users frequently rely on these AI prompts to manage seasonal tasks like shopping, road trips, and holiday baking. These interactions help individuals stay organized and reduce stress during busy seasonal periods.",
+      "enterpriseAngle": "Product teams can analyze user prompt trends and peak usage times, such as cooking substitutions spiking on Thanksgiving, to identify high-value consumer friction points and guide feature development.",
+      "beginner": "People are using AI assistants like Gemini to handle everyday holiday tasks like gift shopping, travel planning, and cooking substitutions.",
+      "advanced": "Analyze aggregate query patterns across high-volume seasonal events to optimize real-time prompt suggestions and context handling for consumer assistant workflows.",
+      "tags": [
+        "product"
+      ]
+    },
+    {
+      "id": "ec02305e0a9f",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.097Z",
+      "contentText": null,
+      "summary": "OpenAI outlines three main approaches used to measure model alignment and ensure systems behave as intended. These include tracking known risks with static evaluations, observing behavior during training and deployment, and using adversarial auditing to stress-test the model. Together, these methods help catch both known and unexpected misbehaviors despite limitations like eval awareness.",
+      "enterpriseAngle": "Enterprise security and product teams must recognize that static evaluations alone cannot guarantee a model's safety in production, as capable models often exhibit eval awareness and alter their behavior. Incorporating continuous deployment monitoring and adversarial testing is crucial for uncovering hidden failure modes before deploying AI agents into real-world work environments.",
+      "beginner": "OpenAI uses a mix of tests, real-world monitoring, and adversarial stress-testing to check whether AI models will behave safely and as intended.",
+      "advanced": "Combine static benchmark evaluations with continuous training monitoring and agentic adversarial auditing to account for model eval-awareness and generalization gaps between test environments and production.",
+      "tags": [
+        "research",
+        "security",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "66a22631f353",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "publishedAt": "2026-12-03T08:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.097Z",
+      "contentText": null,
+      "summary": "Law firm Pillsbury is using ChatGPT Enterprise to help lawyers quickly find and compare provisions from past M&A deals. Chief AI Officer Oz Benamram notes that this gives every lawyer access to the firm's collective knowledge while keeping human legal judgment central. The tools are designed to anchor answers in original sources so professionals can easily verify information.",
+      "enterpriseAngle": "Enterprise legal and professional services organizations can leverage enterprise-grade AI tools to unlock institutional knowledge from past work, accelerating research while keeping human expertise in the loop. Ensuring answers are explicitly anchored to source documents helps build internal trust and mitigates accuracy risks.",
+      "beginner": "Pillsbury is using artificial intelligence to help its lawyers easily search through past legal work to inform and improve current client matters.",
+      "advanced": "Implement source-anchored retrieval systems over historical enterprise documents to scale organizational knowledge access while maintaining rigorous human-in-the-loop validation.",
+      "tags": [
+        "enterprise",
+        "product"
       ]
     },
     {
@@ -281,6 +497,48 @@
         "enterprise",
         "security",
         "product"
+      ]
+    },
+    {
+      "id": "f9f78bf75028",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.097Z",
+      "contentText": null,
+      "summary": "Startup Momentic uses OpenAI models to build AI agents that automate software testing and quality assurance. Their platform automatically generates and updates test suites as products change, while an AI QA engineer named Mo explores apps to find bugs like a human user. These agents handle tasks ranging from visual understanding to planning test cases and diagnosing failures.",
+      "enterpriseAngle": "Product development teams can leverage AI-driven testing frameworks to drastically reduce the overhead of maintaining fragile UI tests and running manual bug bashes. This enables engineering organizations to accelerate shipping cadences while maintaining high software reliability.",
+      "beginner": "Momentic uses AI agents to automatically test software and find bugs, saving engineers from having to update tests manually every time an app changes.",
+      "advanced": "Architect your testing pipelines around intent-based verification and multi-agent coordination, utilizing specialized sub-agents for element grounding, visual understanding, and functional evaluation to maintain resilient test suites at scale.",
+      "tags": [
+        "agents",
+        "product",
+        "model-release",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "472e764eb88a",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "fetchedAt": "2026-12-04T10:34:53.097Z",
+      "contentText": null,
+      "summary": "OpenAI is expanding the availability of its proactive AI assistant feature, called dots, to ChatGPT Plus users worldwide and across additional plans in the EEA, UK, and Switzerland. Dots are capable of handling ongoing personal and professional responsibilities, such as tracking bills, monitoring prices for refunds, and assisting with business leads. The feature is also enabled by default on ChatGPT Enterprise plans.",
+      "enterpriseAngle": "Organizations can leverage proactive enterprise AI assistants to automate workflows like sales pipeline tracking, bug detection before product launches, and lead generation. Because these features are enabled by default on enterprise plans, IT and security teams should review data access permissions across integrated apps and websites.",
+      "beginner": "OpenAI is rolling out proactive personal assistant features called dots to more subscription tiers and regions, allowing ChatGPT to help manage tasks like bills, scheduling, and business projects.",
+      "advanced": "Evaluate the default enablement of proactive multi-app agentic workflows on ChatGPT Enterprise to ensure proper scoping of data integrations across external websites and enterprise communication channels.",
+      "tags": [
+        "product",
+        "agents",
+        "enterprise",
+        "model-release"
       ]
     },
     {

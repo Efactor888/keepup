@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-05T21:15:17.501Z",
+  "updatedAt": "2026-12-06T21:11:09.569Z",
   "articles": [
+    {
+      "id": "57f715b73365",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "fetchedAt": "2026-12-06T21:10:40.267Z",
+      "contentText": null,
+      "summary": "Saturday Night Live opened its latest episode with a comedic sketch lampooning Nvidia CEO Jensen Huang's recent Senate hearing. The sketch featured Bowen Yang as Huang and included the surprise return of former cast member Kate McKinnon as Senator Elizabeth Warren.",
+      "enterpriseAngle": "While this is a pop culture media item rather than an enterprise infrastructure update, heightened public and congressional scrutiny of major AI figures signals growing regulatory attention on industry leaders.",
+      "beginner": "Saturday Night Live made fun of a recent U.S. Senate hearing involving Nvidia's CEO in its latest cold open sketch.",
+      "advanced": "Monitor ongoing political and regulatory developments surrounding semiconductor leadership as congressional oversight of AI hardware and leadership intensifies.",
+      "tags": [
+        "policy"
+      ]
+    },
+    {
+      "id": "2a38e38936a2",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Attorney General Todd Blanche doesn't think Nvidia committed any crimes",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "fetchedAt": "2026-12-06T21:10:40.267Z",
+      "contentText": null,
+      "summary": "U.S. Attorney General Todd Blanche stated on multiple Sunday news shows that the Justice Department has seen no evidence that Nvidia or its CEO Jensen Huang committed any crimes. Blanche's remarks follow congressional hearings regarding national security and server shipments to China, though the Justice Department is still actively investigating how servers reached China. He also noted that he does not know if Megaspeed executive Alice Huang is a spy.",
+      "enterpriseAngle": "Organizations relying on hardware suppliers under government scrutiny should closely monitor regulatory investigations regarding supply chain compliance and export controls to China.",
+      "beginner": "U.S. Attorney General Todd Blanche stated there is currently no evidence that chipmaker Nvidia or its CEO has broken any criminal laws.",
+      "advanced": "Track ongoing Department of Justice investigations into hardware export routes to China and corporate compliance measures regarding supply chain integrity.",
+      "tags": [
+        "policy",
+        "infrastructure",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "fb3623615be2",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "fetchedAt": "2026-12-06T21:10:40.267Z",
+      "contentText": null,
+      "summary": "Pangram CEO Max Spero acknowledged that his startup's AI detection tool is not infallible and can make errors, particularly when analyzing mixed text that combines human and machine writing. Spero's comments followed criticism from authors who claimed the tool falsely flagged their entirely human-written work as containing AI. The debate highlights ongoing concerns over reliability as AI detectors are increasingly adopted by platforms like Substack and used in literary contexts.",
+      "enterpriseAngle": "Organizations relying on AI detection tools for content moderation or compliance must account for high false-positive rates and edge cases like mixed human-AI text. Product teams should implement human-in-the-loop review processes rather than relying solely on automated detection scores.",
+      "beginner": "Even the CEO of an AI detection company admits that their tool is not 100% accurate and can make mistakes.",
+      "advanced": "Do not treat probabilistic AI detection models as deterministic compliance filters, especially when evaluating mixed-provenance text where stylistic markers or pre-drafting research signals can trigger false positives.",
+      "tags": [
+        "product",
+        "funding",
+        "policy"
+      ]
+    },
     {
       "id": "4e3a8ed43e49",
       "source": "techcrunch-ai",

@@ -1,6 +1,184 @@
 {
-  "updatedAt": "2026-12-06T21:11:09.569Z",
+  "updatedAt": "2026-12-08T02:54:35.734Z",
   "articles": [
+    {
+      "id": "2343c14ddcd1",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "publishedAt": "2026-12-07T23:21:34.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "DoorDash has partnered with AI startup Instinct to allow users to order food, groceries, and retail items directly through an AI agent via text. By connecting their accounts, users can text their agent to place orders, pull event details from invitations, or upload screenshots of grocery lists and recipes. The announcement coincides with DoorDash expanding its drone delivery partnership with Wing, as well as disclosing a recent data breach affecting over 273 million customers.",
+      "enterpriseAngle": "This partnership highlights the growing integration of autonomous AI agents into consumer commerce platforms, raising critical architectural and data governance challenges for enterprises managing external API integrations. Additionally, DoorDash's disclosure that hackers used AI tools to breach over 273 million user accounts underscores the urgent need for enhanced security protocols and strict access controls around sensitive customer data.",
+      "beginner": "DoorDash is teaming up with an AI startup called Instinct so you can text an AI assistant to order food and groceries instead of using the app.",
+      "advanced": "Evaluate the API security posture and authorization scopes of agent-to-service integrations, particularly given recent threat intelligence highlighting the use of AI tools in large-scale data breaches.",
+      "tags": [
+        "agents",
+        "partnership",
+        "product",
+        "security"
+      ]
+    },
+    {
+      "id": "efa09eb4f9bb",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "publishedAt": "2026-12-07T21:23:35.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "A 2019 agreement between Nvidia and Chinese antitrust regulators required Nvidia to keep certain acquired Mellanox networking technology outside the United States. This arrangement helped Chinese labs like DeepSeek use ultrafast InfiniBand networking to overcome hardware bandwidth limitations when training competitive AI models using restricted chips. Additional reports indicate that Chinese labs also bypassed export controls by accessing advanced chips remotely or through diverted shipments.",
+      "enterpriseAngle": "Enterprise compliance and security teams must carefully audit their hardware supply chains, networking components, and cross-border regulatory agreements to ensure full alignment with evolving export controls.",
+      "beginner": "A past regulatory agreement allowed Chinese AI labs to use specialized networking equipment that helped compensate for restricted computer chips, enabling them to build powerful models efficiently.",
+      "advanced": "Review cluster network architectures and multi-node interconnect strategies, such as InfiniBand configurations, to account for how hardware communication workarounds can mitigate GPU bandwidth bottlenecks under export constraints.",
+      "tags": [
+        "infrastructure",
+        "policy",
+        "hardware"
+      ]
+    },
+    {
+      "id": "8e8c2c00b599",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "publishedAt": "2026-12-07T20:00:00.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "AI music platform Suno is introducing a new labeling system and a \"Linear Notes\" feature to distinguish between low-effort tracks created with a single AI prompt and songs that involve multiple prompts and human input. This initiative comes as streaming platforms increasingly ban, filter, or demonetize fully AI-generated music. However, it remains uncertain whether streaming services will accept these new disclosures as valid proof of human involvement.",
+      "enterpriseAngle": "Product development teams building generative media tools must prepare for stricter streaming platform regulations by implementing transparent provenance tracking and granular creation-step disclosures. Enterprise strategies must account for how third-party platforms validate content authenticity.",
+      "beginner": "Suno is introducing labels to separate music made with a single AI prompt from music created with more human involvement, helping streaming platforms tell the difference.",
+      "advanced": "Implement verifiable metadata and provenance pipelines that track multi-step prompting and customization workflows to help platforms distinguish assisted creation from low-effort generation.",
+      "tags": [
+        "product",
+        "policy"
+      ]
+    },
+    {
+      "id": "f5e8afd938ec",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "publishedAt": "2026-12-07T18:28:21.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.687Z",
+      "contentText": null,
+      "summary": "Recent headlines about an AI cryptography scare highlighted how difficult it is to communicate complex artificial intelligence developments to the public. When cryptography works properly, it quietly protects sensitive data like bank information and state secrets behind complex math.",
+      "enterpriseAngle": "Organizations must improve how they communicate technical AI risks and capabilities to prevent public panic and manage stakeholder expectations.",
+      "beginner": "Cryptography is the science of keeping sensitive information secure using math, though recent AI news showed that explaining these complex topics to the public is very difficult.",
+      "advanced": "Technical communication gaps between AI researchers, security experts, and the public can cause widespread misunderstandings regarding real versus perceived cryptographic vulnerabilities.",
+      "tags": [
+        "research"
+      ]
+    },
+    {
+      "id": "84c676fec84a",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "publishedAt": "2026-12-07T18:00:00.000Z",
+      "fetchedAt": "2026-12-08T02:53:08.387Z",
+      "contentText": null,
+      "summary": "Google and Kaggle are launching a free, five-day AI Evaluation Intensive course running from January 25 to 29, 2027. Designed by Google researchers and engineers, the course teaches developers how to build rigorous, repeatable tests for deployed AI agents. Each day of the program includes a whitepaper, podcast, codelab, case study, and livestream.",
+      "enterpriseAngle": "This course helps enterprise development teams move past informal testing to implement structured, repeatable evaluations for production-grade AI agents. Because the curriculum is platform-neutral, engineering teams can apply these testing frameworks across any model, framework, or technology stack.",
+      "beginner": "Google and Kaggle are offering a free, five-day online course to teach developers how to properly test and measure the performance of artificial intelligence agents.",
+      "advanced": "Utilize the platform-neutral testing frameworks and case studies from the upcoming Google and Kaggle AI Evaluation Intensive to transition agent pipelines from subjective validation to rigorous, systematic benchmark suites.",
+      "tags": [
+        "agents",
+        "learning",
+        "benchmark",
+        "product"
+      ]
+    },
+    {
+      "id": "dde32f4c696f",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "publishedAt": "2026-12-07T15:47:33.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "OpenAI is asking federal courts to dismiss lawsuits related to the Tumbler Ridge school shooting, arguing that it does not have a legal duty to warn law enforcement about user interactions. This development follows a judge's ruling to unredact parts of the lawsuits that include the shooter's ChatGPT logs. The legal battle centers on whether chatbot providers bear a duty of care and responsibility for the offline actions of their users.",
+      "enterpriseAngle": "This case highlights the growing legal exposure for AI developers regarding user-generated harm, pushing organizations to carefully evaluate liability, user monitoring policies, and reporting protocols for high-risk prompts.",
+      "beginner": "OpenAI is fighting lawsuits claiming it is legally responsible for a school shooter's actions, while court documents containing the shooter's chat logs are being made public.",
+      "advanced": "Review incident response thresholds and internal escalation policies regarding violent intent to mitigate potential liability in user safety incidents.",
+      "tags": [
+        "policy",
+        "governance"
+      ]
+    },
+    {
+      "id": "89b592d2572d",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "publishedAt": "2026-12-07T14:09:15.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "Tesla and SpaceX have officially called off talks to merge their operations following disagreements over company valuations. The proposed Trillion-dollar combination would have united Tesla's automotive and robotics work with SpaceX's aerospace and AI ventures. Both companies have now dissolved the special committees originally formed to navigate the deal.",
+      "enterpriseAngle": "Corporate strategy and integration roadmaps involving major AI and hardware initiatives must account for shifting board negotiations and valuation disputes. Organizations pursuing complex cross-company synergies should establish clear contingency plans when high-stakes mergers face structural breakdowns.",
+      "beginner": "Tesla and SpaceX decided not to merge after failing to agree on how much each company is worth.",
+      "advanced": "Monitor how the collapse of the Tesla-SpaceX merger impacts shared hardware and AI initiatives, such as the Terafab chip project and autonomous systems development.",
+      "tags": [
+        "enterprise",
+        "hardware",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "9f4d02c55133",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Cohere updates its open source transcription model, launches a nano version",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "publishedAt": "2026-12-07T14:00:00.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.335Z",
+      "contentText": null,
+      "summary": "Cohere has released Transcribe 2, an updated open-source transcription model featuring a lower word error rate, word-level timestamps, and automatic language detection. The company also introduced a smaller Nano version with 450 million parameters designed to run locally on consumer devices. Cohere claims the main model outperforms several competing open and closed models on public leaderboards.",
+      "enterpriseAngle": "Organizations can leverage these updated open-source transcription models to integrate robust speech recognition into applications while retaining control over infrastructure costs and audio data handling. The new Nano version also opens up opportunities for efficient, on-device audio processing.",
+      "beginner": "Cohere released a more accurate open-source speech-to-text model alongside a smaller version that can run directly on everyday devices.",
+      "advanced": "Evaluate the 2-billion-parameter Transcribe 2 and its 450M parameter Nano variant for local dictation and meeting transcription workflows to optimize latency and data privacy compared to proprietary APIs.",
+      "tags": [
+        "model-release",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "779e4d3c7eb9",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "OpenAI's chief scientist: “We must establish a stopping point”",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "publishedAt": "2026-12-07T11:21:08.000Z",
+      "fetchedAt": "2026-12-08T02:53:10.687Z",
+      "contentText": null,
+      "summary": "OpenAI's chief scientist, Jakub Pachocki, has expressed growing concern about the future of artificial intelligence. He warns that unchecked development could spark a dangerous industry arms race and lead to problematic systems.",
+      "enterpriseAngle": "Organizations must balance rapid AI adoption with proactive risk management to avoid being caught in an uncontrolled development cycle.",
+      "beginner": "Even top AI scientists are worried that rushing to build advanced AI too fast could cause serious problems.",
+      "advanced": "Implement strict capability thresholds and safety evaluations to mitigate the risks associated with unchecked scaling and industry arms races.",
+      "tags": [
+        "research",
+        "policy",
+        "governance"
+      ]
+    },
     {
       "id": "57f715b73365",
       "source": "techcrunch-ai",

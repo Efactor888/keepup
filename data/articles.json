@@ -1,6 +1,164 @@
 {
-  "updatedAt": "2026-12-11T06:32:07.988Z",
+  "updatedAt": "2026-12-12T06:28:15.642Z",
   "articles": [
+    {
+      "id": "f94172acd1ba",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Zoox co-founder's newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "publishedAt": "2026-12-12T00:11:21.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "Hyprlabs, founded by former Zoox CEO Tim Kentley-Klay, has unveiled Roobot, a shape-shifting delivery robot designed to travel on roads, sidewalks, and indoors. The startup plans to charge restaurants a flat 10% platform fee while eliminating customer delivery fees, claiming its low-cost operations make each delivery cost only 20 cents. The vehicle can travel up to 25 miles per hour, carry 22 pounds, and transition into a compact storage configuration via verbal commands.",
+      "enterpriseAngle": "Product development teams working on physical automation should evaluate how multi-terrain mobility and low operational unit costs can disrupt traditional last-mile logistics business models. Engineering leaders must also consider how flexible hardware architectures and verbal command interfaces can streamline autonomous fleet storage and interaction.",
+      "beginner": "A startup created by a former Zoox executive has built a versatile delivery robot that can travel on streets and sidewalks to deliver food with zero delivery fees for customers.",
+      "advanced": "When designing multi-modal robotic systems for dense urban logistics, prioritize modular form factors—such as compact transformation modes—and low per-delivery operational overhead to challenge conventional platform fee structures.",
+      "tags": [
+        "product",
+        "hardware",
+        "agents"
+      ]
+    },
+    {
+      "id": "3e6302f57c08",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "publishedAt": "2026-12-11T20:57:05.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "SpaceX is constructing a 64-foot, six-story wall around the power plant feeding its Colossus data centers in Mississippi to address ongoing noise complaints from local residents. Despite the planned wall, neighbors have previously filed a lawsuit regarding constant noise, and studies indicate the site also generates significant nitrogen oxide air emissions.",
+      "enterpriseAngle": "Infrastructure planning must account for physical proximity to communities, as local opposition, noise ordinances, and environmental emissions can introduce significant legal and operational friction for large-scale data center builds.",
+      "beginner": "SpaceX is building a massive 64-foot wall around a power plant that powers its data centers to try to block heavy noise complaints from local neighbors.",
+      "advanced": "Infrastructure teams should proactively factor community impact mitigation, including acoustic engineering and emissions controls, into site selection and deployment timelines to avoid municipal friction and litigation.",
+      "tags": [
+        "infrastructure",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "a0beaac744c1",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "fetchedAt": "2026-12-12T06:26:57.600Z",
+      "contentText": null,
+      "summary": "OpenAI has introduced GPT-6.3 Astra, its new flagship AI model designed for advanced coding, engineering, and professional tasks. The model features direct audio and motion perception capabilities, allowing it to process sound and video natively rather than relying on transcripts or still images. Additionally, it offers improved performance across multiple industry benchmarks while lowering costs per task compared to previous models.",
+      "enterpriseAngle": "Enterprise development teams can leverage GPT-6.3 Astra's higher efficiency, lower cost per task, and improved code migration capabilities to accelerate software and hardware engineering workflows.",
+      "beginner": "GPT-6.3 Astra is a powerful new AI model that can understand sound and motion directly, helping people build software and tackle complex professional projects faster and more cheaply.",
+      "advanced": "Benchmark evaluations show GPT-6.3 Astra scoring 89.6% on Vals Code Migration v1.1 while using significantly fewer tokens and lower operational costs than competing frontier models.",
+      "tags": [
+        "model-release",
+        "benchmark",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "d3b3949e6ff9",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "publishedAt": "2026-12-11T18:23:07.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.607Z",
+      "contentText": null,
+      "summary": "In the 1980s, car manufacturers prioritized volume and relied on a fix-at-the-end mindset rather than building high-quality parts from the start. By 1992, Lexus shifted industry perceptions by demonstrating superior manufacturing precision.",
+      "enterpriseAngle": "Organizations must shift from a reactive patch culture to rigorous quality assurance from the ground up when developing and deploying software and AI systems.",
+      "beginner": "Building things right from the start yields much better results than trying to fix mistakes at the end.",
+      "advanced": "Audit internal product pipelines to transition away from post-hoc remediation workflows toward automated quality controls integrated early in the development lifecycle.",
+      "tags": [
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "5263ad0c38bb",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "publishedAt": "2026-12-11T16:10:27.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "Heat pump startup Karman Industries has raised $320 million at a $1.6 billion valuation to build cooling systems for dense AI data centers. The company pivoted from industrial heating to data center cooling using rocket-engine-inspired turbomachinery that uses carbon dioxide instead of water or harmful refrigerants. Its cooling units promise to take up 80% less space and use 10% less power than conventional equipment.",
+      "enterpriseAngle": "Enterprise infrastructure teams managing dense server clusters and upcoming high-powered GPU racks must factor in advanced cooling technologies that optimize physical space and power efficiency.",
+      "beginner": "A startup using rocket engine technology to cool data centers has raised $320 million to help manage the extreme heat generated by AI hardware.",
+      "advanced": "Evaluate high-density carbon dioxide-based heat processing units to address liquid cooling footprints and power constraints in next-generation GPU server deployments.",
+      "tags": [
+        "infrastructure",
+        "funding",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "fd1350157aec",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "publishedAt": "2026-12-11T16:05:06.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "U.S. officials are exploring the soft nationalization of artificial intelligence. However, traditional security clearance hurdles such as foreign citizenship, drug use, and unconventional lifestyles could complicate the vetting process for top Silicon Valley AI researchers.",
+      "enterpriseAngle": "Organizations relying on top-tier AI researchers must navigate stringent government vetting requirements that could impede talent acquisition and retention.",
+      "beginner": "Government plans to closely manage artificial intelligence could struggle to recruit top talent due to strict background check rules.",
+      "advanced": "Factor potential security clearance bottlenecks and lifestyle compliance friction into workforce planning for defense and government-adjacent AI projects.",
+      "tags": [
+        "policy",
+        "workforce",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "06709e64f546",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "publishedAt": "2026-12-11T15:59:27.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "Nvidia CEO Jensen Huang faced intense questioning during a classified hearing with the House Intelligence Committee regarding chip smuggling safeguards and Megaspeed issues. Lawmakers expressed deep concern and frustration after the session, leading them to launch a broader investigation into government export controls. Despite Nvidia's efforts to explain how its hardware can be protected from diversion, lawmakers remained unimpressed and unconvinced.",
+      "enterpriseAngle": "Organizations relying on high-end hardware must prepare for potential supply chain disruptions and tighter compliance oversight as lawmakers escalate investigations into chip export controls.",
+      "beginner": "Nvidia's CEO faced tough questions from U.S. lawmakers about chip security, leading to a broader government investigation.",
+      "advanced": "Monitor export control compliance frameworks closely as congressional scrutiny intensifies around semiconductor supply chains and hardware diversion safeguards.",
+      "tags": [
+        "policy",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "f5ce7f711bc0",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "publishedAt": "2026-12-11T07:41:20.000Z",
+      "fetchedAt": "2026-12-12T06:27:00.134Z",
+      "contentText": null,
+      "summary": "Meta is cracking down on third-party AI assistants by removing them from WhatsApp in most regions, prompting startups like Instinct and Twin to seek alternative distribution channels. Instinct is responding by launching its own Android app, offering early access to an iOS test version, and expanding onto RCS text messaging in the United States. Meanwhile, regulatory bodies like the UK's Competition and Markets Authority are investigating Meta's actions for potential anticompetitive behavior.",
+      "enterpriseAngle": "Product development and go-to-market teams relying on dominant messaging platforms for distribution face severe platform risk and must build multi-channel strategies across standalone apps, RCS, and alternative chat apps. Legal and compliance teams must monitor evolving antitrust investigations regarding gatekeeper platforms blocking third-party integrations.",
+      "beginner": "As WhatsApp restricts third-party AI assistants from its platform, startup AI agents are launching their own standalone mobile apps and alternative messaging options to reach users.",
+      "advanced": "Diversify distribution channels away from proprietary messaging ecosystems by investing in standalone native apps and RCS integrations to mitigate platform dependency risks.",
+      "tags": [
+        "agents",
+        "product",
+        "policy"
+      ]
+    },
     {
       "id": "263e403ca27c",
       "source": "techcrunch-ai",
@@ -19,6 +177,27 @@
         "infrastructure",
         "enterprise",
         "policy"
+      ]
+    },
+    {
+      "id": "e9e709dd7903",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "fetchedAt": "2026-12-12T06:26:57.600Z",
+      "contentText": null,
+      "summary": "Mozilla used an agentic GPT-6 Cyber workflow to uncover 146 Firefox bugs, including 17 high-severity issues, over roughly three weeks of testing. The automated pipeline tests suspected vulnerabilities using fuzzing tools, generates reproducible test cases and suggested patches, and maintains a low false-positive rate through secondary validation agents. This approach allowed Mozilla to scale its security program, discovering and fixing roughly eight times as many bugs as it did in the previous year.",
+      "enterpriseAngle": "Organizations can deploy agentic AI pipelines integrated with deterministic testing tools and multi-agent validation gates to dramatically scale vulnerability discovery and patch generation while maintaining low false-positive rates.",
+      "beginner": "Mozilla used an advanced AI security model to automatically discover and help fix hundreds of bugs in the Firefox web browser.",
+      "advanced": "Implement multi-agent validation workflows combining LLM-driven hypothesis generation with deterministic fuzzing harnesses and secondary agent verification to automate secure code auditing at scale.",
+      "tags": [
+        "security",
+        "agents",
+        "enterprise",
+        "product"
       ]
     },
     {

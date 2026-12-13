@@ -1,6 +1,64 @@
 {
-  "updatedAt": "2026-12-12T06:28:15.642Z",
+  "updatedAt": "2026-12-13T05:09:18.504Z",
   "articles": [
+    {
+      "id": "534a152f98bc",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "Google has reportedly paused its work with AI data labeling startup Mercor following accusations that the startup helped Chinese AI companies access U.S. frontier model data and distillation processes. Mercor has denied the allegations, stating that sales to China represent a tiny fraction of its revenue and that it has a strict policy against model distillation. Despite these denials and plans to wind down its Chinese business, the controversy has drawn intense criticism from industry competitors.",
+      "enterpriseAngle": "This situation highlights the growing geopolitical and supply-chain scrutiny surrounding third-party data vendors and post-training pipelines. Enterprise security and procurement teams must conduct rigorous vendor vetting to ensure compliance with export controls and intellectual property safeguards.",
+      "beginner": "A major AI data labeling startup is facing scrutiny and canceled contracts over allegations that it helped foreign competitors access U.S. artificial intelligence models.",
+      "advanced": "Audit third-party data providers for provenance tracking and strict adherence to anti-distillation policies to mitigate supply chain and geopolitical compliance risks.",
+      "tags": [
+        "enterprise",
+        "partnership"
+      ]
+    },
+    {
+      "id": "77fc56c4ac3c",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "Former safety employees from OpenAI and Anthropic are urging lawmakers to pass legislation that slows down the development of frontier AI systems. They argue that intense competition within these labs is causing companies to compromise on crucial safety measures.",
+      "enterpriseAngle": "Organizations relying on frontier AI must monitor emerging regulatory frameworks and compliance requirements driven by former industry insiders turned advocates.",
+      "beginner": "Former AI safety workers are asking the government to pass laws that slow down AI development because they worry companies are rushing safety to win the race.",
+      "advanced": "Track legislative developments regarding frontier AI deployment as former lab safety personnel increasingly lobby for statutory oversight to counter commercial pressures.",
+      "tags": [
+        "policy",
+        "governance",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "ee664cb86545",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "OpenAI reportedly experienced a significant revenue slowdown in November, missing most of its internal financial targets. Reports indicate that enterprise product sales fell short by 42% and consumer subscription growth slowed, driven by factors like earlier price cuts and a lackluster product launch.",
+      "enterpriseAngle": "This revenue slowdown suggests enterprise buyers may be showing hesitation or evaluating pricing value more critically, which could impact how organizations budget for AI adoption and tool deployment moving forward.",
+      "beginner": "OpenAI is reportedly experiencing slower financial growth after missing several recent sales targets.",
+      "advanced": "Monitor how shifting enterprise adoption rates and recent pricing adjustments impact ROI calculations for large-scale AI deployments.",
+      "tags": [
+        "enterprise",
+        "product"
+      ]
+    },
     {
       "id": "f94172acd1ba",
       "source": "techcrunch-ai",
@@ -378,6 +436,26 @@
       ]
     },
     {
+      "id": "8474899cf0fe",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "publishedAt": "2026-12-10T15:20:13.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "Startup Sunflower has launched a public AI-powered email app designed to reduce inbox stress and provide a calmer alternative to traditional email management. The app uses a personalized Home tab to filter relevant information and features an assistant named Sunny that helps draft replies and summarize threads. Sunflower emphasizes privacy by performing intelligence work on-device and using Google Cloud's Gemini without allowing data to be used for model training.",
+      "enterpriseAngle": "Product teams developing AI assistants must prioritize user-centric design and strict data privacy, such as zero-retention service agreements and on-device processing, to build trust. Integrating thoughtful UI and workflow aids like guided multi-choice replies can differentiate productivity tools in a crowded market.",
+      "beginner": "Sunflower is a new AI-powered email app that helps you manage your inbox with less stress by summarizing messages and helping you reply.",
+      "advanced": "Architect consumer-facing AI applications to leverage on-device processing combined with enterprise-grade cloud APIs that enforce zero-data-retention policies to ensure robust user privacy.",
+      "tags": [
+        "product",
+        "model-release",
+        "funding"
+      ]
+    },
+    {
       "id": "6038bf24f14a",
       "source": "openai",
       "sourceName": "OpenAI",
@@ -397,6 +475,26 @@
       ]
     },
     {
+      "id": "77e51cc4a09c",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedAt": "2026-12-10T14:58:02.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "Nscale is pausing construction on its massive West Virginia data center campus after running into financing difficulties. The delay comes as Nvidia shifts its financial strategy and scales back the supportive funding practices that many infrastructure developers have relied on. The paused facility was intended to host Anthropic chips, with Anthropic previously planning to spend up to $45 billion to use capacity there.",
+      "enterpriseAngle": "Organizations relying on neocloud providers for specialized AI compute should prepare for potential infrastructure deployment delays as market financing tightens.",
+      "beginner": "A major data center project meant to power AI systems has been paused because the companies involved are struggling to secure funding.",
+      "advanced": "Monitor infrastructure vendor stability and re-evaluate multi-cloud redundancy strategies as tightening neocloud financing risks delaying upcoming GPU allocation timelines.",
+      "tags": [
+        "infrastructure",
+        "enterprise",
+        "funding"
+      ]
+    },
+    {
       "id": "26704865ba4f",
       "source": "openai",
       "sourceName": "OpenAI",
@@ -413,6 +511,26 @@
       "tags": [
         "enterprise",
         "security"
+      ]
+    },
+    {
+      "id": "558181963823",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "publishedAt": "2026-12-10T13:00:00.000Z",
+      "fetchedAt": "2026-12-13T05:08:12.939Z",
+      "contentText": null,
+      "summary": "Former Palantir executives have raised a $100 million funding round at a $1.35 billion valuation for their startup, Conduct. The company builds AI tools that help large enterprises analyze and update complex legacy software systems before any new coding begins. Conduct connects to major platforms like SAP, Oracle, and Salesforce to identify necessary changes and potential impacts across business operations.",
+      "enterpriseAngle": "Enterprise teams can leverage AI platforms that target pre-coding workflows to accelerate legacy software modernization and enterprise resource planning upgrades.",
+      "beginner": "While most AI tools focus on writing code faster, this startup uses AI to help large companies figure out what software needs to be changed in the first place.",
+      "advanced": "Targeting the upstream bottleneck of software maintenance, use AI systems to map legacy dependencies and configurations across enterprise resource planning platforms before initiating migrations.",
+      "tags": [
+        "funding",
+        "enterprise",
+        "product"
       ]
     },
     {

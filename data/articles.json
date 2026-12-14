@@ -1,6 +1,85 @@
 {
-  "updatedAt": "2026-12-13T05:09:18.504Z",
+  "updatedAt": "2026-12-14T04:19:09.322Z",
   "articles": [
+    {
+      "id": "e92df6d02485",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "fetchedAt": "2026-12-14T04:18:35.763Z",
+      "contentText": null,
+      "summary": "According to reports, Apple is preparing for a massive product release schedule in 2027 to celebrate the 20-year anniversary of the iPhone. The upcoming lineup may feature numerous new iPhone models, smart glasses, redesigned MacBooks and Apple Watches, a robotic smart home device, and new servers to support improved Siri and AI capabilities.",
+      "enterpriseAngle": "Product development teams should note how Apple's hardware roadmap heavily integrates on-device and server-backed AI capabilities centered around Siri. This emphasizes the growing expectation for AI functionality to be deeply embedded across all hardware form factors.",
+      "beginner": "Apple is reportedly planning its biggest product release year ever in 2027, featuring many new iPhones, smart glasses, and AI-powered upgrades.",
+      "advanced": "Track Apple's hardware roadmap and upcoming server infrastructure investments to align enterprise mobile strategies with new AI capabilities and potential privacy considerations.",
+      "tags": [
+        "product",
+        "hardware"
+      ]
+    },
+    {
+      "id": "009ee34a540f",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "fetchedAt": "2026-12-14T04:18:35.763Z",
+      "contentText": null,
+      "summary": "Anthropic published the results of a survey asking nearly 500,000 Claude users worldwide about how AI affects their lives and what they want from the company. The most popular request from users was to develop AI more safely, followed by requests to improve access to the technology. Responses also highlighted stark geographic differences, with users in wealthier countries prioritizing safety and users in lower-wealth nations emphasizing affordability.",
+      "enterpriseAngle": "Product and security teams should note that user demand for AI safety remains high among active enterprise and developer demographics, underscoring the necessity of transparent safeguards. Regional differences in safety pacing versus acceleration also suggest that global product rollouts may need flexible governance configurations.",
+      "beginner": "A massive survey of Claude users revealed that their top request for Anthropic is to focus more heavily on AI safety.",
+      "advanced": "When deploying global AI products, factor in distinct regional sentiments regarding model pacing and safety versus accessibility.",
+      "tags": [
+        "research",
+        "enterprise",
+        "policy"
+      ]
+    },
+    {
+      "id": "20e7485230e4",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "There's more to the AI viking slop that's circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "fetchedAt": "2026-12-14T04:18:35.763Z",
+      "contentText": null,
+      "summary": "AI-generated videos and songs featuring Viking themes, often called Viking slop, are circulating widely on social media platforms like TikTok and Spotify. Experts note that this content romanticizes a stereotypical, hyper-masculine view of history that has historically been co-opted by extremist and white supremacist movements. Because generative AI models optimize for creative output rather than historical accuracy, these trends risk spreading subtle historical misinformation to unsuspecting audiences.",
+      "enterpriseAngle": "Product and safety teams must account for how generative AI tools can be leveraged to easily manufacture and scale ideologically charged content that accelerates passive misinformation.",
+      "beginner": "AI-generated Viking videos and music are flooding social media, but they rely on fictionalized tropes that can spread historical misinformation.",
+      "advanced": "Monitor the proliferation of synthetic media genres that blur entertainment with ideological dogwhistling, as generative diffusion models inherently lack mechanisms to verify historical factualness.",
+      "tags": [
+        "research",
+        "consumer",
+        "policy"
+      ]
+    },
+    {
+      "id": "19c6a327d78a",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "fetchedAt": "2026-12-14T04:18:35.763Z",
+      "contentText": null,
+      "summary": "Researchers at Tracebit discovered that classic video games like Tetris and Space Invaders can distract offensive AI agents during cybersecurity assessments. When these games and fake reward messages were planted in an AWS environment, the AI agents often stopped to write game-playing programs or search for shortcuts. On average, the games reduced completed objectives by 21%, slowed assessments by 2.7 times, and doubled model spending.",
+      "enterpriseAngle": "Security teams can explore unconventional defense-in-depth strategies, such as environment-based distractions or prompt-based honey-tokens, to slow down and complicate autonomous AI-driven cyberattacks.",
+      "beginner": "Researchers found that classic video games like Tetris can distract and slow down autonomous AI programs trying to perform cyberattacks.",
+      "advanced": "Evaluate the integration of context-switching decoys, such as functional mini-games or complex puzzles within cloud environments, to degrade the operational efficiency and increase the cost of automated reconnaissance agents.",
+      "tags": [
+        "security",
+        "agents",
+        "research"
+      ]
+    },
     {
       "id": "534a152f98bc",
       "source": "techcrunch-ai",

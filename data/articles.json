@@ -1,6 +1,288 @@
 {
-  "updatedAt": "2026-12-14T04:19:09.322Z",
+  "updatedAt": "2026-12-15T10:45:04.368Z",
   "articles": [
+    {
+      "id": "2897132784fb",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "publishedAt": "2026-12-15T08:24:23.000Z",
+      "fetchedAt": "2026-12-15T10:42:16.058Z",
+      "contentText": null,
+      "summary": "Today's robots excel at planning tasks but struggle to execute those plans reliably or quickly. According to the text, watching internet data, videos, or relying on semantic understanding will not fix this limitation. Instead, robots must practice each job directly on their own physical bodies.",
+      "enterpriseAngle": "Product development teams building robotic systems must prioritize physical trial-and-error environments rather than relying solely on vision-based machine learning from internet videos.",
+      "beginner": "Robots are good at thinking about what to do, but they still struggle to actually move and perform physical tasks reliably.",
+      "advanced": "Transition policies from vision-based simulation to real-world hardware must account for embodiment constraints rather than relying purely on internet-scale video imitation.",
+      "tags": [
+        "research",
+        "hardware",
+        "learning"
+      ]
+    },
+    {
+      "id": "375bba7ee0e5",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Oracle thumbs its nose at AI bears, says it's ‘fully funded' through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "publishedAt": "2026-12-15T00:46:47.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "Oracle announced that it is fully funded through fiscal 2030 for its massive AI infrastructure build-out and completed its Abilene, Texas data center ahead of schedule. The company reported strong second-quarter revenue of $22.1 billion, though it posted negative free cash flow of $24.4 billion due to accelerated data center construction and heavy reliance on customer prepayments, vendor financing, and debt. Despite beating sales expectations, Oracle's remaining performance obligations and stock price reflect ongoing market anxieties regarding the sustainability of heavy AI spending.",
+      "enterpriseAngle": "Enterprise technology buyers should monitor Oracle's infrastructure capacity commitments and financial positioning closely, as large-scale cloud delivery timelines rely heavily on complex vendor financing and customer-provided hardware arrangements.",
+      "beginner": "Oracle is heavily funding its massive AI data center construction through 2030 by relying on outside debt, customer prepayments, and vendor financing.",
+      "advanced": "Factor Oracle's $638 billion in remaining performance obligations and heavy reliance on vendor-backed facilities into long-term cloud dependency and risk assessments.",
+      "tags": [
+        "enterprise",
+        "infrastructure",
+        "funding",
+        "product"
+      ]
+    },
+    {
+      "id": "1efe02627213",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "publishedAt": "2026-12-14T20:41:52.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "Perplexity has closed a new funding round at a $35 billion valuation, featuring substantial backing from Nvidia. The company revealed that enterprise business now accounts for nearly half of its revenue, driven heavily by agent tasks. This fundraising milestone highlights continued strong investor interest in enterprise-focused AI agents despite shifting consumer trends.",
+      "enterpriseAngle": "Enterprise teams should note that Perplexity's revenue is now nearly half enterprise-driven, with the vast majority of its massive token volume powering automated agent tasks.",
+      "beginner": "Perplexity raised new money at a massive $35 billion valuation because businesses are eagerly buying its AI tools.",
+      "advanced": "Track the shift toward agentic workflows, as Perplexity reports that 74% of its massive year-to-date token volume stems from computer or teammate agent tasks.",
+      "tags": [
+        "funding",
+        "enterprise",
+        "agents",
+        "product"
+      ]
+    },
+    {
+      "id": "596894ac2d3e",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "publishedAt": "2026-12-14T20:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:13.634Z",
+      "contentText": null,
+      "summary": "OpenAI and NORAD are continuing their collaboration to bring holiday-themed interactive activities to families through ChatGPT. The NORAD Holiday Workshop features three experiences allowing families to design custom elf outfits, imagine and visualize new toys, and create personalized holiday bedtime stories. These activities aim to provide simple and playful ways for parents and children to engage in creative storytelling and design.",
+      "enterpriseAngle": "This partnership highlights how consumer-facing brand activations can leverage generative AI capabilities like image generation and text creation to build engaging, seasonal experiences.",
+      "beginner": "OpenAI and NORAD are using ChatGPT to help families create custom holiday stories, toys, and elf designs.",
+      "advanced": "Integrate multimodal capabilities like image generation and interactive storytelling APIs to scale consumer-facing creative activations.",
+      "tags": [
+        "partnership",
+        "product"
+      ]
+    },
+    {
+      "id": "34a2aa26c804",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI's Skydive offers high-speed voice-controlled computer use",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "publishedAt": "2026-12-14T19:38:11.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "OpenAI has launched Skydive, a desktop ChatGPT feature that combines voice control and computer use to execute digital tasks at high speeds. The tool is exceptionally compute-intensive, consuming a $100 monthly user's token allowance within five hours of use. OpenAI developed a novel two-stage safety stack to monitor the real-time interactions for potential misbehavior without creating noticeable lag.",
+      "enterpriseAngle": "Organizations should prepare for significant infrastructure and token cost demands when integrating high-speed, real-time voice-driven automation tools. Security and development teams must also account for specialized real-time safety stacks like internal activation probes to monitor autonomous desktop actions safely.",
+      "beginner": "OpenAI released a feature called Skydive that lets you control your computer with your voice at very high speeds, though it currently uses a lot of computing power.",
+      "advanced": "When deploying high-frequency autonomous desktop agents, architects must account for extreme token consumption and implement low-latency safety mechanisms, such as dual-stage activation probes, to monitor real-time model behavior without introducing prohibitive execution lag.",
+      "tags": [
+        "model-release",
+        "agents",
+        "product",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "359b4009f9ec",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Apple says Siri Recap and Live Rewind won't ship with its latest software update",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "publishedAt": "2026-12-14T19:32:28.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "Apple has delayed the public release of its audio intelligence tools, Siri Recap and Live Rewind, while keeping them active in developer and public betas for further refinement. Meanwhile, the latest 27.3 software update rolls out other upgrades, including enhanced app integration for Siri, support for new languages, and a redesigned Health app. The update also brings a feature allowing users to circle items on screen with an Apple Pencil to ask questions or take action.",
+      "enterpriseAngle": "Product development teams rolling out complex consumer AI features should prioritize thorough user-interface testing and community feedback loops, utilizing beta phases to address usability concerns before global deployment.",
+      "beginner": "Apple decided to hold back two of its new audio-recording AI features for further improvement, but released several other Siri and app upgrades in its latest software update.",
+      "advanced": "When deploying on-device AI combined with private cloud compute, carefully balance feature readiness with public beta feedback to mitigate controversial UI patterns before general availability.",
+      "tags": [
+        "product",
+        "model-release"
+      ]
+    },
+    {
+      "id": "d84290cc0bf0",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "The AI clone economy",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "publishedAt": "2026-12-14T18:07:49.000Z",
+      "fetchedAt": "2026-12-15T10:42:16.058Z",
+      "contentText": null,
+      "summary": "This article discusses the emerging trend of AI clones, referencing an unsettling phone call with a semi-retired doctor in New Jersey. The piece explores the implications and experiences surrounding digital replication technologies.",
+      "enterpriseAngle": "Organizations must prepare for workforce and customer interaction challenges as AI cloning technologies become more prevalent, raising questions about identity verification and authenticity.",
+      "beginner": "AI clones are digital replicas of people that can interact with others.",
+      "advanced": "Evaluate the emerging identity and impersonation risks associated with generative AI clones in enterprise communication workflows.",
+      "tags": [
+        "product",
+        "research"
+      ]
+    },
+    {
+      "id": "6b47347d51fb",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "publishedAt": "2026-12-14T18:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:13.634Z",
+      "contentText": null,
+      "summary": "This article explores the challenges of governing frontier artificial intelligence through either rigid government approvals or toothless advisory assessments. It proposes using commercial insurance as a market-driven mechanism to balance safety and innovation, leveraging financial risk to incentivize accurate risk pricing and genuinely independent technical assessments.",
+      "enterpriseAngle": "Organizations developing frontier AI should monitor how future risk-underwriting models and mandatory insurance requirements could alter compliance workflows, liability structures, and relationships with independent technical assessors.",
+      "beginner": "The article suggests using commercial insurance instead of rigid government rules or toothless advice to safely manage frontier artificial intelligence development.",
+      "advanced": "Evaluate the viability of integrating market-based insurance mechanisms and financially backed independent auditors into your AI governance and deployment pipeline to manage liability without relying solely on state-led regulatory approvals.",
+      "tags": [
+        "governance",
+        "policy",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "159b9c9c724d",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "Startup Kara has raised $8.2 million in seed funding to use lab-grown diamonds for cooling AI computing chips. By replacing traditional copper heat components with thin diamond layers grown via chemical vapor deposition, the company aims to disperse heat faster than standard methods allow. Kara is currently shipping samples and securing pilot agreements while developing proprietary bonding processes to attach the diamond layers directly to silicon chips.",
+      "enterpriseAngle": "Enterprise infrastructure teams dealing with severe data center thermal bottlenecks should monitor hardware cooling innovations like diamond heat spreaders that allow denser chip packing without requiring a full facility redesign.",
+      "beginner": "A startup is using lab-grown diamonds to solve the massive overheating problem in AI data center chips.",
+      "advanced": "Evaluate upcoming thermal interface materials like diamond heat spreaders to mitigate thermal throttling and improve high-density AI server rack efficiency.",
+      "tags": [
+        "funding",
+        "infrastructure",
+        "hardware",
+        "product"
+      ]
+    },
+    {
+      "id": "b9eb9198d540",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Google's new Gemini agent takes on Muse and Instinct",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:15.854Z",
+      "contentText": null,
+      "summary": "Google is rolling out a new Gemini agent accessible through a dedicated tab that maintains context across a single conversation thread. The tool connects to Google apps like Calendar, Gmail, and Drive, allowing it to perform tasks such as researching products, placing orders, and even making phone calls on behalf of the user. Additionally, Google is expanding Gemini Live with real-time video capabilities and support for more than 70 languages.",
+      "enterpriseAngle": "As Google expands its ecosystem of overlapping consumer and enterprise AI agents, IT and product teams must carefully evaluate how these interconnected tools access internal data across apps like Workspace to maintain security and avoid workflow confusion.",
+      "beginner": "Google is releasing a new Gemini assistant that can manage tasks across multiple apps and even make phone calls for you.",
+      "advanced": "Architect workflows around unified context threads and multi-app connectors while accounting for overlapping agent capabilities in your deployment strategy.",
+      "tags": [
+        "agents",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "763f7b94f118",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "publishedAt": "2026-12-14T12:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:13.634Z",
+      "contentText": null,
+      "summary": "OpenAI highlights the risk that over-relying on advanced AI could erode human agency, independent judgment, and understanding. The company emphasizes that maintaining human comprehension and accountability must remain an explicit goal alongside pursuing material progress. To combat dependency, OpenAI outlines approaches like investing in research that enhances human understanding, keeping recursive self-improvement under human direction, and using models to help humans build better reasoning tools.",
+      "enterpriseAngle": "Organizations deploying advanced AI must proactively structure workflows and training to prevent skill atrophy and ensure human experts retain the capability to critically evaluate AI outputs.",
+      "beginner": "As artificial intelligence becomes more capable, we must ensure humans continue to understand and direct how it works rather than blindly depending on it.",
+      "advanced": "Prioritize alignment frameworks and model-assisted interpretability tools that actively expand human cognitive bounds and maintain rigorous oversight rather than fully automating away domain expertise.",
+      "tags": [
+        "research",
+        "policy",
+        "governance",
+        "learning"
+      ]
+    },
+    {
+      "id": "80eb9607f756",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:16.058Z",
+      "contentText": null,
+      "summary": "Drug companies spend billions annually on market research interviews with doctors to understand prescribing habits. A wave of startups is now paying physicians to create AI clones of themselves so pharmaceutical companies can interview the artificial versions instead for a cheaper and faster approach.",
+      "enterpriseAngle": "This trend signals a shift toward utilizing synthetic data and digital personas for market research and product validation in regulated industries.",
+      "beginner": "Pharmaceutical companies are beginning to use AI clones of doctors to conduct fast market research instead of interviewing real physicians.",
+      "advanced": "Evaluate the reliability and hallucination risks of utilizing LLM-based expert personas for high-stakes pharmaceutical market research and validation.",
+      "tags": [
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "b14c2b6f4293",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:13.634Z",
+      "contentText": null,
+      "summary": "Japanese technology company MIXI adopted OpenAI's Codex to streamline software development, game testing, and cross-functional prototyping. Employees across various departments, including non-engineers, use Codex to build working tools and prototypes, such as automated mobile game testing and hardware-software integrations for conversational robots. By establishing clear security and governance guidelines, MIXI enables safe experimentation while scaling AI adoption across the enterprise.",
+      "enterpriseAngle": "Organizations can democratize software prototyping across non-technical departments by pairing developer tools with robust internal governance, security rules, and cross-functional review processes. To safely scale such initiatives, enterprises should establish clear AI usage policies, designated internal ambassadors, and structured ROI tracking.",
+      "beginner": "Companies are using AI coding tools to help employees who have never written code before build software prototypes and test mobile games.",
+      "advanced": "Integrate AI coding agents with physical devices and SDKs via Model Context Protocol (MCP) to automate quality assurance and hardware-software prototyping workflows.",
+      "tags": [
+        "coding",
+        "product",
+        "enterprise",
+        "agents"
+      ]
+    },
+    {
+      "id": "9c6dcac455d4",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "fetchedAt": "2026-12-15T10:42:13.634Z",
+      "contentText": null,
+      "summary": "At the startup CodeRabbit, product designer Isabella Wang uses OpenAI's Codex to take her designs directly to production without waiting for traditional engineering handoffs. By using Codex, she created and shipped her first pull request on her very first day and later built a complex ASCII loading animation in a single afternoon. This workflow enables designers to independently create working previews, open pull requests, and manage code changes from start to finish.",
+      "enterpriseAngle": "Organizations can empower non-traditional roles like product designers to directly commit code and ship features, significantly accelerating product iteration cycles and reducing engineering bottlenecks.",
+      "beginner": "AI coding tools allow non-engineers to build and ship real software features entirely on their own.",
+      "advanced": "Integrate code-generation models directly into early-stage design workflows to compress the cycle from Figma mockups to production-ready pull requests.",
+      "tags": [
+        "product",
+        "coding",
+        "enterprise"
+      ]
+    },
     {
       "id": "e92df6d02485",
       "source": "techcrunch-ai",

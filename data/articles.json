@@ -1,6 +1,227 @@
 {
-  "updatedAt": "2026-12-16T06:29:07.913Z",
+  "updatedAt": "2026-12-16T21:39:43.321Z",
   "articles": [
+    {
+      "id": "57e55e4fa5c8",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "publishedAt": "2026-12-16T20:48:54.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Four state attorneys general are using existing laws like negligence and public nuisance to stop potentially dangerous frontier AI development. Instead of waiting for new safety legislation to be passed, they are applying traditional legal frameworks to address AI risks.",
+      "enterpriseAngle": "Organizations must prepare for potential legal liabilities under existing consumer protection and public nuisance laws, as state regulators are actively scrutinizing frontier AI deployments without waiting for new legislation.",
+      "beginner": "State officials are using old laws to control advanced AI rather than waiting for new rules to be written.",
+      "advanced": "Review compliance postures against existing state-level negligence and public nuisance statutes, as regulators leverage traditional legal doctrines for AI enforcement.",
+      "tags": [
+        "policy",
+        "governance"
+      ]
+    },
+    {
+      "id": "85874d110fab",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "publishedAt": "2026-12-16T20:40:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Nvidia CEO Jensen Huang faced intense political and public scrutiny in late 2026 after admitting to extramarital affairs, including one with an executive at an AI infrastructure company suspected of funneling chips to China. Following a brief ouster and subsequent reinstatement aided by political intervention, Huang outlined new compliance measures to prevent the illicit diversion of Nvidia hardware. Federal investigations and congressional hearings have continued to examine the security implications of these relationships and chip export controls.",
+      "enterpriseAngle": "Organizations managing critical AI infrastructure must re-evaluate their geopolitical exposure, supply chain compliance controls, and executive risk management policies. Nvidia's shift toward end-to-end system delivery and mandatory monitoring software signals stricter post-deployment tracking requirements for enterprise cloud customers.",
+      "beginner": "Nvidia's CEO faced a major scandal regarding personal relationships and national security concerns over AI chips, leading to tighter government oversight of how the company's hardware is distributed globally.",
+      "advanced": "Audit your organization's GPU supply chain verification processes and ensure compliance with emerging end-to-end monitoring standards and export control regulations.",
+      "tags": [
+        "security",
+        "enterprise",
+        "infrastructure",
+        "policy"
+      ]
+    },
+    {
+      "id": "5e3329be4c56",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "publishedAt": "2026-12-16T20:38:07.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Meta's AI agent Muse is rolling out in beta to Meta smart glasses in the U.S., allowing users to interact via natural voice conversations. The agent offers cross-device continuity and third-party service integration by leveraging the glasses' camera and microphone. While it provides hands-free assistance for tasks like workouts and booking, the eyewear also faces ongoing scrutiny regarding privacy, recording consent, and data training practices.",
+      "enterpriseAngle": "Product development teams building wearable or multimodal AI agents must account for robust privacy controls, such as blocking sensitive tasks without device authentication and ensuring tamper-proof recording indicators to maintain user trust.",
+      "beginner": "Meta is bringing its personalized AI assistant, Muse, to its smart glasses in the U.S. so you can interact hands-free using your voice.",
+      "advanced": "When deploying ambient AI agents on wearable hardware, integrate strict hardware-level safeguards like disabling optical capture upon physical tampering of indicator LEDs.",
+      "tags": [
+        "product",
+        "agents",
+        "consumer"
+      ]
+    },
+    {
+      "id": "21428610be62",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "publishedAt": "2026-12-16T19:13:34.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Cybersecurity startup Cyera has raised a $1 billion funding round, bringing its total valuation to $20 billion. The company provides an enterprise platform called Omni and a feature called Agent Guardian to monitor, approve, and control AI agent actions in real time. Founded in 2021 by veterans of Israel's Unit 8200, Cyera plans to use the new capital to expand its global reach.",
+      "enterpriseAngle": "As autonomous AI agents increasingly handle sensitive enterprise data, security teams need runtime control solutions like Cyera's platform to govern and restrict agent behaviors before actions are executed.",
+      "beginner": "Cybersecurity startup Cyera secured $1 billion in funding to help businesses safely monitor and control autonomous AI agents.",
+      "advanced": "Implement real-time governance platforms like Cyera's Agent Guardian to monitor data access and enforce runtime runtime controls on autonomous multi-agent workflows.",
+      "tags": [
+        "security",
+        "agents",
+        "funding",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "c8e5bc1811e8",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "publishedAt": "2026-12-16T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Cognition, the maker of the AI coding agent Devin, has acquired the security firm Zellic to expand its cybersecurity offerings. The acquisition includes Zellic's autonomous application-security agent, V12, marking Cognition's second cybersecurity acquisition in two months. Cognition is positioning itself to defend against a rising wave of automated, AI-driven cyber threats.",
+      "enterpriseAngle": "Enterprise security teams must prepare for automated, high-velocity attacks driven by malicious AI agents, prompting vendors to integrate autonomous red-teaming and triage bots directly into development pipelines.",
+      "beginner": "Cognition bought a security firm called Zellic to help its AI coding tools protect companies from automated cyberattacks.",
+      "advanced": "Incorporate autonomous red-teaming frameworks like Devin Red Team to stress-test your infrastructure against multi-vector agentic exploits before malicious swarms do.",
+      "tags": [
+        "security",
+        "agents",
+        "product"
+      ]
+    },
+    {
+      "id": "7df2261b845a",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "publishedAt": "2026-12-16T17:39:53.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.766Z",
+      "contentText": null,
+      "summary": "Google has agreed to a record $1 billion FTC settlement over claims it violated children's privacy laws by rolling out AI features to users under 13 without parental consent. As part of the agreement, Google will now allow K-12 school administrators and parents to switch off AI features like AI Overviews and use a traditional version of Google Search. This change reverses Google's earlier stance that AI and Search could not be separated because they were deeply integrated.",
+      "enterpriseAngle": "Organizations deploying AI tools targeted at minors or educational markets must prepare for strict regulatory enforcement regarding parental consent and data collection under laws like COPPA. Product teams should architect systems with modular controls that allow end-users or administrators to disable generative AI features when necessary.",
+      "beginner": "Google agreed to a massive FTC settlement and will now let schools and parents turn off AI features in Google Search for children.",
+      "advanced": "AI product architects must ensure strict compliance with children's privacy regulations by building granular toggle controls that decouple generative capabilities from core platform functionality when deploying software to regulated demographics.",
+      "tags": [
+        "policy",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "6d1aade10c4e",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:22.516Z",
+      "contentText": null,
+      "summary": "Google is introducing Gemini Titanium, a frontier cybersecurity model designed for advanced cyber defense and complex security-testing workflows. The model is being made available to approved partners through a strictly governed tier called Fairwind Beacon. Early evaluations show that Titanium successfully aids in automated vulnerability discovery, penetration testing, network hardening, and threat investigations.",
+      "enterpriseAngle": "Security and product teams can leverage Gemini Titanium to accelerate vulnerability patching, enhance automated penetration testing, and improve incident triage through tightly governed trusted partner programs.",
+      "beginner": "Google launched a specialized AI model called Gemini Titanium to help defend critical systems against advanced cyberattacks.",
+      "advanced": "Integrate Gemini Titanium into automated testing pipelines like Chrome's CodeMender or Wiz Red Agent to scale multi-component vulnerability discovery and reduce mean time to resolution.",
+      "tags": [
+        "model-release",
+        "security",
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "03613f4deef3",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "publishedAt": "2026-12-16T15:50:13.276Z",
+      "fetchedAt": "2026-12-16T21:37:21.666Z",
+      "contentText": null,
+      "summary": "Anthropic, HHMI Janelia, and Arm are expanding the Model Hardware Standard (MHS) to let AI agents safely control a wider range of physical devices, from low-power sensors to factory robots. Currently in research preview, MHS enables agents to operate and coordinate equipment across networks using a single interface with built-in safety limits. Partners like Infineon, Universal Robots, AWS, and Oracle are already integrating or exploring support for the standard before it goes open source.",
+      "enterpriseAngle": "Organizations can leverage MHS integration through cloud platforms like AWS and Oracle to securely connect AI agents to physical machinery, robotics, and sensors. This interoperability standard helps engineering teams safely automate workflows across diverse hardware fleets without custom integration layers.",
+      "beginner": "A new industry standard is being developed to help AI agents safely control physical hardware like robots and sensors from various manufacturers.",
+      "advanced": "Review the upcoming MHS open-source specifications and partner integrations from vendors like Infineon and AWS to evaluate how agentic workloads can directly interface with edge devices and resource-constrained microcontrollers.",
+      "tags": [
+        "agents",
+        "enterprise",
+        "partnership",
+        "infrastructure"
+      ],
+      "dateChecked": true
+    },
+    {
+      "id": "754c96374800",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "publishedAt": "2026-12-16T14:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.997Z",
+      "contentText": null,
+      "summary": "Recent internet traffic data confirms that automated bots now outnumber human users online for the first time. This headline finding comes from a yearly review published by the global internet company Cloudflare.",
+      "enterpriseAngle": "Organizations must continuously evaluate their bot management and security strategies as automated traffic increasingly dominates internet activity.",
+      "beginner": "Automated computer programs, known as bots, now make up a larger share of internet traffic than human users.",
+      "advanced": "Review Cloudflare's latest data to update rate-limiting and bot-mitigation policies against evolving non-human traffic patterns.",
+      "tags": [
+        "infrastructure",
+        "research"
+      ]
+    },
+    {
+      "id": "8a0274001126",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "publishedAt": "2026-12-16T13:30:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.997Z",
+      "contentText": null,
+      "summary": "Enterprise IT leaders are shifting away from a strict cloud-first strategy as they look to keep critical business systems closer to home. Gartner has identified hybrid computing as the top trend currently reshaping enterprise technology infrastructure.",
+      "enterpriseAngle": "Product and infrastructure teams must design architectures that seamlessly span both on-premises environments and the cloud to support modern AI workloads.",
+      "beginner": "Companies are rethinking their reliance on the cloud and moving toward a mix of local and cloud-based systems.",
+      "advanced": "Architect your hybrid infrastructure strategy to balance the performance and control demands of enterprise AI workloads against traditional cloud constraints.",
+      "tags": [
+        "enterprise",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "50a4dae2f9d5",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "publishedAt": "2026-12-16T13:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:24.997Z",
+      "contentText": null,
+      "summary": "Enterprises want to use artificial intelligence to extract new value from their data, but they face a major challenge in making more data accessible. Organizations must balance expanding their AI capabilities alongside looming post-quantum cryptography mandates without increasing the risk of exposing sensitive information.",
+      "enterpriseAngle": "Security teams must adopt advanced cryptographic standards and data access controls to protect sensitive assets while allowing AI systems to safely leverage enterprise data.",
+      "beginner": "Companies want to use AI with their data, but they must figure out how to do so securely without risking sensitive information leaks.",
+      "advanced": "Architect your data access pipelines and cryptographic controls to withstand post-quantum security mandates while safely feeding enterprise AI workflows.",
+      "tags": [
+        "security",
+        "enterprise"
+      ]
+    },
     {
       "id": "b4a7dbed6aa8",
       "source": "techcrunch-ai",
@@ -20,6 +241,46 @@
         "agents",
         "enterprise",
         "model-release"
+      ]
+    },
+    {
+      "id": "bab42aca1526",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:22.269Z",
+      "contentText": null,
+      "summary": "Deutsche Telekom has launched the Magenta AI Assistant, a live translation service integrated directly into its mobile network using OpenAI models and Codex. The feature enables real-time, full-duplex voice translation during phone calls without requiring users to download an app or purchase a special smartphone. By collaborating closely with OpenAI during development, the telecommunications company significantly accelerated its usual product release cycles.",
+      "enterpriseAngle": "This case study demonstrates how pairing foundation models with internal network infrastructure and developer tools like Codex enables enterprises to compress traditional multi-year product cycles into agile, parallel development workflows. Product teams can successfully deploy latency-critical, real-time AI features directly into core consumer offerings by collaborating closely with technology providers.",
+      "beginner": "Deutsche Telekom is using AI to provide live translation directly inside standard phone calls, letting people talk across language barriers without needing any special apps.",
+      "advanced": "Leverage code-generation tools like Codex and direct API access to co-develop products alongside foundational model iterations, enabling your engineering teams to rapidly optimize for low latency and high accuracy in real-time voice streaming environments.",
+      "tags": [
+        "enterprise",
+        "partnership",
+        "product"
+      ]
+    },
+    {
+      "id": "4c652b419848",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "publishedAt": "2026-12-16T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T21:37:22.269Z",
+      "contentText": null,
+      "summary": "Financial technology company Brex is testing OpenAI's Daybreak cybersecurity suite to accelerate its application security reviews. By reducing false alarms, the tool helps experienced security engineers spend less time on routine checks and more time on complex investigations. The initiative aims to catch security flaws faster without slowing down the rate at which developers ship code.",
+      "enterpriseAngle": "Enterprise security teams can deploy AI tools like Daybreak to streamline code reviews and filter out false alarms, helping them match developer output without compromising data controls. Such tools allow human engineers to focus their limited attention on high-complexity vulnerabilities and investigations.",
+      "beginner": "Brex is using a new AI tool to help its security team review code faster and catch flaws before they affect customers.",
+      "advanced": "Pilot Daybreak for application security triage in a single repository to reduce false positives, utilizing strict enterprise data retention controls and a human-in-the-loop review model.",
+      "tags": [
+        "security",
+        "enterprise",
+        "product"
       ]
     },
     {

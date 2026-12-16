@@ -1,6 +1,331 @@
 {
-  "updatedAt": "2026-12-15T10:45:04.368Z",
+  "updatedAt": "2026-12-16T06:29:07.913Z",
   "articles": [
+    {
+      "id": "b4a7dbed6aa8",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "publishedAt": "2026-12-16T03:42:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "Meta has launched its AI agent Muse in India, featuring local integrations with popular delivery, travel, and health apps alongside UPI payment support. The release follows Meta's decision to restrict rival third-party AI agents from WhatsApp and comes as the company expands Muse internationally following its U.S. debut. Muse is available with a free tier as well as paid Power and Maximum subscription tiers.",
+      "enterpriseAngle": "Product teams integrating compute-intensive consumer agents must architect dedicated virtual machine infrastructures while balancing free-tier monetization with high operational scaling costs.",
+      "beginner": "Meta is rolling out its personal AI assistant app, Muse, to users in India after removing competing AI tools from WhatsApp.",
+      "advanced": "Architecting consumer agents requires balancing compute-heavy dedicated virtual machine provisioning with localized API integrations and sustainable freemium tiering.",
+      "tags": [
+        "product",
+        "agents",
+        "enterprise",
+        "model-release"
+      ]
+    },
+    {
+      "id": "6e041aacb596",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "Allstate has confirmed in an SEC filing that a massive technology outage affecting its systems and website was caused by AI-driven cyberattacks. The incident forced the company to take critical applications offline, leading to widespread customer frustration and business disruption for agents. While Allstate stated it does not expect a material financial impact, it is offering financial assistance to affected agents to help cover operating expenses.",
+      "enterpriseAngle": "This incident highlights the growing threat of automated, AI-driven cyberattacks targeting critical enterprise infrastructure and forcing unplanned emergency downtime. Security teams must account for faster, more sophisticated threat vectors that can severely disrupt operations and customer-facing availability.",
+      "beginner": "Allstate revealed that a major system outage affecting its website and customer services was caused by AI-driven cyberattacks.",
+      "advanced": "Security teams should integrate automated threat detection mechanisms capable of identifying and neutralizing rapid AI-driven cyberattacks before they necessitate emergency system isolation.",
+      "tags": [
+        "security",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "8d295b7ed0b6",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Goodfire, one of OpenAI's safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "AI safety startup Goodfire has raised a $200 million Series C funding round led by NEA, valuing the company at $2.1 billion. The firm embeds within major AI labs like OpenAI to audit and interpret model behavior in order to improve safety alignment. Co-founder and CEO Eric Ho stated that solving interpretability will allow them to monitor internal signals, debug misalignment during training, and design values-aligned models.",
+      "enterpriseAngle": "Organizations relying on foundational AI models should monitor how emerging interpretability tools and third-party audit procedures can validate model behavior and improve safety compliance. Product and security teams can leverage these advancements to better anticipate and mitigate unpredictable model actions.",
+      "beginner": "An AI startup that helps companies understand and safely control how artificial intelligence thinks has raised a massive $200 million.",
+      "advanced": "Integrate mechanistic interpretability research and third-party audit frameworks into your model training pipelines to monitor internal signals and proactively debug misalignment at its source.",
+      "tags": [
+        "funding",
+        "security",
+        "research",
+        "partnership"
+      ]
+    },
+    {
+      "id": "497001d711c5",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "publishedAt": "2026-12-15T21:35:30.333Z",
+      "fetchedAt": "2026-12-16T06:25:38.667Z",
+      "contentText": null,
+      "summary": "Anthropic has published a set of policy principles advocating for laws that require frontier AI companies to embed independent verification organizations (IVOs) inside their operations. These outside evaluators would assess severe catastrophic risks and evaluate safety practices with internal-level access, helping governments make evidence-based decisions. The company urges policymakers to pass such legislation in 2027 to ensure public accountability as AI capabilities advance.",
+      "enterpriseAngle": "Enterprise security and product development teams should prepare for potential 2027 mandates that require granting external, on-site evaluators deep access to internal systems, model weights, and safety protocols to assess catastrophic risks.",
+      "beginner": "Anthropic wants laws that place independent outside experts inside leading AI companies to watch for severe risks and check safety practices.",
+      "advanced": "Advocate for and anticipate regulatory frameworks requiring access provisions for Independent Verification Organizations (IVOs) to audit frontier models exceeding 10²⁵ FLOPs against catastrophic risks.",
+      "tags": [
+        "policy",
+        "governance",
+        "research"
+      ],
+      "dateChecked": true
+    },
+    {
+      "id": "afce8991c68d",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "publishedAt": "2026-12-15T21:34:10.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "Nvidia has released its first open-weight decision model called Nemotron 3.5 Decision, joining other tech giants in challenging the Jev model. Decision models are fast, inexpensive alternatives to traditional large language models used for handling simple, repetitive tasks alongside AI agents. Nvidia's version is customizable, optimized for its own hardware, and available for hosting across major cloud providers and neoclouds.",
+      "enterpriseAngle": "Enterprises and product development teams can utilize Nvidia's open-weight decision model to cost-effectively automate repetitive workflows and probability assessments while routing low-confidence tasks to larger models or humans. Security teams should note that the model includes pre-action checks designed to validate agent behaviors before execution.",
+      "beginner": "Nvidia released a new, smaller type of AI model designed to quickly and cheaply handle simple, repetitive tasks instead of using massive language models.",
+      "advanced": "Deploy Nvidia's open-weight Nemotron 3.5 Decision model on local infrastructure or neoclouds to post-train on proprietary enterprise data, leveraging its built-in safety checks and confidence-based routing to larger LLMs for complex edge cases.",
+      "tags": [
+        "model-release",
+        "enterprise",
+        "agents",
+        "hardware"
+      ]
+    },
+    {
+      "id": "6efa88f56a07",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "publishedAt": "2026-12-15T20:49:47.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "A new self-replicating computer virus called AI-Hulud targets coding agents by poisoning configuration files like Markdown instructions. Because these files are automatically loaded and lack traditional security controls, the virus can compromise repositories and steal credentials without requiring developers to manually install malicious packages. This emerging threat highlights vulnerabilities in fast-moving AI software development environments.",
+      "enterpriseAngle": "Security teams must urgently implement scanning, version control, and rigorous guardrails for AI configuration files to prevent automated supply-chain attacks on coding agents.",
+      "beginner": "A newly discovered computer virus can spread through automated configuration files used by AI coding assistants, bypassing traditional software security checks.",
+      "advanced": "Audit and secure AI agent configuration files—such as Markdown instructions and project-level context files—by applying version control, strict access policies, and automated malware scanning similar to traditional software supply-chain controls.",
+      "tags": [
+        "security",
+        "agents",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "14ad14ef5dcc",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "publishedAt": "2026-12-15T20:28:45.000Z",
+      "fetchedAt": "2026-12-16T06:25:41.449Z",
+      "contentText": null,
+      "summary": "Startup Tuesday Labs is developing a small humanoid robot called Voxel designed for home assistance, such as tidying up. While the robot cannot yet reliably perform chores, the company prioritized personality and expressive motions—developed with a Pixar animator—to charm consumers and drive user engagement. Tuesday Labs plans to rely on advancements from frontier AI labs to power the robot's eventual software while aiming for a 2028 delivery price point of $20,000.",
+      "enterpriseAngle": "Hardware startups targeting the home robotics market are increasingly focusing on human-robot interaction and aesthetic design to build consumer demand while waiting for physical AI models to mature in capability.",
+      "beginner": "A robotics startup is designing its home robot's personality and appearance first to charm users, hoping that future AI software will eventually make it capable of doing chores.",
+      "advanced": "Focus on decoupling hardware integration and deployment evaluations from foundation model development, leveraging external physical AI advancements while concentrating on user experience and form factor.",
+      "tags": [
+        "product",
+        "hardware",
+        "research"
+      ]
+    },
+    {
+      "id": "12a1b36de72c",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Disrupting a deceptive recruitment operation",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "publishedAt": "2026-12-15T19:10:55.553Z",
+      "fetchedAt": "2026-12-16T06:25:38.809Z",
+      "contentText": null,
+      "summary": "Anthropic, OpenAI, and Meta disrupted a deceptive recruitment operation run by a Moscow-based front company that lured vulnerable job seekers from developing countries into frontline military service for Russia. The network used Meta social platforms to target victims and employed Claude for administrative tasks, software development, crafting recruitment scripts, and building a monitoring mobile app. The tech companies have banned the associated accounts, shared threat intelligence, and developed new detection methods to prevent further abuse.",
+      "enterpriseAngle": "This incident highlights how malicious actors weaponize commercial AI models and social platforms for large-scale administrative automation, social engineering, and human exploitation. Enterprise security teams must implement robust behavioral monitoring and cross-platform threat sharing to detect sophisticated multi-stage front operations abusing their infrastructure.",
+      "beginner": "Major tech companies caught and shut down a fraudulent network that used AI and social media to trick job seekers into becoming frontline soldiers.",
+      "advanced": "Threat intelligence teams should ingest the multi-platform indicators associated with this deceptive recruitment campaign to refine behavioral classifiers targeting back-office AI abuse, including automated script generation, pipeline tracking software development, and malicious mobile app construction.",
+      "tags": [
+        "security",
+        "agents",
+        "partnership",
+        "enterprise"
+      ],
+      "dateChecked": true
+    },
+    {
+      "id": "3234257a61f6",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.625Z",
+      "contentText": null,
+      "summary": "Even a hypothetical superintelligent AI cannot completely replace human decision-making due to the ongoing communication costs and mental bandwidth required to process constant advice. While AI can easily handle asynchronous tasks like drafting code or memos, live and high-tempo situations force humans to retain a personal judgment bubble. Conversely, superadvisors can actually widen this bubble in specialized domains by giving everyday users the expert knowledge needed to make their own choices.",
+      "enterpriseAngle": "Product development teams must account for human cognitive bottlenecks and communication friction when designing real-time AI assistants, as relentless micro-guidance can overwhelm users rather than help them.",
+      "beginner": "Even the smartest AI cannot make every decision for you because listening to and processing advice takes time and mental energy.",
+      "advanced": "When architecting real-time AI tools, evaluate the communication overhead and cognitive load imposed on users during high-tempo tasks to avoid creating unusable, overly intrusive experiences.",
+      "tags": [
+        "research",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "4474ad40f155",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.625Z",
+      "contentText": null,
+      "summary": "OpenAI demonstrates dynamic weird machine programming, a technique where an AI model adapts its payload and exploit strategy in real time based on the live target's memory state. In tests against an NGINX HTTP/2 vulnerability, GPT-6 Cyber achieved reliable code execution where traditional static exploits consistently failed. This capability changes how vulnerability exploitability should be assessed, as attackers no longer need to rely on a single rigid script for diverse configurations.",
+      "enterpriseAngle": "Security teams must incorporate AI-assisted exploitation testing into their vulnerability triage and patch management processes because vulnerabilities previously considered difficult to exploit may now be reliably compromised in the wild.",
+      "beginner": "AI models can now adapt cyber attacks in real time based on how a target computer system is currently behaving.",
+      "advanced": "Security practitioners should re-evaluate CVSS prioritization using AI-driven exploitability metrics to account for dynamic payload adjustment against varying heap layouts and configurations.",
+      "tags": [
+        "security",
+        "research",
+        "model-release"
+      ]
+    },
+    {
+      "id": "116f61e384ea",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.925Z",
+      "contentText": null,
+      "summary": "Google is introducing a redesigned and more powerful creative agent in Google Flow for Google AI Ultra subscribers. The agent can plan, generate, score, and edit multi-step videos up to 60 seconds long within a single chat thread. Users can map out shot lists, upload exact brand logos, generate voiceovers, add soundtracks, and make targeted edits without restarting the entire project.",
+      "enterpriseAngle": "Product development teams can leverage multi-step creative agents to streamline marketing asset production and ensure brand consistency by uploading exact logos and reference imagery directly into the workflow. This highlights how generative video tools are evolving from single-shot generation to comprehensive, end-to-end production pipelines.",
+      "beginner": "Google Flow now features an AI agent that can help you plan, create, and edit complete 60-second videos through a simple chat conversation.",
+      "advanced": "Evaluate Google Flow's multi-step orchestration capabilities—including its integration of web context, localized image grounding, and targeted clip-level editing—for potential adoption in automated enterprise content pipelines.",
+      "tags": [
+        "agents",
+        "product",
+        "model-release"
+      ]
+    },
+    {
+      "id": "c061f56dae5c",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:40.087Z",
+      "contentText": null,
+      "summary": "Google DeepMind has announced Lyria 4, a new music generation model designed to act as a collaborative studio partner rather than a simple text-to-audio tool. The model plans structured song outlines with timestamps before generating audio, allowing users to build tracks around their own voice or instrument recordings. It also introduces advanced editing features like section rewriting, stem swapping, and genre shifting without requiring users to restart from scratch.",
+      "enterpriseAngle": "Product development teams can integrate Lyria 4 via the Gemini API, Google AI Studio, and Gemini for business to embed advanced audio creation and editing capabilities into applications. This opens up enterprise use cases in media production, advertising, and workflow automation for audio.",
+      "beginner": "Lyria 4 is a new AI music model that lets you edit specific parts of a song or use your own voice and recordings as a starting point, rather than forcing you to generate a track all at once from a single text prompt.",
+      "advanced": "Utilize Lyria 4's timestamped song planning and stem-level in-painting via the Gemini API to programmatically isolate, swap, or re-orchestrate audio tracks while preserving underlying arrangement continuity.",
+      "tags": [
+        "model-release",
+        "product"
+      ]
+    },
+    {
+      "id": "49283106f727",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "Introducing Lyria 4 in Google Flow Music",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:40.087Z",
+      "contentText": null,
+      "summary": "Google DeepMind has introduced Lyria 4, its newest music generation model, in Google Flow Music. The model provides artists and creators with advanced creative control, including audio references, stem editing, and melody-preserving lyric translation. It also incorporates SynthID watermarking to ensure transparency and provenance for generated tracks.",
+      "enterpriseAngle": "Product teams developing generative media tools must integrate granular editing features like stem isolation and robust provenance watermarking, such as SynthID, to address creative control and intellectual property compliance requirements.",
+      "beginner": "Google's new Lyria 4 music model helps you create and edit songs using voice prompts, hummed melodies, and precise instrument controls without starting over.",
+      "advanced": "When deploying generative audio workflows, leverage structured multi-turn planning architectures like Lyria 4's outline mapping alongside native SynthID watermarking for reliable provenance tracking.",
+      "tags": [
+        "model-release",
+        "product"
+      ]
+    },
+    {
+      "id": "4a027f04eea3",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.925Z",
+      "contentText": null,
+      "summary": "Google is highlighting how its Gemini 4 models and Google Antigravity agent platform help scientists accelerate research across fields like quantum physics, protein structure prediction, and enzyme engineering. Researchers are using these agentic workflows to verify complex mathematical proofs, improve the accuracy of protein structures, and speed up simulations. More than 10,000 researchers are currently testing these tools through a free-of-charge access pilot.",
+      "enterpriseAngle": "Product development and research teams can leverage agentic AI workflows to automate complex technical steps, handle multi-step simulations, and significantly accelerate domain-specific R&D cycles.",
+      "beginner": "Google is using advanced AI models and agent platforms to help scientists solve complex problems in physics, biology, and software simulation much faster than before.",
+      "advanced": "Deploy domain-specific agent swarms paired with formal verification tools like Lean 4 to automate hypothesis generation, code synthesis, and wet-lab validation pipelines.",
+      "tags": [
+        "research",
+        "agents",
+        "model-release",
+        "science"
+      ]
+    },
+    {
+      "id": "d2e5e381a1ad",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.925Z",
+      "contentText": null,
+      "summary": "Google, Google DeepMind, and MIT FutureTech analyzed over one million scientific AI interactions and surveyed more than 1,600 scientists to understand how research is changing. The findings show that nearly 80 percent of scientists using AI save an average of eight hours a week, with many reporting that AI helps them tackle previously impossible questions. However, researchers also noted new bottlenecks, such as a backlog of untested hypotheses and the need to spend significant time verifying outputs.",
+      "enterpriseAngle": "Product and R&D teams should note that researchers are increasingly pairing general-purpose orchestrator agents with specialized domain tools, highlighting a clear enterprise demand for flexible, multi-tool AI workflows. At the same time, organizations must account for downstream validation bottlenecks and output verification overhead when deploying AI in complex technical domains.",
+      "beginner": "New data shows that scientists are widely using AI to save hours each week, generate hypotheses, and tackle complex research questions they could not explore before.",
+      "advanced": "Practitioners should design agentic architectures capable of orchestrating domain-specific tools, while addressing emerging bottlenecks like hypothesis validation backlogs and output verification overhead.",
+      "tags": [
+        "research",
+        "agents",
+        "enterprise",
+        "partnership"
+      ]
+    },
+    {
+      "id": "aaba4e5903a3",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.925Z",
+      "contentText": null,
+      "summary": "Google released its ATLAS 2.0 report analyzing 60 million de-identified AI interactions across 151 countries to examine global adoption trends. The data shows that young adults are adopting AI at twice the rate of older demographics, and workers across 90 percent of global occupations now use AI for everyday tasks like writing, planning, and data analysis. The findings also reveal that internet access is the primary barrier to adoption, while active users worldwide engage with the tools at similar depths.",
+      "enterpriseAngle": "Enterprise strategy and product teams should note that AI adoption spans 90 percent of global employment, with a small subset of shared tasks driving most usage and non-OECD users heavily relying on multimodal prompts. This highlights an expanding, diverse user base that relies on AI across both desk and physical trades.",
+      "beginner": "A massive new global study of 60 million AI interactions shows that young adults are leading adoption, and workers across almost all jobs are using AI for everyday tasks.",
+      "advanced": "Analyze regional disparities driven by internet access rather than user intent, and leverage multimodal and mobile usage patterns observed in non-OECD markets to guide localized product development.",
+      "tags": [
+        "research",
+        "enterprise",
+        "learning"
+      ]
+    },
     {
       "id": "2897132784fb",
       "source": "mit-tr-ai",
@@ -19,6 +344,47 @@
         "research",
         "hardware",
         "learning"
+      ]
+    },
+    {
+      "id": "b998739adf02",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.625Z",
+      "contentText": null,
+      "summary": "E-commerce platform Meesho built an automated code review system called mReview using OpenAI's GPT-6.1 Sol and the Codex SDK. The system uses multiple AI agents to read code, check for bugs and performance issues across dependent services, and filter out false alarms before posting relevant feedback. Low-risk pull requests are automatically approved once all comments are resolved, while higher-risk changes are flagged for human review.",
+      "enterpriseAngle": "Engineering teams can scale automated code review and maintain quality by deploying multi-agent systems that evaluate cross-service impacts, filter false positives, and reserve human oversight for high-risk changes.",
+      "beginner": "Companies are using AI agents to automatically review software code and catch hidden bugs before changes are finalized.",
+      "advanced": "Leverage specialized multi-agent architectures with reasoning models to trace code dependencies, filter false positives, and safely automate low-risk pull request approvals.",
+      "tags": [
+        "product",
+        "agents",
+        "coding",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "6276ecf02783",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "publishedAt": "2026-12-15T06:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.625Z",
+      "contentText": null,
+      "summary": "In 2026, AI usage accelerated rapidly across businesses, but a widening gap emerged between typical companies and top-performing frontier firms. While typical firms doubled their usage, the top 10% of enterprises generated significantly more output tokens per user and heavily adopted agentic products across industries like finance, manufacturing, and law. These leading firms are redefining everyday work by using multiple AI agents in parallel to handle complex, resource-intensive tasks.",
+      "enterpriseAngle": "Product development and enterprise leadership teams must bridge the growing adoption gap by moving beyond basic chat interfaces and integrating multi-agent workflows into diverse business functions. Organizations should actively equip departments across engineering, legal, and administration to delegate complex, multi-step operations to AI agents.",
+      "beginner": "Top-performing companies are increasingly using automated AI agents to handle complex workplace tasks rather than just chatting with AI.",
+      "advanced": "To close the 8.1x frontier gap, enterprises must transition from isolated chat prompts to coordinated multi-agent architectures that automate end-to-end workflows like code migrations and compliance reviews.",
+      "tags": [
+        "enterprise",
+        "agents",
+        "product"
       ]
     },
     {
@@ -281,6 +647,27 @@
         "product",
         "coding",
         "enterprise"
+      ]
+    },
+    {
+      "id": "e7d1442e1656",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "fetchedAt": "2026-12-16T06:25:39.625Z",
+      "contentText": null,
+      "summary": "Ollive AI is building an insurance and liability layer for AI agents using OpenAI's Decisions API and Codex. The system monitors live agent interactions to flag regulatory and contractual violations, while developers use Codex to trace issues and test fixes.",
+      "enterpriseAngle": "Organizations deploying customer-facing AI agents can leverage tools like Ollive AI and the Decisions API to audit agent behavior at scale, ensure regulatory compliance, and automatically test code fixes before pushing updates.",
+      "beginner": "Ollive AI uses OpenAI tools to check whether automated AI agents follow strict rules and privacy laws during customer conversations.",
+      "advanced": "Integrate OpenAI's Decisions API and Codex into your agent pipeline to programmatically evaluate conversation logs against formal requirements and automatically test corrective patches.",
+      "tags": [
+        "product",
+        "agents",
+        "enterprise",
+        "coding"
       ]
     },
     {

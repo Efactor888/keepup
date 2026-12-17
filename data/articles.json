@@ -1,6 +1,267 @@
 {
-  "updatedAt": "2026-12-16T21:39:43.321Z",
+  "updatedAt": "2026-12-17T18:19:38.876Z",
   "articles": [
+    {
+      "id": "c8e41075ba2c",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "publishedAt": "2026-12-17T18:09:35.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Lovable, a no-code AI builder, now allows users to create and launch native iOS and Android applications using text and voice prompts. The platform handles everything from prompt-based creation and backend setup to testing and store submission assistance. Built using Expo and React Native, the feature is available across all subscription plans.",
+      "enterpriseAngle": "Product development teams can leverage prompt-based native mobile generation to rapidly prototype, test, and ship cross-platform applications without traditional mobile engineering overhead.",
+      "beginner": "You can now use AI prompts to build and submit real mobile apps for your phone without knowing how to code.",
+      "advanced": "Utilize integrated Expo and React Native workflows to streamline prompt-to-app-store pipelines, incorporating reviewer feedback directly back into the generation loop.",
+      "tags": [
+        "product",
+        "coding",
+        "model-release"
+      ]
+    },
+    {
+      "id": "6c5f962414b2",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Meta's Muse wants to be the voice of your app",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "publishedAt": "2026-12-17T18:00:31.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Meta has released its Muse Realtime Voice model to developers via an API, allowing them to integrate speech-to-speech voice agents into their applications. The model, which previously powered the Muse assistant, features over 200 preset voices and customizable personality options. Meta is positioning the low-cost model to compete with similar voice offerings from Google and OpenAI.",
+      "enterpriseAngle": "Product development teams can now integrate Meta's speech-to-speech API into their applications to offer low-latency, customizable voice interactions for end users.",
+      "beginner": "Meta is making the speech technology behind its digital assistant available to outside developers so they can add voice controls to their own apps.",
+      "advanced": "Evaluate Muse Realtime Voice against existing alternatives like Gemini 4 Live and GPT-Live-1 by benchmarking its low-level reasoning latency, cost-per-token, and tool-use integration capabilities.",
+      "tags": [
+        "model-release",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "b7179f5afc54",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "publishedAt": "2026-12-17T18:00:08.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Anthropic has updated Claude's voice mode to allow users to trigger complex tasks like presentations and spreadsheets while continuing to talk. The update also introduces multi-language dictation across 60 languages, a Quick Write feature for drafting emails, and a Live Translate capability for mobile devices. Anthropic noted that audio is not stored and data is not used for model training.",
+      "enterpriseAngle": "Product development teams integrating voice workflows should evaluate how multimodal interfaces handle background task execution and permission scopes. The strict data handling assurances provide a compliant framework for enterprise deployment.",
+      "beginner": "Claude's voice mode can now execute complex tasks, draft emails through dictation, and translate conversations in real-time.",
+      "advanced": "Review Anthropic's new permission-gated context retrieval and non-persistent audio telemetry model when designing enterprise-grade, voice-driven automation agents.",
+      "tags": [
+        "product",
+        "model-release"
+      ]
+    },
+    {
+      "id": "8a351246812d",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia's board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "publishedAt": "2026-12-17T17:42:57.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Nvidia's board leadership has been asked by U.S. senators to testify publicly next January regarding allegations that advanced AI chips were smuggled into China. The bipartisan inquiry targets export control compliance and the handling of chip diversions by customers. Senators have warned that subpoenas will be issued if the board members decline to attend voluntarily.",
+      "enterpriseAngle": "Organizations relying on high-performance hardware must closely monitor regulatory shifts, export compliance controls, and geopolitical scrutiny surrounding hardware supply chains. Increased oversight could introduce friction or changes in how advanced AI chips are procured and distributed globally.",
+      "beginner": "U.S. lawmakers are demanding that Nvidia leaders publicly answer questions about how restricted AI microchips ended up in China.",
+      "advanced": "Review enterprise vendor risk management and hardware compliance pipelines to ensure adherence to shifting export controls and mitigate supply chain vulnerabilities related to third-party chip diversion.",
+      "tags": [
+        "policy",
+        "infrastructure",
+        "hardware"
+      ]
+    },
+    {
+      "id": "7379159793ef",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.310Z",
+      "contentText": null,
+      "summary": "OpenAI published its global post-election report detailing efforts to support voters, combat misuse, and equip defenders during the 2026 election cycle. The company focused on providing accurate, politically neutral, and traceable election information through partnerships with organizations like Democracy Works and The Associated Press. OpenAI also enforced system safeguards and engaged with stakeholders to anticipate risks and protect election integrity.",
+      "enterpriseAngle": "Enterprise teams should implement structured data partnerships and robust guardrails to ensure information reliability and political neutrality in AI deployments. Proactive red teaming and continuous safeguard evaluations are vital for mitigating misuse risks during high-stakes public events.",
+      "beginner": "OpenAI's report shows how AI tools can be designed to provide voters with accurate, neutral, and trusted information during elections.",
+      "advanced": "Evaluate model responses against authoritative external data sources like AP and Democracy Works to minimize hallucination risks in high-stakes domain-specific queries.",
+      "tags": [
+        "policy",
+        "research",
+        "product",
+        "partnership"
+      ]
+    },
+    {
+      "id": "224080d5625f",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.517Z",
+      "contentText": null,
+      "summary": "Google has released EmbeddingGemma for Biomedicine, an open, lightweight multimodal embedding model designed to unify medical images, clinical text, and single-cell data. The model helps health AI developers build private, local search, classification, and retrieval-augmented generation workflows without sensitive data leaving their infrastructure. It is modular, runs efficiently on local hardware or offline, and outperforms various specialized models across multiple biomedical benchmarks.",
+      "enterpriseAngle": "Healthcare and enterprise development teams can use this lightweight model to implement secure, on-premises RAG and agentic workflows that keep sensitive patient data within local firewalls.",
+      "beginner": "Google introduced a specialized, open AI tool for healthcare that connects medical images and clinical notes so hospitals can search patient data privately and locally.",
+      "advanced": "Deploy EmbeddingGemma for Biomedicine with MedGemma 2 to power private, offline multimodal RAG workflows, leveraging Matryoshka Representation Learning to truncate vector dimensions and reduce index storage costs.",
+      "tags": [
+        "model-release",
+        "enterprise",
+        "research",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "5004236b2894",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.517Z",
+      "contentText": null,
+      "summary": "Google is launching the Google Finance app globally on iOS, offering real-time market data, customizable watchlists, and interactive charts. The app allows users to track portfolios, view asset allocation, and automatically sync data between mobile and web platforms. It also includes an AI-powered feature to answer financial questions, unpack market trends, and provide context on portfolios.",
+      "enterpriseAngle": "Product development teams can look at this integration of conversational AI features into consumer financial tracking as an example of scaling real-time data synthesis and AI-powered insights across mobile platforms.",
+      "beginner": "You can now track your investments, view real-time market data, and ask AI questions about stocks using the new Google Finance app on iOS.",
+      "advanced": "When deploying consumer-facing conversational AI features that parse real-time external data, ensure robust grounding through web links and synchronized cross-platform state management.",
+      "tags": [
+        "product",
+        "model-release"
+      ]
+    },
+    {
+      "id": "a504ee614efa",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.612Z",
+      "contentText": null,
+      "summary": "Google.org and Google DeepMind have launched a new research activation fund to help nine scientific teams validate AI-generated hypotheses in physical laboratories. The initiative provides researchers with funding, computing power, and advanced Gemini models to address challenges in areas like cancer treatment, disease-resistant crops, and vaccine stability. By bridging the gap between digital predictions and real-world experiments, the fund aims to accelerate critical discoveries in global health and sustainability.",
+      "enterpriseAngle": "Organizations developing domain-specific agentic AI should note how pairing LLMs with execution resources and grant funding helps overcome real-world validation bottlenecks. Product development teams can look to this model of combining frontier models with domain workflows to accelerate applied outcomes in complex industries.",
+      "beginner": "Google is giving scientists money, computing power, and advanced AI tools to help them quickly test and prove new medical and agricultural ideas in real laboratories.",
+      "advanced": "Utilize agentic AI harnesses like Gemini-powered scientific agents to generate high-conviction hypotheses, and leverage targeted compute and funding grants to clear laboratory validation bottlenecks in R&D.",
+      "tags": [
+        "agents",
+        "research",
+        "enterprise",
+        "science"
+      ]
+    },
+    {
+      "id": "c2e6e3b30e96",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Hardware startup Pocket has sold more than 600,000 of its credit-card-style note-taking devices and reached $200 million in annualized run-rate revenue. The company plans to introduce an AI agent at CES next month that can automate workflows like drafting emails and managing schedules based on captured conversations. Pocket aims to retain user context on its own system of record rather than losing it to external chatbots like ChatGPT or Claude.",
+      "enterpriseAngle": "Organizations evaluating hardware-integrated AI should monitor how specialized devices capture offline context and integrate with internal communication channels like Slack. As note-taking tools evolve into systems of record with agentic automation, security and product teams must assess how these devices handle sensitive workplace conversations and automated actions.",
+      "beginner": "Pocket is a popular device that records conversations and uses AI to help you manage your notes and daily work tasks.",
+      "advanced": "Architect your workflow systems to retain offline context locally rather than leaking proprietary conversational data to general-purpose third-party LLMs.",
+      "tags": [
+        "hardware",
+        "agents",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "dd7959584f00",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Frontier labs aren't opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.353Z",
+      "contentText": null,
+      "summary": "Independent evaluators are struggling to get the access needed to test consumer AI chatbots for mental health and addiction risks. While frontier labs sometimes grant limited access for alignment issues, legal and technical barriers prevent automated testing of public-facing apps. This leaves the public dependent on internal developer testing rather than rigorous third-party safety assessments.",
+      "enterpriseAngle": "Organizations deploying consumer-facing AI products must recognize that reliance on internal testing leaves a blind spot for mental health and societal risks, potentially exposing them to product liability and trust issues as independent safety verification remains blocked.",
+      "beginner": "Independent researchers cannot easily test popular AI chatbots for safety risks because tech companies block automated evaluation tools on their apps.",
+      "advanced": "Establish formal legal and technical safe harbors for independent safety auditors, recognizing that traditional anti-scraping and anti-bot barriers inadvertently prevent rigorous third-party assessment of downstream product risks.",
+      "tags": [
+        "research",
+        "policy",
+        "product"
+      ]
+    },
+    {
+      "id": "c4b0537d737b",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.517Z",
+      "contentText": null,
+      "summary": "Google collaborated with artists, filmmakers, and museums throughout 2026 to shape generative AI tools like Google Flow and Lyria 4 around real creative workflows. These partnerships demonstrated how AI can help reconstruct unfilmed historical moments, preserve distinct artistic styles, and support collaborative production studios while keeping creators in control. Ultimately, the initiatives emphasize that tools require human vision and intent to successfully translate ideas into craft.",
+      "enterpriseAngle": "Product development teams building generative tools should prioritize co-creation with end-users to avoid homogenized outputs and ensure deep integration into existing production workflows. Maintaining strict user control over authorship, style adaptation, and project timelines is essential for enterprise adoption in creative sectors.",
+      "beginner": "Google worked directly with artists and filmmakers in 2026 to build AI tools that preserve human creativity and distinct personal styles rather than replacing them.",
+      "advanced": "Fine-tune custom models on proprietary human-crafted data and implement precise video-to-video pose and style controls to overcome the homogenized default outputs of generative models.",
+      "tags": [
+        "product",
+        "research"
+      ]
+    },
+    {
+      "id": "7cd4eaa9f5b9",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "fetchedAt": "2026-12-17T18:17:00.635Z",
+      "contentText": null,
+      "summary": "The year 2026 brought massive changes to artificial intelligence, including complex applications in mathematics, self-improvement, and large-scale cyberattacks. Meanwhile, the AI industry's power and resources remain heavily concentrated among a few select countries and corporations, with China rapidly advancing.",
+      "enterpriseAngle": "Enterprise leaders must navigate an environment where AI accelerates both sophisticated cyber threats and internal productivity gains while market power concentrates further among major global players.",
+      "beginner": "AI advanced rapidly in 2026 across mathematics and cybersecurity, while power over the technology remained concentrated in few hands.",
+      "advanced": "Factor the ongoing industry consolidation and dual-use escalation of AI capabilities—ranging from advanced math problem-solving to large-scale cyberattacks—into your long-term infrastructure and threat modeling.",
+      "tags": [
+        "research",
+        "enterprise",
+        "security"
+      ]
+    },
+    {
+      "id": "3bf7f4bcfffb",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "fetchedAt": "2026-12-17T18:16:58.310Z",
+      "contentText": null,
+      "summary": "Beverage company PerfectTed uses OpenAI tools to accelerate marketing campaigns, design physical products, and automate event logistics. By fostering internal AI champions and integrating APIs, the company has saved hundreds of hours and scaled operations rapidly across multiple countries. Employees across departments use ChatGPT and Codex to solve complex workflows and turn initial ideas into execution.",
+      "enterpriseAngle": "This case study demonstrates how an SMB successfully operationalizes internal AI adoption through dedicated leadership, office hours, and structured governance to scale operations efficiently. Enterprises can replicate this model of combining off-the-shelf chat interfaces with custom API agents to remove operational bottlenecks.",
+      "beginner": "A growing beverage company uses AI tools to help employees brainstorm, design products, and automate routine tasks.",
+      "advanced": "Combine consumer-facing prompt interfaces for ideation with custom API-driven agents and Codex integrations to automate backend logistics and free up employee hours.",
+      "tags": [
+        "enterprise",
+        "product",
+        "agents"
+      ]
+    },
     {
       "id": "57e55e4fa5c8",
       "source": "techcrunch-ai",
@@ -45537,27 +45798,6 @@
         "partnership"
       ],
       "dateChecked": true
-    },
-    {
-      "id": "92bfe920b288",
-      "source": "xai",
-      "sourceName": "xAI (Grok)",
-      "tier": "realtime",
-      "title": "Grok Voice Agent API Bringing the power of Grok Voice to all developers. Dec 17, 2025",
-      "url": "https://x.ai/news/grok-voice-agent-api",
-      "publishedAt": "2025-12-17",
-      "fetchedAt": "2026-07-03T07:01:18.301Z",
-      "contentText": null,
-      "summary": "xAI has launched the Grok Voice Agent API, allowing developers to create voice agents that support multiple languages, utilize tools, and access real-time data. This API is based on the same technology powering Grok Voice in mobile apps and Tesla vehicles, and it is designed for speed and intelligence, ranking highly on the Big Bench Audio benchmark.",
-      "enterpriseAngle": "Enterprise product development teams can leverage the Grok Voice Agent API to integrate advanced, multilingual voice capabilities into their applications, potentially enhancing customer support, in-car systems, or other interactive services with real-time data access and tool integration. Security teams should evaluate the implications of integrating real-time data access and external tools through this API into their existing security frameworks.",
-      "beginner": "Grok Voice Agent API lets people build AI assistants that can talk, understand many languages, and find information quickly, just like the AI in Tesla cars.",
-      "advanced": "Integrate the Grok Voice Agent API, which boasts sub-second time-to-first-audio and high multilingual proficiency, into your enterprise applications to develop highly responsive and globally accessible voice-enabled solutions, while carefully managing custom tool integrations and real-time data access permissions.",
-      "tags": [
-        "model-release",
-        "agents",
-        "enterprise",
-        "product"
-      ]
     }
   ]
 }

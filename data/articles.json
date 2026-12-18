@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-12-18T00:22:25.882Z",
+  "updatedAt": "2026-12-18T18:05:16.842Z",
   "articles": [
+    {
+      "id": "d714817ae2f9",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "OpenAI has introduced a new full-duplex model called GPT-Live-1.2 that allows ChatGPT to support live video chat and screen sharing through a phone camera. Users can show their physical surroundings to receive real-time answers, such as help translating menus or assembling furniture. The update also rolls out improved audio perception and 15 new voice options across multiple languages and dialects.",
+      "enterpriseAngle": "Enterprise and business tier users gain default access to multimodal voice and live video streaming capabilities, opening new avenues for interactive customer support, remote troubleshooting, and visual workflow automation tools.",
+      "beginner": "ChatGPT can now see through your phone's camera in real time to help you understand your surroundings or share your screen for assistance.",
+      "advanced": "Integrate the GPT-Live-1.2 API to build real-time, multimodal applications that leverage live video streams and enhanced audio perception for interactive use cases.",
+      "tags": [
+        "model-release",
+        "product",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "d7e1ba763c15",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "fetchedAt": "2026-12-18T18:01:07.127Z",
+      "contentText": "Show structure Replay build Model output stage Response source 03 blocks Markdown # How we built JavaScript const [ui, build] = useState() JSX <Heading state={ui} /> section.hero h1 · streamed text stack · gap 24 December 18, 2026 Engineering How we built b u i l t verb → interface Intelligent UI in ChatGPT Our new response system equips ChatGPT with richer visual communication formats to build the right interface for each answer. By Andrew Chen and Ethan Kay, Members of Technical Staff Compile Share Moving beyond Markdown Moving beyond Markdown Creating a new response format The format supports highly expressive and interactive answers Familiar syntax lets us focus training on judgment Good defaults give the model fewer decisions to get right Rich answers can be token-efficient Answers can be useful while incomplete HTML gives the model an escape hatch How ChatGPT renders an answer The server-side compiler builds a program for each response The client runtime manages execution, state, and interaction Platform-native renderers adapt the same answer to each platform A new vision for software There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch. Why do star trails curve? Why do star trails curve? Star trails curve because Earth rotates. Exposure time 15 min What changed in this draft? What changed in this draft? Launch moves to Thursday, and Support now signs off. Diff Original Revised The beta opens Tuesday Thursday . Get approval from Design and Support before launch. Invite 50 teams. The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams. The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams. Removed Added Teach me to clap three against two. Teach me to clap three against two. We’ll use your left hand for 2 and right hand for 3. Step 1 of 6 1 2 3 4 5 6 Left hand Clap Right hand Clap Next pulse Scale my recipe from 3 bagels to 7. Scale my recipe from 3 bagels to 7. For 7 bagels, multiply the 3-bagel recipe by 7/3. 🥯 Bagel Recipe 7 Bread flour 525 g Water 315 g Salt 14 g When are we both awake? When are we both awake? With 7 am–11 pm days, you overlap for 8 hours. San Francisco · PDT 10:00 am Awake London · BST 6:00 pm Awake San Francisco London Both awake 12 am 6 am 12 pm 6 pm 12 am Plot my last eight 5Ks. Plot my last eight 5Ks. You’ve gone from 28:10 to 25:40. Selected run Run 8 · 25:40 Versus first run 2:30 faster 1 2 3 4 5 6 7 8 Made with ChatGPT ChatGPT answers can now take many different shapes. Moving beyond Markdown For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance. Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses: HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result. On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious. HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward. Dimension Markdown Prebuilt card HTML / JS Intelligent UI Model expressivity Range of requests Response speed Platform-native rendering Streaming Limited Partial Strong Made with ChatGPT Each response format we’ve used in ChatGPT came with its own tradeoffs. Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface. However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages ⁠ our users send t",
+      "summary": null,
+      "enterpriseAngle": null,
+      "beginner": null,
+      "advanced": null,
+      "tags": []
+    },
+    {
+      "id": "3aeade938fba",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "fetchedAt": "2026-12-18T18:01:07.127Z",
+      "contentText": null,
+      "summary": "OpenAI has introduced GPT-Live-1.2, its newest voice model featuring native full-duplex video and screen sharing capabilities. The model allows users to speak, listen, and show real-time video or screen contents to ChatGPT simultaneously for tasks like step-by-step troubleshooting and translation. It is now rolling out across consumer and business tiers, and is also available for developers via the OpenAI API.",
+      "enterpriseAngle": "Enterprise teams can leverage the new API capabilities to build advanced multimodal agents that provide real-time, audio-visual customer support and guidance. This enables interactive enterprise applications where AI can visually assist users through complex hardware or digital workflows.",
+      "beginner": "OpenAI's new GPT-Live-1.2 model lets you talk, listen, and show live video or your phone screen to ChatGPT all at the same time.",
+      "advanced": "Integrate the GPT-Live-1.2 model into your API workflows to construct real-time, low-latency audio-visual agents capable of processing continuous video frames alongside duplex speech.",
+      "tags": [
+        "model-release",
+        "product",
+        "agents"
+      ]
+    },
+    {
+      "id": "34127d6aefbd",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "publishedAt": "2026-12-18T01:32:25.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "Thinking Machines Lab, led by Mira Murati, has launched a limited public preview of its 410-billion-parameter real-time AI model called Inkling Interaction. The voice, video, and screen-sharing model can listen and respond simultaneously, manage background agents, and generate multiple digital artifacts from speech. Although U.S. users can test a free web demo, broader developer access remains waitlisted as the startup navigates executive departures and ongoing fundraising.",
+      "enterpriseAngle": "Product development teams should monitor how real-time, multimodal AI models with background agent handoffs can transform interactive applications and user workflows. However, evaluation is necessary given current limitations like frame-rate constraints and response latency.",
+      "beginner": "Thinking Machines has released a limited preview of a new AI model that can talk, watch video, and share screens in real time.",
+      "advanced": "Evaluate the multimodal capabilities and speech-to-speech benchmarks of the 410B-parameter Inkling Interaction model against competing live offerings, factoring in documented latency and sampling rate constraints.",
+      "tags": [
+        "model-release",
+        "product",
+        "agents",
+        "funding"
+      ]
+    },
+    {
+      "id": "c58dc2e61b8f",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "publishedAt": "2026-12-18T01:02:00.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "India's deep tech startups are struggling to secure early-stage venture capital funding despite a record overall increase in total deep tech investments. Founders face a shortage of local investors with the technical expertise and risk appetite required to evaluate complex technologies, prompting some startups to relocate to the U.S. Initiatives like the India Deep Tech Alliance are attempting to bridge this funding gap, but building a mature local ecosystem will take time.",
+      "enterpriseAngle": "Enterprise and product teams evaluating regional technology partnerships should monitor how local venture capital dynamics impact the availability and stability of specialized infrastructure startups. Funding disparities in key talent markets can force critical tool providers to shift jurisdictions and intellectual property offshore.",
+      "beginner": "While overall venture capital funding for deep tech in India is rising, early-stage startups struggle to find local investors who understand complex technologies.",
+      "advanced": "Founders building highly specialized hardware-AI tools in emerging markets may need to factor cross-border incorporation and access to U.S.-based patient capital into their go-to-market and fundraising strategies early on.",
+      "tags": [
+        "funding",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "73dd2a7b8870",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-18T18:01:07.127Z",
+      "contentText": "December 18, 2026 Product Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. Install the Marketing plugin (opens in a new window) Share As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief. Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand. How the Marketing plugin helps teams do more Research Briefs Email Ads Video Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience. What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source. Try this in ChatGPT (opens in a new window) Illustrative examples. App access depends on your setup and permissions. Connect your marketing tools to ChatGPT Runway Suno Magnific Canva Profound Hightouch Adobe Framer Figma CapCut Supermetrics Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch. Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion , or catch up on the changes your team agreed to in Slack . Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions. Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai. Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva , or Figma. With Replit or Lovable you can mock up the page people see when they click. Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno. Manage channels and measure results . Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back. Explore partner plugins How marketing teams are using ChatGPT 1 of 7 “ Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it. ” —Rima Mattok, Demand Generation Director, Taboola “ vidIQ in ChatGPT has quickly become a go-to part of our YouTube workflow at TheStreet. It helps us refine our packaging strategy and better understand what resonates with our audience so we can make smarter decisions to grow our channel. ” —Sam Suzuki, Senior Producer and Content Strategist, TheStreet “ One of the biggest benefits of ChatGPT for Marketing has been the time it saves our team. We can quickly explore how a concept translates across different ad formats using our own branding, giving us more freedom to experiment with creative directions we might not have otherwise considered or had the time to pursue. ” —Showpass “ We used ChatGPT for Marketing on a real client brief. It worked with our existing Notion template, followed the client’s brand guidelines and kept the product details accurate as we revised the creative. ” —Bryan Ribao, Director of Performance Management, Webistry “ The brief, our characters, the voices, the music and the finished ad all come together in ChatGPT, and when we need another language, we ask for it right there. ” —Yogev Shelly, Co-founder & CEO, TinyTap “ Dropbox helps us connect content and context. It holds more than a decade’s worth of proposals, RFPs, and shared resources—the context that powers our growth. ” —Debbie Brannelly, Senior Director of Business Development and Client Success, Stoke “ We use Descript in ChatGPT to turn focus-group recordings into 90-second summary clips. What used to take hours now takes minutes, and anyone can do it! ” —Grace Stees, National Research Group (NRG) Taboola TheStreet Showpass Webistry TinyTap Stoke NRG Taboola TheStreet Showpass Webistry TinyTap Stoke NRG You can just make things. Think of the last idea you talked yourself out of. What would you make first? Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects. Availability varies by plan, region, and workspace settings. See the Help Center ⁠ (opens in a new window) for admin controls. ChatGPT 2026 Author OpenAI Keep reading View all ChatGPT is now a partner for your most ambitious work Product Jul 9, 2026 How workers are unlocking new ways of working Global Affairs Sep 16, 2026 OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
+      "summary": null,
+      "enterpriseAngle": null,
+      "beginner": null,
+      "advanced": null,
+      "tags": []
+    },
     {
       "id": "65e6816bf0c9",
       "source": "techcrunch-ai",
@@ -325,6 +437,25 @@
       ]
     },
     {
+      "id": "37aec233da59",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?'",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "Commerce Secretary Howard Lutnick testified before the Senate Banking Committee regarding the Nvidia scandal. Senators questioned him about why the Commerce Department delayed blacklisting Megaspeed even though four agencies recommended taking action.",
+      "enterpriseAngle": "This legislative scrutiny highlights the regulatory and compliance risks companies face regarding supply chain decisions and government trade restrictions.",
+      "beginner": "Government officials are facing tough questions from senators about why action against a company named Megaspeed was delayed.",
+      "advanced": "Monitor federal trade actions and inter-agency discrepancies closely to anticipate potential sudden shifts in export controls and entity list additions.",
+      "tags": [
+        "policy",
+        "governance"
+      ]
+    },
+    {
       "id": "c4b0537d737b",
       "source": "google-ai",
       "sourceName": "Google AI",
@@ -361,6 +492,47 @@
         "research",
         "enterprise",
         "security"
+      ]
+    },
+    {
+      "id": "05d1211086e2",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "publishedAt": "2026-12-17T04:53:24.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "Higgsfield has rapidly grown into a major AI video startup by pivoting from consumer mobile apps to professional desktop production tools that offer precise camera control. The company integrates its own models with dozens of third-party AI systems to serve creative directors and businesses. By combining machine learning engineers with in-house creative professionals, Higgsfield achieved significant annual revenue growth and is reportedly eyeing a valuation near $15 billion.",
+      "enterpriseAngle": "Product development teams building creative workflows should note how combining in-house models with third-party options on a single platform can capture professional market share. Enterprise security teams must evaluate the data governance risks of integrating multiple third-party AI video and image models into a unified corporate pipeline.",
+      "beginner": "Higgsfield is a fast-growing startup that helps businesses and creators make professional AI-generated videos by giving them precise control over camera movements and art direction.",
+      "advanced": "To successfully capture professional creative workflows, bridge the gap between abstract aesthetic taste and machine learning by embedding domain experts directly into engineering feedback loops.",
+      "tags": [
+        "product",
+        "funding",
+        "enterprise",
+        "model-release"
+      ]
+    },
+    {
+      "id": "9c9a7a4a948b",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Meta's Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "publishedAt": "2026-12-17T01:09:22.000Z",
+      "fetchedAt": "2026-12-18T18:01:09.240Z",
+      "contentText": null,
+      "summary": "Meta has updated its consumer agent, Muse, with new image- and video-generation capabilities powered by two new models, Muse Video 2 and Muse Image 2. Users can create, edit, and iterate on up to 30-second videos and images through text prompts, while maintaining consistent characters and settings across scenes. Meta is marketing these tools for small business ads and creative content, while integrating the agent further into its consumer hardware and app ecosystem.",
+      "enterpriseAngle": "Product development teams should note how Meta is driving user retention and ecosystem lock-in by deeply integrating generative media tools with consumer hardware and wearable devices.",
+      "beginner": "Meta's consumer AI assistant, Muse, can now generate and edit custom pictures and videos directly from text prompts.",
+      "advanced": "When designing agentic workflows for consistent character and style retention, utilize reference image and video conditioning parameters to maintain visual continuity across generated video segments.",
+      "tags": [
+        "model-release",
+        "agents",
+        "product"
       ]
     },
     {

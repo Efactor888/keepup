@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-19T17:30:36.024Z",
+  "updatedAt": "2026-12-19T23:48:13.512Z",
   "articles": [
+    {
+      "id": "db3842156396",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "publishedAt": "2026-12-19T20:43:28.000Z",
+      "fetchedAt": "2026-12-19T23:47:55.797Z",
+      "contentText": null,
+      "summary": "An FAA whistleblower has filed a disclosure with Congress stating that the rushed integration of an AI tool called the SMART system is causing confusion and frustration among air traffic controllers. The disclosure highlights multiple incidents where the AI's recommendations contradicted advice from local human experts, which allegedly increases risks for the flying public. Meanwhile, FAA leadership has been pushing for AI to take on greater duties, such as supervising high-altitude aircraft.",
+      "enterpriseAngle": "This incident highlights the operational risks of hastily deploying AI systems into high-stakes, mission-critical environments without adequate human-in-the-loop alignment. Organizations must ensure that automated tools augment rather than contradict domain experts to prevent user friction and safety risks.",
+      "beginner": "A whistleblower at the FAA warns that rushing to introduce an AI tool for air traffic controllers is creating confusion and increasing workload.",
+      "advanced": "When deploying AI in safety-critical domains, organizations must carefully calibrate human-AI interaction boundaries and resolve conflicting recommendations to prevent operational bottlenecks and mitigate systemic risk.",
+      "tags": [
+        "product",
+        "policy",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "a0810aa18a74",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "publishedAt": "2026-12-19T20:05:57.000Z",
+      "fetchedAt": "2026-12-19T23:47:55.797Z",
+      "contentText": null,
+      "summary": "Anthropic announced new restrictions blocking users from conducting AI pretraining research with its upcoming Opus models to prevent the discovery of efficiency multipliers that could accelerate dangerous capabilities or aid foreign competitors. While executives framed the decision as a voluntary safety measure to slow down runaway AI development, critics widely condemned the move as an anti-competitive tactic designed to protect the company's research advantage. The announcement also follows past user backlash over invisible safeguards that degraded model performance without proper notification.",
+      "enterpriseAngle": "Product development teams relying on frontier models for core research must anticipate tighter restrictions on model-training workloads and build fallback plans using older or alternative architectures. Organizations should also account for the operational friction of sudden model guardrail updates that lack upfront transparency.",
+      "beginner": "Anthropic is limiting how people can use its AI models to research new AI training methods, sparking a major debate over whether the company is prioritizing safety or trying to block its competitors.",
+      "advanced": "Audit internal workflows relying on Claude for LLM pretraining research to identify potential operational blockers and implement model fallback strategies for upcoming Opus versions.",
+      "tags": [
+        "research",
+        "policy",
+        "model-release"
+      ]
+    },
     {
       "id": "5d21ce2fab08",
       "source": "techcrunch-ai",

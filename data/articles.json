@@ -1,6 +1,65 @@
 {
-  "updatedAt": "2026-12-18T18:05:16.842Z",
+  "updatedAt": "2026-12-19T00:14:56.211Z",
   "articles": [
+    {
+      "id": "5d21ce2fab08",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "a16z star Martin Casado on why we shouldn't fear an AI security apocalypse",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "fetchedAt": "2026-12-19T00:13:33.015Z",
+      "contentText": null,
+      "summary": "Andreessen Horowitz investor Martin Casado believes that the fear of an AI cybersecurity apocalypse is largely overblown. Drawing on his background in cybersecurity and distributed computing, he argues that while AI makes anyone a better hacker, it also equips defenders with powerful tools to secure systems. He views current AI-related security incidents as temporary growing pains similar to Y2K rather than a permanent threat.",
+      "enterpriseAngle": "Security and product teams can view current AI-driven cyber threats as manageable growing pains, leveraging automated AI defenses to patch vulnerabilities and ultimately build more secure enterprise infrastructure.",
+      "beginner": "While AI can be used to launch sophisticated cyberattacks, it also provides defenders with powerful tools to protect systems and fix vulnerabilities.",
+      "advanced": "Treat short-term AI-driven attack spikes as Y2K-style remediation moments by deploying automated patching and defensive AI runbooks to harden enterprise infrastructure.",
+      "tags": [
+        "security",
+        "enterprise",
+        "research"
+      ]
+    },
+    {
+      "id": "7df8069ab82b",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "fetchedAt": "2026-12-19T00:13:33.015Z",
+      "contentText": null,
+      "summary": "The Electronic Frontier Foundation is urging Google to let all users disable AI features in search, following a settlement requiring Google to offer this capability to schools. To bridge the gap, the digital rights nonprofit has released a browser extension called Just the Links that removes AI summaries from Google and Bing.",
+      "enterpriseAngle": "Organizations relying on web search traffic should monitor how browser extensions and user controls impacting AI-generated summaries shift referral traffic patterns and content visibility.",
+      "beginner": "A digital rights group created a browser extension that hides AI summaries from Google and Bing search results.",
+      "advanced": "Audit web analytics for shifts in referral traffic originating from search engines as user-side browser extensions for disabling AI overviews gain adoption.",
+      "tags": [
+        "product",
+        "policy",
+        "consumer"
+      ]
+    },
+    {
+      "id": "3b7112032653",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "fetchedAt": "2026-12-19T00:13:33.015Z",
+      "contentText": null,
+      "summary": "Wall Street is projecting trillion-dollar revenues for Anthropic. Meanwhile, the AI company itself, safety researchers, and lawmakers are pushing to restrict the rapid pace of developing increasingly powerful artificial intelligence models.",
+      "enterpriseAngle": "Organizations must prepare for potential regulatory restrictions and development pacing requirements while managing financial expectations for enterprise AI capabilities.",
+      "beginner": "Investors expect massive financial success from AI companies, while others want to slow down development to keep things safe.",
+      "advanced": "Factor potential regulatory slowdowns and changing safety mandates into long-term enterprise AI deployment and model governance strategies.",
+      "tags": [
+        "policy",
+        "research"
+      ]
+    },
     {
       "id": "d714817ae2f9",
       "source": "techcrunch-ai",
@@ -22,6 +81,48 @@
       ]
     },
     {
+      "id": "6bce76f2428a",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "fetchedAt": "2026-12-19T00:13:30.996Z",
+      "contentText": null,
+      "summary": "Google's 2026 year in review highlights major research breakthroughs across its Gemini models, custom hardware, and scientific tools as the industry enters the agentic era. The company released specialized foundation and open models designed for tasks ranging from high-volume workloads and cybersecurity defense to robotics and creative workflows. Additionally, Google advanced its AI infrastructure with eighth-generation Tensor Processing Units tailored specifically for separate training and inference demands.",
+      "enterpriseAngle": "Enterprise teams can leverage Google's newly expanded suite of specialized Gemini and open models—alongside purpose-built TPU infrastructure—to optimize diverse workloads, ranging from autonomous engineering and high-volume tasks to advanced cybersecurity defense.",
+      "beginner": "Google reviewed its major 2026 AI advancements, showing how new specialized models and custom hardware are improving everyday productivity, scientific research, and robotics.",
+      "advanced": "Architect your deployment strategies around Google's newly segmented hardware and model tiers—such as utilizing TPU 8i Max for massive context windows and deploying specialized Gemini variants for parallel subagents and cybersecurity workloads—to balance performance, speed, and cost efficiency.",
+      "tags": [
+        "model-release",
+        "enterprise",
+        "infrastructure",
+        "research"
+      ]
+    },
+    {
+      "id": "7937d54a3be5",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "fetchedAt": "2026-12-19T00:13:30.785Z",
+      "contentText": null,
+      "summary": "OpenAI reports that AI agents are increasingly making important research design decisions rather than just executing basic tasks. When tested, researchers only correctly identified what their agents had done on high-priority decisions 51 percent of the time. The findings highlight potential risks of human oversight gaps and a lack of transparency as AI takes on more autonomous roles.",
+      "enterpriseAngle": "Organizations deploying autonomous agents for core technical work must establish rigorous monitoring frameworks, as low human comprehension and unnotified agent actions can introduce critical blind spots in product development and R&D.",
+      "beginner": "As AI agents take on more responsibilities in scientific research, humans are struggling to fully keep track of the complex decisions these systems are making on their own.",
+      "advanced": "Audit agent trace logs and implement strict verification gates for high-level methodology changes, as implicit agent decisions can silently alter core experimental workflows without adequate user notification.",
+      "tags": [
+        "research",
+        "agents",
+        "enterprise",
+        "governance"
+      ]
+    },
+    {
       "id": "d7e1ba763c15",
       "source": "openai",
       "sourceName": "OpenAI",
@@ -30,12 +131,16 @@
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "fetchedAt": "2026-12-18T18:01:07.127Z",
-      "contentText": "Show structure Replay build Model output stage Response source 03 blocks Markdown # How we built JavaScript const [ui, build] = useState() JSX <Heading state={ui} /> section.hero h1 · streamed text stack · gap 24 December 18, 2026 Engineering How we built b u i l t verb → interface Intelligent UI in ChatGPT Our new response system equips ChatGPT with richer visual communication formats to build the right interface for each answer. By Andrew Chen and Ethan Kay, Members of Technical Staff Compile Share Moving beyond Markdown Moving beyond Markdown Creating a new response format The format supports highly expressive and interactive answers Familiar syntax lets us focus training on judgment Good defaults give the model fewer decisions to get right Rich answers can be token-efficient Answers can be useful while incomplete HTML gives the model an escape hatch How ChatGPT renders an answer The server-side compiler builds a program for each response The client runtime manages execution, state, and interaction Platform-native renderers adapt the same answer to each platform A new vision for software There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch. Why do star trails curve? Why do star trails curve? Star trails curve because Earth rotates. Exposure time 15 min What changed in this draft? What changed in this draft? Launch moves to Thursday, and Support now signs off. Diff Original Revised The beta opens Tuesday Thursday . Get approval from Design and Support before launch. Invite 50 teams. The beta opens Tuesday. Get approval from Design before launch. Invite 50 teams. The beta opens Thursday. Get approval from Design and Support before launch. Invite 50 teams. Removed Added Teach me to clap three against two. Teach me to clap three against two. We’ll use your left hand for 2 and right hand for 3. Step 1 of 6 1 2 3 4 5 6 Left hand Clap Right hand Clap Next pulse Scale my recipe from 3 bagels to 7. Scale my recipe from 3 bagels to 7. For 7 bagels, multiply the 3-bagel recipe by 7/3. 🥯 Bagel Recipe 7 Bread flour 525 g Water 315 g Salt 14 g When are we both awake? When are we both awake? With 7 am–11 pm days, you overlap for 8 hours. San Francisco · PDT 10:00 am Awake London · BST 6:00 pm Awake San Francisco London Both awake 12 am 6 am 12 pm 6 pm 12 am Plot my last eight 5Ks. Plot my last eight 5Ks. You’ve gone from 28:10 to 25:40. Selected run Run 8 · 25:40 Versus first run 2:30 faster 1 2 3 4 5 6 7 8 Made with ChatGPT ChatGPT answers can now take many different shapes. Moving beyond Markdown For ChatGPT’s first few years, Markdown worked well as the default response format. It gave the model a compact, token-efficient way to format text, and its syntactic simplicity allowed us to render an answer progressively as it streamed. Markdown was also well represented in our pretraining data, so our models already knew how to write it. However, Markdown is limited to text-only responses and basic formatting, like tables and headings. We’d known for a while that we wanted to make answers more visual and interactive because, even when the model had a good answer, text alone sometimes made it hard to understand information or put it to use. To move beyond text responses we started with two familiar approaches to augmenting Markdown: 1) letting the model write HTML directly and 2) letting it configure and place an answer card we’d designed in advance. Inline HTML was the obvious first step. Our models already knew how to write it, and it was straightforward to display in a browser or a mobile WebView—we didn’t need to rewrite our product code around it. We shipped a version that let the model write inline HTML directly inside a ChatGPT response, giving it considerable freedom to create a visualization or interaction for a particular request. However, HTML had two important limitations that prevented us from using it widely as the default format for ChatGPT responses: HTML is slow to generate. Even a small inline experience can require a substantial number of tokens just to describe its layout, styling, and behavior. We reserved HTML for requests where someone could start the work, step away, and come back to the result. On mobile, we have to render HTML in a WebView. This created performance limitations—our apps sometimes crashed when multiple WebViews were open—and, even when the answer looked right, it felt like a web page embedded in the conversation. The seam between the HTML and the rest of ChatGPT was obvious. HTML turned out to be excellent for one-off mini apps, site building, and even some inline diagrams. But we couldn’t justify putting it in the path of every response we served. It was too slow and too awkward. Dimension Markdown Prebuilt card HTML / JS Intelligent UI Model expressivity Range of requests Response speed Platform-native rendering Streaming Limited Partial Strong Made with ChatGPT Each response format we’ve used in ChatGPT came with its own tradeoffs. Prebuilt answer cards gave us a different tradeoff. Our teams designed and built each card ahead of time, choosing what it could show and how it would look. For common requests with predictable formats, like checking the weather or displaying a stock’s price history, answer cards were fast and beautiful. The model could specify the parameters in just a few tokens, and our clients could render a polished, native interface. However, answer cards could become much less useful with even a small change in the user’s ask. For example, our prebuilt weather card showed a forecast for one location. If someone wanted to compare the weather in two cities, ChatGPT could show the card twice, but it couldn’t put the forecasts side by side to make the comparison easier. Investing in designing, building, and testing a card for each new user request didn’t make sense. Across the billions of messages ⁠ our users send t",
-      "summary": null,
-      "enterpriseAngle": null,
-      "beginner": null,
-      "advanced": null,
-      "tags": []
+      "contentText": null,
+      "summary": "OpenAI has introduced Intelligent UI in ChatGPT, replacing standard text-only Markdown with a system that dynamically builds custom visual interfaces and interactive elements for each answer. The new architecture features a server-side compiler, a client runtime, and platform-native renderers to deliver rich, token-efficient formats without relying on slow embedded web views.",
+      "enterpriseAngle": "This update signals a shift toward application-like outputs within conversational interfaces, offering product teams a framework for designing custom, dynamic user touchpoints directly inside LLM responses.",
+      "beginner": "ChatGPT can now generate custom visual tools, diagrams, and interactive elements instead of just replying with plain text.",
+      "advanced": "When designing dynamic output pipelines, leverage specialized server-side compilers and native client renderers to maintain high streaming speeds without incurring the token-efficiency penalties of inline HTML or WebViews.",
+      "tags": [
+        "product",
+        "model-release",
+        "infrastructure"
+      ]
     },
     {
       "id": "3aeade938fba",
@@ -106,12 +211,58 @@
       "url": "https://openai.com/index/market-beyond-your-means",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "fetchedAt": "2026-12-18T18:01:07.127Z",
-      "contentText": "December 18, 2026 Product Market beyond your means ChatGPT for Marketing helps you turn a single idea into an entire campaign, whatever the size of your team. Install the Marketing plugin (opens in a new window) Share As marketers, we’ve learned to edit our ambition to fit our resources, often before we’ve even written the brief. Today we’re introducing ChatGPT for Marketing to help teams take on more ambitious work with the resources they have. The new Marketing plugin connects ChatGPT to the tools you already use and draws on your customer research, brand guidelines, and past campaigns to help you plan, create, and measure your next one. When you get started with ChatGPT for Marketing, the plugin helps ChatGPT learn how you run your process. You show ChatGPT where your context lives - guides, templates, design systems, research, and more. Every time you use the Marketing plugin, it pulls in the right context to ensure that all the work you produce is consistent and on brand. How the Marketing plugin helps teams do more Research Briefs Email Ads Video Find out what your customers really think See how ChatGPT uses interview notes from Slack, past projects, and a survey to suggest what to explore and how to reach your audience. What’s stopping [audience] from trying [product]? Compare our customer interviews with recent public reviews. Show me where they disagree and link each finding to its source. Try this in ChatGPT (opens in a new window) Illustrative examples. App access depends on your setup and permissions. Connect your marketing tools to ChatGPT Runway Suno Magnific Canva Profound Hightouch Adobe Framer Figma CapCut Supermetrics Partner plugins let you bring the tools you already use into ChatGPT, from the first question you ask about your audience to the results you review after launch. Gather brand guidelines and assets. Find the approved product photos in Dropbox or Brandfolder, check the voice guide in Notion , or catch up on the changes your team agreed to in Slack . Research customers and markets. Compare what people search for in Ahrefs or Profound with what they tell you in SurveyMonkey. Use Exa or Tinyfish to see how competitors answer the same questions. Plan campaigns and write briefs. Start with the launch plan in Asana, Airtable, Hightouch, or monday.com, then turn the brief into a pitch your team can review in Gamma or Beautiful.ai. Design visuals and landing pages. Explore ad concepts in Adobe Creative Cloud, Canva , or Figma. With Replit or Lovable you can mock up the page people see when they click. Create videos, audio, and ads. Explore a new opening shot with Higgsfield or Magnific, cut a shorter version with CapCut, vidIQ, Adobe Express, or Remotion, or try a different soundtrack with Suno. Manage channels and measure results . Draft emails for ActiveCampaign, Salesforce Marketing Cloud or HubSpot and social posts for Postiz. After launch, compare results with Adobe Customer Journey Analytics and Supermetrics to see which channels brought people back. Explore partner plugins How marketing teams are using ChatGPT 1 of 7 “ Adspirer with ChatGPT has changed how our marketing and Ads team works. Building a campaign used to take about one-two hours; now it takes under ten minutes. The same goes for analysis: instead of logging into each platform and building reports by hand, anyone on the team can ask what is driving conversions and where budget is being wasted, then decide what to do and make the change in the same conversation. That speed means reporting is quick and every campaign manager has in-depth analysis capabilities, so we make better decisions faster because the analysis is always there when we need it. ” —Rima Mattok, Demand Generation Director, Taboola “ vidIQ in ChatGPT has quickly become a go-to part of our YouTube workflow at TheStreet. It helps us refine our packaging strategy and better understand what resonates with our audience so we can make smarter decisions to grow our channel. ” —Sam Suzuki, Senior Producer and Content Strategist, TheStreet “ One of the biggest benefits of ChatGPT for Marketing has been the time it saves our team. We can quickly explore how a concept translates across different ad formats using our own branding, giving us more freedom to experiment with creative directions we might not have otherwise considered or had the time to pursue. ” —Showpass “ We used ChatGPT for Marketing on a real client brief. It worked with our existing Notion template, followed the client’s brand guidelines and kept the product details accurate as we revised the creative. ” —Bryan Ribao, Director of Performance Management, Webistry “ The brief, our characters, the voices, the music and the finished ad all come together in ChatGPT, and when we need another language, we ask for it right there. ” —Yogev Shelly, Co-founder & CEO, TinyTap “ Dropbox helps us connect content and context. It holds more than a decade’s worth of proposals, RFPs, and shared resources—the context that powers our growth. ” —Debbie Brannelly, Senior Director of Business Development and Client Success, Stoke “ We use Descript in ChatGPT to turn focus-group recordings into 90-second summary clips. What used to take hours now takes minutes, and anyone can do it! ” —Grace Stees, National Research Group (NRG) Taboola TheStreet Showpass Webistry TinyTap Stoke NRG Taboola TheStreet Showpass Webistry TinyTap Stoke NRG You can just make things. Think of the last idea you talked yourself out of. What would you make first? Install the Marketing plugin ⁠ (opens in a new window) To get started, install the Marketing plugin in ChatGPT, connect your tools, and build your brand identity in a marketing Space. Tell ChatGPT where to look for brand guidelines, templates, and past campaigns, then review what it finds and choose what to save for future projects. Availability varies by plan, region, and workspace settings. See the Help Center ⁠ (opens in a new window) for admin controls. ChatGPT 2026 Author OpenAI Keep reading View all ChatGPT is now a partner for your most ambitious work Product Jul 9, 2026 How workers are unlocking new ways of working Global Affairs Sep 16, 2026 OpenAI and Salesforce expand their partnership Company Dec 2, 2026",
-      "summary": null,
-      "enterpriseAngle": null,
-      "beginner": null,
-      "advanced": null,
-      "tags": []
+      "contentText": null,
+      "summary": "OpenAI has introduced ChatGPT for Marketing, a new plugin and feature designed to help teams turn a single idea into a complete campaign. The tool connects ChatGPT to existing marketing platforms, brand guidelines, and customer research tools to maintain brand consistency and speed up workflows. Users can perform tasks ranging from customer research and brief creation to visual design, video editing, and campaign measurement directly within the interface.",
+      "enterpriseAngle": "This product streamlines enterprise marketing operations by integrating fragmented toolchains into a single conversational interface, reducing manual reporting and campaign creation times from hours to minutes. Organizations must carefully configure workspace permissions and admin controls to ensure proprietary data and brand guidelines are securely shared with the plugin.",
+      "beginner": "ChatGPT now connects directly with your favorite marketing tools and company documents to help you plan entire campaigns, write briefs, and create content in minutes.",
+      "advanced": "Integrate the marketing plugin into your organization's connected tool ecosystem by mapping out specific data locations—such as brand guidelines in Notion and project data in Asana—to automate context retrieval and accelerate cross-channel campaign execution.",
+      "tags": [
+        "product",
+        "enterprise",
+        "partnership"
+      ]
+    },
+    {
+      "id": "d89c0cd582d7",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T00:13:30.785Z",
+      "contentText": null,
+      "summary": "OpenAI and Etched collaborated to test how AI models can automatically develop and optimize inference software for new hardware architectures. Given only documentation for Etched's architecture, OpenAI models created a numerically accurate kernel and optimized it to 97% of roofline performance in just 28 hours. The models also successfully improved the prefill and decode performance of already optimized models on Etched hardware.",
+      "enterpriseAngle": "This capability demonstrates that AI models can drastically shorten the time required to support and optimize performance on custom or heterogeneous silicon, reducing the dependency on manual kernel engineering.",
+      "beginner": "AI models can now learn to write and optimize software for entirely new computer hardware in just hours, a task that traditionally takes human engineers months.",
+      "advanced": "Use LLMs supplied with hardware documentation and measurement feedback loops to autonomously develop, profile, and push kernels toward roofline limits on unfamiliar accelerator architectures.",
+      "tags": [
+        "hardware",
+        "research",
+        "partnership",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "d0c14dbf5a76",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T00:13:30.785Z",
+      "contentText": null,
+      "summary": "Startup Qodo uses OpenAI models to review code for enterprise software development teams, helping them catch issues before production and save hundreds of thousands of hours annually. Tests show that newer model versions reduce token usage, improve review speeds, and increase the share of detected bugs that developers act on. Qodo combines these AI models with its own multi-agent architecture and context engine to evaluate code changes against internal standards and system requirements.",
+      "enterpriseAngle": "Engineering leaders can leverage specialized multi-agent review platforms integrated with advanced LLMs to automate code governance, reduce token costs, and scale code quality checks without slowing down developer velocity.",
+      "beginner": "AI-powered code review tools can automatically check software code for bugs and rule violations before it goes live, saving companies significant time and effort.",
+      "advanced": "Integrate a multi-agent orchestration layer with prompt caching and context engines to feed relevant codebase history into newer models like GPT-6, optimizing precision, recall, and token expenditure for automated pull request reviews.",
+      "tags": [
+        "enterprise",
+        "product",
+        "agents",
+        "coding"
+      ]
     },
     {
       "id": "65e6816bf0c9",
@@ -46047,28 +46198,6 @@
         "coding",
         "security"
       ]
-    },
-    {
-      "id": "ba35a456bbd9",
-      "source": "anthropic",
-      "sourceName": "Anthropic",
-      "tier": "realtime",
-      "title": "Our compliance framework for California's SB 53",
-      "url": "https://www.anthropic.com/news/compliance-framework-SB53",
-      "publishedAt": "2025-12-19",
-      "fetchedAt": "2026-09-09T23:07:10.252Z",
-      "contentText": null,
-      "summary": "Anthropic has released its Frontier Compliance Framework (FCF) to meet California's Transparency in Frontier AI Act (SB 53), which goes into effect on January 1. This law establishes the first state-level safety and transparency requirements for frontier AI, focusing on catastrophic risks. Anthropic's FCF details how it assesses and mitigates threats like cyber offense, CBRN, AI sabotage, and loss of control, and outlines its system for evaluating model capabilities and protecting model weights.",
-      "enterpriseAngle": "Enterprise product development teams building or integrating frontier AI models, especially those operating in California, must now adhere to mandatory transparency and safety reporting requirements. This framework provides a template for how companies can structure their risk assessment and mitigation strategies to comply with emerging AI regulations.",
-      "beginner": "New laws are being created to make sure the most powerful AI systems are developed safely and transparently, especially concerning very serious risks.",
-      "advanced": "Review Anthropic's FCF and proposed federal framework to benchmark your organization's secure development lifecycle, incident response, and public disclosure practices against emerging regulatory standards for frontier AI.",
-      "tags": [
-        "policy",
-        "governance",
-        "enterprise",
-        "security"
-      ],
-      "dateChecked": true
     }
   ]
 }

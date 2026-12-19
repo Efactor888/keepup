@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:14:56.211Z",
+  "updatedAt": "2026-12-19T17:30:36.024Z",
   "articles": [
     {
       "id": "5d21ce2fab08",
@@ -263,6 +263,47 @@
         "agents",
         "coding"
       ]
+    },
+    {
+      "id": "82e2ef08ecd1",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "fetchedAt": "2026-12-19T17:30:14.975Z",
+      "contentText": null,
+      "summary": "Abundance Wealth Counselors, a small financial firm, uses OpenAI products like ChatGPT, Codex, and a customized assistant called a dot to automate administrative tasks, coordinate schedules, and prepare interview materials. The firm's COO utilizes these AI tools to streamline everyday workflows, reduce manual paperwork, and flag time-sensitive issues while maintaining human oversight. These integrations help advisers save time so they can focus more directly on serving clients.",
+      "enterpriseAngle": "Small financial firms can scale operational efficiency and streamline complex administrative workflows by safely deploying custom AI tools and multi-agent systems with human oversight. Enterprise teams should note how integrating automated script generation and background monitoring reduces manual error rates across client communications and document processing.",
+      "beginner": "A small wealth management firm uses AI tools like ChatGPT to automate tedious paperwork, streamline client communications, and catch errors early.",
+      "advanced": "Leverage custom chat agents and Python scripts generated via AI to automate document processing pipelines, manage task tracking across platforms like Microsoft Planner, and proactively monitor incoming data streams.",
+      "tags": [
+        "enterprise",
+        "product",
+        "agents"
+      ]
+    },
+    {
+      "id": "1e81f7a864f1",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-18",
+      "fetchedAt": "2026-12-19T17:30:14.202Z",
+      "contentText": null,
+      "summary": "Anthropic is expanding its safeguards by blocking its upcoming Opus models from assisting with research on pretraining large language models. The company is also modifying its training data to intentionally slow down how quickly new models improve at AI research and development. These measures aim to prevent algorithms that drastically reduce the computing power needed to train AI from being easily discovered and shared.",
+      "enterpriseAngle": "Enterprise development teams using Claude for core LLM research will face blocked requests and deliberate capability caps, though non-LLM machine learning workflows remain unaffected. Organizations must adjust their internal R&D expectations to account for these intentional model constraints.",
+      "beginner": "Anthropic is intentionally slowing down how quickly its new AI models learn about AI research to prevent the technology from advancing beyond human control.",
+      "advanced": "To mitigate the risk of algorithmic compute multipliers accelerating recursive self-improvement, labs must incorporate architectural training limitations rather than relying solely on input-output filters.",
+      "tags": [
+        "security",
+        "model-release",
+        "research"
+      ],
+      "dateChecked": true
     },
     {
       "id": "65e6816bf0c9",

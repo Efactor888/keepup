@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-20T17:40:00.797Z",
+  "updatedAt": "2026-12-21T00:19:30.658Z",
   "articles": [
+    {
+      "id": "bb3ff95e9434",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "‘Dune' director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "fetchedAt": "2026-12-21T00:19:08.465Z",
+      "contentText": null,
+      "summary": "Filmmaker Denis Villeneuve clarified that his newly released film 'Dune Part Three' contains no artificial intelligence, relying instead on traditional computer-generated imagery. While he does not judge filmmakers who use AI as a tool to extend human creativity, he cautioned against it replacing human experience and genuine artistic process. Villeneuve's star, Timothée Chalamet, also recently advocated for AI guardrails during an appearance on Saturday Night Live.",
+      "enterpriseAngle": "Media and entertainment companies navigating content creation pipelines must carefully balance the use of generative AI tools to preserve genuine creative processes and maintain audience trust.",
+      "beginner": "The director of 'Dune' used traditional computer graphics rather than artificial intelligence to make his latest film, emphasizing the importance of human creativity over automated prompts.",
+      "advanced": "When establishing enterprise media production workflows, ensure that generative AI tools serve strictly as assistive extensions of human creativity rather than automated replacements for core artistic processes.",
+      "tags": [
+        "product",
+        "workforce"
+      ]
+    },
+    {
+      "id": "bf6839663c61",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "fetchedAt": "2026-12-21T00:19:08.465Z",
+      "contentText": null,
+      "summary": "The U.S. Senate unanimously passed new legislation introducing stricter export controls on advanced AI chips and manufacturing equipment. The bill aims to block powerful chips from reaching adversaries like China and Iran while requiring companies to track advanced chip locations. The measure now moves to the House for consideration.",
+      "enterpriseAngle": "Organizations relying on advanced semiconductors must prepare for stricter compliance frameworks, including mandatory location-tracking requirements for high-performance AI chips. Product and supply chain teams will need to audit their hardware distribution channels to ensure adherence to upcoming federal restrictions.",
+      "beginner": "The U.S. Senate passed a bill to prevent advanced AI computer chips from being sold to countries like China and Iran.",
+      "advanced": "Review semiconductor inventory management and geographic tracking pipelines to ensure compliance with emerging hardware export restrictions.",
+      "tags": [
+        "policy",
+        "hardware",
+        "infrastructure"
+      ]
+    },
     {
       "id": "ca4e49265755",
       "source": "techcrunch-ai",

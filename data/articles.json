@@ -1,6 +1,230 @@
 {
-  "updatedAt": "2026-12-21T21:39:27.360Z",
+  "updatedAt": "2026-12-22T19:54:24.785Z",
   "articles": [
+    {
+      "id": "bc5ac5f251f8",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "2026-12-22T19:20:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.425Z",
+      "contentText": null,
+      "summary": "Google DeepMind VP Melvin Johnson shares how the company revamped its post-training recipes, evaluation pipelines, and coding data to bring Gemini back to the frontier. By iterating quickly on smaller models and leveraging internal feedback from over 100,000 Google engineers, the team launched a series of new models including Neon, Titanium, and Helium. These models focus on improving agent behavior, reducing under-service and overreach, and balancing speed with reasoning capabilities.",
+      "enterpriseAngle": "Enterprise development teams can leverage new efficient models like Gemini Helium to lower operational costs and handle high-volume parallel subagent tasks. Meanwhile, structured post-training frameworks help control model overreach and under-service in automated agentic workflows.",
+      "beginner": "Google rebuilt its AI development process from the ground up, using feedback from over 100,000 internal engineers to make newer Gemini models faster, safer, and better at collaborating on complex tasks.",
+      "advanced": "To optimize agentic workflows, treat model behavior as an engineering discipline by tracking intent, execution, interaction, and delivery metrics to systematically minimize both task under-service and overreach.",
+      "tags": [
+        "model-release",
+        "agents",
+        "enterprise",
+        "research"
+      ]
+    },
+    {
+      "id": "aeb6ccc70b9b",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.077Z",
+      "contentText": null,
+      "summary": "OpenAI has introduced GPT-6.3 Astra to ChatGPT for Financial Services, bringing advanced financial reasoning and judgment to the platform. The update includes a new financial search index designed to help professionals parse complex filings, footnotes, and earnings transcripts more accurately. Additionally, new tools like Company Screeners and inbox integrations allow investment professionals to filter investment criteria and prepare for client discussions directly within their workflows.",
+      "enterpriseAngle": "Financial institutions can leverage these frontier models and specialized search indexes to automate complex multi-document analysis while cutting task costs. Product teams should evaluate integrating these domain-specific reasoning capabilities into existing analyst workflows and communication channels.",
+      "beginner": "OpenAI updated its financial assistant with a smarter AI model and better search tools to help analysts quickly review complex company documents and reports.",
+      "advanced": "Benchmark GPT-6.3 Astra against your institution's internal investment banking tasks to validate its 50.9% average performance and assess cost-efficiency gains across specialized search indices.",
+      "tags": [
+        "model-release",
+        "product",
+        "enterprise",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "a69e19d160c2",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "Cognition has launched its AI coding assistant, Devin, on the iPhone and iPad via the App Store. The mobile app allows developers to start coding sessions, receive push notifications when input is needed, review and merge pull requests, and use live voice sessions while on the go. Running entirely in the cloud, Devin continues to work even when the app is closed.",
+      "enterpriseAngle": "Mobile access to cloud-based AI coding agents allows engineering teams to accelerate software delivery cycles by unblocking pull requests and managing deployments directly from mobile devices.",
+      "beginner": "Cognition's AI coding assistant Devin is now available as a mobile app, allowing developers to manage software projects from their phones and tablets.",
+      "advanced": "Utilize Devin's cloud-based execution model and mobile push notifications to asynchronously review, approve, and merge pull requests on the go.",
+      "tags": [
+        "product",
+        "agents",
+        "coding",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "6c04f1d75921",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Have your Muse talk to my Muse, and we'll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "Meta has launched the Muse Network to allow AI agents to communicate and collaborate with each other on behalf of their users. The system helps manage tasks like coordinating calendars and planning events by letting personalized AI assistants share context over encrypted channels. Users can also share custom interactive spaces and mini-apps they built within Muse with others on the network.",
+      "enterpriseAngle": "As multi-agent systems and agent-to-agent communication gain traction in consumer spaces, enterprise product teams must prepare for secure, interoperable agent protocols that handle cross-organizational logistics and shared data access.",
+      "beginner": "Meta's new Muse Network lets your personal AI assistant talk directly to other people's AI assistants to handle everyday coordination and planning tasks for you.",
+      "advanced": "Evaluate the architectural patterns of Meta's Muse Network for agent-to-agent communication, focusing on trust-based data sharing models and encrypted channel implementations for multi-agent coordination.",
+      "tags": [
+        "agents",
+        "product",
+        "consumer",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "520c04e3cccb",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Are we in the middle of the next crypto war?",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "Major AI labs have recently introduced restrictions on cryptanalysis, causing frustration within the American cryptography community. This tension reflects a continuing historical conflict over who holds control over encryption technologies.",
+      "enterpriseAngle": "Organizations relying on advanced cryptographic tools must monitor how emerging AI lab policies and potential governmental controls could restrict access to critical cryptanalysis techniques.",
+      "beginner": "AI labs are placing new limits on cryptography research, which is sparking debate over who should control encryption.",
+      "advanced": "Assess your dependency on third-party AI models for cryptographic research as labs increasingly restrict cryptanalysis capabilities.",
+      "tags": [
+        "policy",
+        "research"
+      ]
+    },
+    {
+      "id": "50f291287801",
+      "source": "deepmind",
+      "sourceName": "Google DeepMind",
+      "tier": "realtime",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+      "publishedAt": "2026-12-22T14:30:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.425Z",
+      "contentText": null,
+      "summary": "Google DeepMind has shared an early assessment of its built-in security oversight agent, which actively inspects AI agent actions before they run. By combining rule-based code, Google tools, and selective AI reasoning, the defense significantly reduced successful prompt injections in testing while allowing nearly all live internal workflow actions to proceed uninterrupted.",
+      "enterpriseAngle": "Enterprise security teams can leverage active defense mechanisms that inspect agent actions in real time to mitigate prompt injection risks without disrupting normal workflows.",
+      "beginner": "Google DeepMind created a security tool that checks what AI agents want to do before they do it, blocking malicious attacks while letting normal work continue smoothly.",
+      "advanced": "Integrate real-time active defense layers combining rule-based code analysis and selective AI reasoning to intercept and evaluate agent tool calls prior to execution.",
+      "tags": [
+        "security",
+        "agents",
+        "product",
+        "research"
+      ]
+    },
+    {
+      "id": "8623c0de10b7",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "publishedAt": "2026-12-22T13:33:18.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "An Indian nonprofit has filed an antitrust complaint asking regulators to block Meta from promoting its Muse AI assistant on WhatsApp unless rival AI bots are also allowed access. The filing claims Meta is leveraging WhatsApp's dominant market position in India to unfairly advantage its own AI tools after restricting third-party AI agents. Similar regulatory scrutiny and restrictions are facing Meta across several international jurisdictions.",
+      "enterpriseAngle": "Product and platform strategy teams relying on messaging ecosystems for distribution must monitor cross-jurisdictional regulatory rulings regarding platform lock-in and anti-competitive API restrictions. Relying on closed messaging channels for proprietary AI agent deployment carries distinct compliance risks as antitrust enforcers globally scrutinize exclusionary access policies.",
+      "beginner": "An Indian nonprofit is asking regulators to block Meta from favoring its own AI assistant on WhatsApp unless competitors are given equal access.",
+      "advanced": "Audit integration dependencies and API reliance on dominant communication platforms for agentic workflows to mitigate risks arising from global antitrust interventions.",
+      "tags": [
+        "policy",
+        "enterprise"
+      ]
+    },
+    {
+      "id": "c0efd3bb69fc",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.078Z",
+      "contentText": null,
+      "summary": "OpenAI has updated its safety case framework, requiring approved safety cases for all research jobs involving inference to manage risks during training and deployment. The process evaluates model alignment, perimeter protection, and monitoring capabilities through evidence from red-teaming and evaluations. OpenAI also shared details on a temporary six-week pause on large agent fleet experiments while establishing dedicated safety safeguards.",
+      "enterpriseAngle": "Organizations developing or deploying advanced AI should adopt structured safety cases and automated workload tracking to ensure alignment, perimeter protection, and monitoring safeguards are validated before high-risk runs begin.",
+      "beginner": "OpenAI now requires detailed safety plans and approvals before running complex AI experiments to ensure new capabilities are safe.",
+      "advanced": "Implement automated enforcement of safety cases across research infrastructure, requiring comprehensive evidence addressing model alignment, egress containment, and real-time monitoring.",
+      "tags": [
+        "security",
+        "research",
+        "governance",
+        "agents"
+      ]
+    },
+    {
+      "id": "9b001f6d8a83",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "AI in science: 5 existential questions, answered",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "publishedAt": "2026-12-22T10:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.886Z",
+      "contentText": null,
+      "summary": "Early autonomous scientific robots like Adam demonstrated the ability to conduct research independently using automated hardware and AI logic. This work laid the groundwork for modern artificial intelligence systems applied to complex laboratory investigations.",
+      "enterpriseAngle": "Organizations developing autonomous science or R&D tools must account for the reliability and reproducibility of automated experimentation loops in enterprise pipelines.",
+      "beginner": "Early AI systems were already helping scientists run automated lab experiments years ago.",
+      "advanced": "Review the architectural progression from rule-based robotic scientists like Adam to modern deep learning agents to better scope autonomous R&D workflows.",
+      "tags": [
+        "research",
+        "agents"
+      ]
+    },
+    {
+      "id": "28d968d7b7b0",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.078Z",
+      "contentText": null,
+      "summary": "OpenAI is opening a new office in Toronto, Canada, to tap into the region's strong technology community and talent pool. The company notes that Canada is already a top global market for its API developers, with local organizations like Loblaw and KPMG Canada utilizing its models and tools. Additionally, OpenAI highlights ongoing local partnerships aimed at supporting businesses and local services.",
+      "enterpriseAngle": "Organizations can expect increased regional support and engagement as OpenAI expands its international footprint, potentially streamlining collaboration for Canadian enterprises leveraging AI tools like ChatGPT Enterprise and APIs.",
+      "beginner": "OpenAI is expanding its global presence by opening a new office in Toronto to work more closely with Canadian talent and businesses.",
+      "advanced": "Enterprise architects and regional leaders should monitor OpenAI's expanding international hub network in Toronto for localized API support, enterprise integrations, and regional compliance opportunities.",
+      "tags": [
+        "enterprise",
+        "partnership",
+        "product"
+      ]
+    },
+    {
+      "id": "50c18b99e2fd",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "Microsoft CEO Satya Nadella criticized frontier AI labs in a blog post for creating severe cybersecurity threats and then profiting from selling defenses against them. He argued that as offensive AI capabilities grow, organizations are forced to spend more just to maintain their security baselines. Nadella called for infrastructure providers to cooperate on disrupting attacks and urged a shift toward defensive, verifiable-by-design software systems.",
+      "enterpriseAngle": "Security teams face an escalating tax to defend against advanced AI-driven threats, while product development leaders must prioritize building software that is verifiable by design rather than reacting to constant binary exploits.",
+      "beginner": "Microsoft's CEO warned that AI companies are creating severe cybersecurity problems and then making money by selling solutions to fix them.",
+      "advanced": "Architect foundational systems to be verifiable by design and collaborate at the infrastructure layer to disrupt attacks, moving beyond reliance on high-margin defensive tokens.",
+      "tags": [
+        "security",
+        "enterprise",
+        "policy",
+        "infrastructure"
+      ]
+    },
     {
       "id": "6d7f51d51a1d",
       "source": "techcrunch-ai",
@@ -166,6 +390,27 @@
       ]
     },
     {
+      "id": "20c8fe844bd1",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:50.456Z",
+      "contentText": null,
+      "summary": "Startup Earendil has raised a $25 million seed round and released Pi Roam, an open-source agentic operating system that allows multiple users to build, share, and run long-running AI agents collaboratively and remotely. The platform builds on Pi, a popular open-source AI model harness valued by enterprises for preserving model optionality, offering transparency, and reducing costs compared to proprietary alternatives. Alongside the software, Earendil is introducing Radius, a paid infrastructure service providing inference and related commercial features.",
+      "enterpriseAngle": "Pi Roam and open-source harnesses like Pi offer enterprise teams vendor neutrality, greater operational transparency, and potential cost savings over proprietary tools like Claude Code. However, integrating multi-agent operating systems requires balancing collaborative flexibility with strict permission controls and security governance.",
+      "beginner": "Earendil created Pi Roam, an open-source system that lets teams collaborate with multiple long-running AI agents at the same time.",
+      "advanced": "Utilize open-source agentic operating systems like Pi Roam to maintain cross-model optionality and reduce inference costs, while establishing granular permission roles for collaborative, multi-agent workflows.",
+      "tags": [
+        "model-release",
+        "agents",
+        "enterprise",
+        "funding"
+      ]
+    },
+    {
       "id": "b2314f97e658",
       "source": "google-ai",
       "sourceName": "Google AI",
@@ -264,6 +509,48 @@
         "model-release",
         "product"
       ]
+    },
+    {
+      "id": "1c9692f31592",
+      "source": "openai",
+      "sourceName": "OpenAI",
+      "tier": "realtime",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "fetchedAt": "2026-12-22T19:51:48.078Z",
+      "contentText": null,
+      "summary": "Hebbia uses OpenAI's GPT-6.3 Astra to help financial deal teams analyze complex documents like loan agreements and financial statements. In Hebbia's testing, the new model reached verified answers in about 40 percent fewer steps compared to previous models. This efficiency allows professionals to spend less time tracking down numbers across multiple amendments and more time evaluating deal strategies.",
+      "enterpriseAngle": "For enterprise product development teams building document-heavy AI workflows, higher-reasoning models can significantly reduce token consumption and latency by completing complex multi-step reasoning tasks with fewer model turns.",
+      "beginner": "Startup Hebbia uses a new OpenAI model to help financial professionals analyze loan agreements and financial data much faster than before.",
+      "advanced": "When designing multi-step agentic workflows that parse cross-document relationships, upgrading to models with enhanced reasoning capabilities can drastically decrease execution steps and token overhead while preserving citation accuracy.",
+      "tags": [
+        "agents",
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "02568edd5c6a",
+      "source": "anthropic",
+      "sourceName": "Anthropic",
+      "tier": "realtime",
+      "title": "Piloting a speed limit on AI self-improvement",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "publishedAt": "2026-12-21",
+      "fetchedAt": "2026-12-22T19:51:47.218Z",
+      "contentText": null,
+      "summary": "Anthropic tested a 14-day waiting period during which newly trained frontier models could be used for safety research but not for developing advanced AI capabilities, aiming to slow down recursive self-improvement. The pilot successfully reduced prohibited capabilities research usage to 0.3% of the new model's workload compared to 12% in previous models. The company established guidelines to differentiate between safety work and capabilities research, helping human oversight keep pace with AI development.",
+      "enterpriseAngle": "Enterprise governance teams must prepare for potential regulations and internal policies that mandate deployment delays or usage restrictions on frontier models capable of recursive self-improvement. Organizations should establish clear operational definitions separating safety compliance from capability advancement to avoid halting critical safety workflows.",
+      "beginner": "Anthropic tested a two-week pause on using new AI models to build even smarter AI, giving humans time to ensure the technology remains safe.",
+      "advanced": "When operationalizing internal speed limits for frontier model self-improvement, organizations must define explicit boundaries for compute multipliers and kernel optimizations to prevent recursive self-improvement loops without stalling safety alignment workflows.",
+      "tags": [
+        "policy",
+        "research",
+        "governance",
+        "model-release"
+      ],
+      "dateChecked": true
     },
     {
       "id": "bb3ff95e9434",
@@ -46600,48 +46887,6 @@
       "tags": [
         "enterprise",
         "product",
-        "security"
-      ]
-    },
-    {
-      "id": "854c9ebb9d9b",
-      "source": "xai",
-      "sourceName": "xAI (Grok)",
-      "tier": "realtime",
-      "title": "Supporting the DOW's mission with AI xAI is proud to be selected by the US Department of War to deliver Frontier AI Dec 22, 2025",
-      "url": "https://x.ai/news/us-gov-dept-of-war",
-      "publishedAt": "2025-12-22",
-      "fetchedAt": "2026-07-03T07:01:18.265Z",
-      "contentText": null,
-      "summary": "xAI has been selected by the U.S. Department of War (DOW) to provide its Frontier AI systems, powered by the Grok family of models, for both Enterprise AI and critical mission use cases. This partnership will enable 3 million military and civilian DOW employees to access xAI technologies at DOW Impact Level 5 (IL5) through the GenAI.Mil suite. xAI will also offer government-optimized foundation models for classified operational workloads.",
-      "enterpriseAngle": "Enterprise security and product development teams within government agencies can leverage xAI's Frontier AI systems for secure, real-time insights and enhanced operational workflows, while also considering the specialized, classified models for sensitive mission-critical applications.",
-      "beginner": "xAI is partnering with the U.S. Department of War to provide its advanced AI technology to help military and civilian employees with their daily tasks and important missions.",
-      "advanced": "Integrate xAI's IL5-compliant Frontier AI systems and agentic tools, including real-time global insights from the X platform, into DOW enterprise workflows and explore the potential for government-optimized foundation models to support classified operational workloads.",
-      "tags": [
-        "enterprise",
-        "partnership",
-        "security",
-        "product"
-      ]
-    },
-    {
-      "id": "2a6cdd816b0e",
-      "source": "xai",
-      "sourceName": "xAI (Grok)",
-      "tier": "realtime",
-      "title": "Grok Collections API State-of-the-art RAG system built directly into our API. Dec 22, 2025",
-      "url": "https://x.ai/news/grok-collections-api",
-      "publishedAt": "2025-12-22",
-      "fetchedAt": "2026-07-03T07:01:18.234Z",
-      "contentText": null,
-      "summary": "xAI has launched the Grok Collections API, a new Retrieval Augmented Generation (RAG) system integrated directly into their API. This system allows developers to upload and search through various datasets, including PDFs, Excel sheets, and codebases, without needing to manage indexing and retrieval infrastructure. It offers powerful document understanding, smart file management, and broad format support, along with semantic, keyword, and hybrid search options.",
-      "enterpriseAngle": "Enterprise security and product development teams can leverage the Grok Collections API to build RAG applications more efficiently, reducing the overhead of managing complex indexing and retrieval systems, while also enhancing data accuracy and reducing hallucinations in AI responses across critical domains like finance, legal, and coding.",
-      "beginner": "This new tool helps AI systems find and use specific information from your documents to give more accurate answers, making it easier to build smart applications.",
-      "advanced": "Integrate the Grok Collections API with hybrid retrieval and a dedicated reranker model to enhance RAG performance in enterprise applications, particularly for complex, long-form documents in finance, legal, and coding, while ensuring data privacy by default.",
-      "tags": [
-        "product",
-        "enterprise",
-        "coding",
         "security"
       ]
     }

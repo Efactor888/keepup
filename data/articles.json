@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-23T01:12:29.439Z",
+  "updatedAt": "2026-12-23T19:31:28.183Z",
   "articles": [
+    {
+      "id": "7961b417b7e5",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "publishedAt": "2026-12-23T18:51:10.000Z",
+      "fetchedAt": "2026-12-23T19:30:54.339Z",
+      "contentText": null,
+      "summary": "According to employees and independent reports, Anthropic operates using tens of thousands of AI agents while its human staff struggles to keep pace. The lab has become the first publicly traded AI company.",
+      "enterpriseAngle": "Organizations deploying autonomous agents at scale must prepare for operational workflows where human oversight becomes the primary bottleneck.",
+      "beginner": "Anthropic is now largely run by tens of thousands of AI computer programs working together.",
+      "advanced": "Audit agent orchestration frameworks to identify supervision bottlenecks as autonomous agent scaling outpaces human operational capacity.",
+      "tags": [
+        "agents",
+        "enterprise",
+        "research"
+      ]
+    },
+    {
+      "id": "35a9c7456e66",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "See the data behind our investigation of deaths at the border",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "fetchedAt": "2026-12-23T19:30:54.608Z",
+      "contentText": null,
+      "summary": "MIT Technology Review is releasing the underlying data from its investigation into deaths at the US-Mexico border where advanced surveillance technology is deployed. The publication is making this information publicly accessible so others can analyze the data and build upon their findings.",
+      "enterpriseAngle": "Organizations can utilize this newly released investigative dataset to audit the real-world impacts and societal consequences of deploying surveillance technology in critical operational environments.",
+      "beginner": "Researchers are sharing the data they collected while investigating border deaths so others can study it.",
+      "advanced": "Utilize the newly published investigative dataset on border surveillance to conduct independent geospatial and safety impact analyses.",
+      "tags": [
+        "research",
+        "infrastructure"
+      ]
+    },
+    {
+      "id": "f6ac4f9c5684",
+      "source": "mit-tr-ai",
+      "sourceName": "MIT Technology Review",
+      "tier": "daily",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don't see it.",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "publishedAt": "2026-12-23T17:00:00.000Z",
+      "fetchedAt": "2026-12-23T19:30:54.608Z",
+      "contentText": null,
+      "summary": "After his son Edson died crossing the US-Mexico border in September 2022, Armando Ramírez learned details from the medical examiner's office. However, federal surveillance video that could potentially reveal how the death occurred and who was responsible is often inaccessible to local investigators.",
+      "enterpriseAngle": "Organizations dealing with public sector data and law enforcement transparency must navigate complex jurisdictional barriers when accessing critical surveillance evidence.",
+      "beginner": "Federal surveillance footage that could explain deaths at the border is often hidden from local investigators trying to find out what happened.",
+      "advanced": "Investigating cross-border incidents remains bottlenecked by institutional silos and limited access to federal surveillance assets for local authorities.",
+      "tags": [
+        "policy",
+        "governance"
+      ]
+    },
+    {
+      "id": "a7524814d28b",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "fetchedAt": "2026-12-23T19:30:54.339Z",
+      "contentText": null,
+      "summary": "Cloudflare reports a 3,000% increase in emergency cyberattack response calls in December driven by threat actors using autonomous AI tools and agentic offensive frameworks. These AI-powered attacks frequently target non-production environments like staging, development, and testing sites because they often lack the strict monitoring found in production systems. To combat this rising wave of automated hacking, Cloudflare recommends applying production-level security to all non-production environments and thoroughly inventorying all domains and API endpoints.",
+      "enterpriseAngle": "Security teams must immediately audit and apply production-grade security controls, such as identity-gated edges, to non-production environments like testing and staging sites that are increasingly targeted by automated AI attacks.",
+      "beginner": "Hackers are increasingly using autonomous AI tools to launch cyberattacks, prompting a massive surge in emergency response calls for security teams.",
+      "advanced": "Harden non-production environments and implement strict identity-gated edge controls to mitigate the rapid iteration capabilities of agentic offensive frameworks.",
+      "tags": [
+        "security",
+        "enterprise",
+        "agents"
+      ]
+    },
     {
       "id": "41bdf147202e",
       "source": "techcrunch-ai",

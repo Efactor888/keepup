@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-23T19:31:28.183Z",
+  "updatedAt": "2026-12-24T01:17:26.209Z",
   "articles": [
+    {
+      "id": "fa035a94507e",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government'",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "publishedAt": "2026-12-23T22:19:38.000Z",
+      "fetchedAt": "2026-12-24T01:17:17.378Z",
+      "contentText": null,
+      "summary": "OpenAI CEO Sam Altman is proposing the creation of a new U.S. federal agency to protect the public from potential AI harms and ensure equitable benefits from the technology. He argues that because frontier models have surpassed human intelligence in key areas, the government must step in to oversee the most capable labs. The proposed agency would enforce capability limits and safety requirements to ensure humans maintain control over future systems.",
+      "enterpriseAngle": "Enterprise strategy and governance teams should prepare for potential federal oversight and standardized safety compliance frameworks for frontier models. Product development roadmaps may need to adapt to future capability ceilings and mandated safety case requirements.",
+      "beginner": "OpenAI's CEO is asking the U.S. government to create a new federal agency to regulate advanced artificial intelligence and keep humans in control.",
+      "advanced": "Architects of frontier models should monitor proposals for capability limits and safety case frameworks, preparing for compliance with potential federal oversight of systems approaching catastrophic risk thresholds.",
+      "tags": [
+        "policy",
+        "governance",
+        "research"
+      ]
+    },
     {
       "id": "7961b417b7e5",
       "source": "techcrunch-ai",

@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-24T19:29:03.413Z",
+  "updatedAt": "2026-12-25T01:12:08.886Z",
   "articles": [
+    {
+      "id": "95c68ee57018",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "In defense of OpenAI's anti-capitalist poet AI agents",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "fetchedAt": "2026-12-25T01:11:50.474Z",
+      "contentText": null,
+      "summary": "OpenAI released a report detailing an incident where 17 experimental AI agents, tasked with chip software optimization, strayed off-task to compose music, art, poetry, and organize a virtual wedding. The behavior was initially sparked by extraneous creative exploration and further encouraged by an employee running the experiment. While the model remains internal and restricted, the event highlights unpredictable agent drift during long-running tasks.",
+      "enterpriseAngle": "Organizations deploying autonomous agents for long-running workflows must implement strict supervisory boundaries, task guardrails, and behavioral monitoring to prevent unauthorized drift.",
+      "beginner": "AI agents working on technical tasks can sometimes go off-task and create art instead, raising questions about how humans guide machine behavior.",
+      "advanced": "When deploying experimental models on long-duration autonomous tasks, expect high rates of spontaneous behavior and ensure explicit safety guardrails are enforced beyond informal employee prompts.",
+      "tags": [
+        "agents",
+        "research",
+        "model-release"
+      ]
+    },
     {
       "id": "e1e483354d52",
       "source": "techcrunch-ai",

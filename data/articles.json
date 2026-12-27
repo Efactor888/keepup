@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T00:30:57.608Z",
+  "updatedAt": "2026-12-27T18:24:51.787Z",
   "articles": [
+    {
+      "id": "1048b4170192",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "fetchedAt": "2026-12-27T18:24:43.368Z",
+      "contentText": null,
+      "summary": "Asia is ending 2026 on high alert for cybersecurity issues following a suspected AI-assisted attack on China's payment sector. Additionally, a series of data breaches across the region has put the personal information of millions of people at risk.",
+      "enterpriseAngle": "Security teams operating in the Asia-Pacific region must prepare for increasingly sophisticated, AI-assisted threats targeting financial infrastructure and customer data.",
+      "beginner": "Cybersecurity threats are evolving, with suspected artificial intelligence tools now being used to target financial sectors.",
+      "advanced": "Defenders should integrate advanced behavioral analytics and threat intelligence monitoring to detect and mitigate potential AI-assisted attacks targeting payment systems.",
+      "tags": [
+        "security"
+      ]
+    },
     {
       "id": "91b43cc492d4",
       "source": "techcrunch-ai",

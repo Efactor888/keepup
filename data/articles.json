@@ -1,6 +1,84 @@
 {
-  "updatedAt": "2026-12-28T00:51:22.353Z",
+  "updatedAt": "2026-12-28T23:17:12.124Z",
   "articles": [
+    {
+      "id": "c9f18b4d6afc",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "fetchedAt": "2026-12-28T23:16:37.610Z",
+      "contentText": null,
+      "summary": "While tech job cuts rose in 2026, the primary impact fell on junior programmers as companies adopted AI tools, while hiring for senior staff and server maintenance remained stable. Meanwhile, the rapid surge in software vulnerabilities has driven a heavy demand for security patching. Consequently, employment for information security analysts is projected to grow significantly over the coming decade.",
+      "enterpriseAngle": "Organizations must prepare for a massive surge in software vulnerabilities driven by AI-accelerated development and attacks, necessitating robust automated triage and expanded security headcount to combat panic patching.",
+      "beginner": "While AI is reducing hiring for junior programmers, it is simultaneously creating a major surge in software security vulnerabilities that will require many more cybersecurity professionals.",
+      "advanced": "With the National Vulnerability Database logging over 107,000 software flaws through November 2026, security teams must deploy AI-driven prioritization frameworks to effectively manage patch fatigue and outpace automated threats.",
+      "tags": [
+        "security",
+        "workforce"
+      ]
+    },
+    {
+      "id": "0b23b08d87a7",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "fetchedAt": "2026-12-28T23:16:37.610Z",
+      "contentText": null,
+      "summary": "OpenAI and Anthropic are debating whether tracking a word-guessing metric called perplexity could help safely pace AI development across the industry. While perplexity effectively tracks a model's surprise level and overall capability growth during training, researchers have found blind spots and inconsistencies when trying to compare scores across different labs. This metric could offer policymakers a more direct way to gauge model advancement compared to older measures like computing power, but significant alignment and measurement hurdles remain.",
+      "enterpriseAngle": "Enterprise and security teams should monitor how industry-wide standardization on training metrics like perplexity might eventually influence regulatory compliance and model release cadences.",
+      "beginner": "Perplexity is a measure of how well an AI predicts the next word in a text, which researchers are studying as a way to track and potentially limit rapid AI advancements.",
+      "advanced": "Evaluate the viability of pretraining loss curves as a leading indicator of capability jumps while accounting for cross-lab calibration challenges and unreleased model discrepancies.",
+      "tags": [
+        "research",
+        "policy",
+        "benchmark"
+      ]
+    },
+    {
+      "id": "85c63f7564c7",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "fetchedAt": "2026-12-28T23:16:37.610Z",
+      "contentText": null,
+      "summary": "As major AI labs expand into application software, startup founders worry their products will be rendered obsolete. However, industry experts at TechCrunch Disrupt argue that startups can still thrive by maintaining hyper-focus, targeting niche audiences, and focusing on execution over permanent moats. Rather than fearing competition, founders should build defensible workflows, integrate lab technologies, and continually reinvent their offerings.",
+      "enterpriseAngle": "Enterprise product and security teams must evaluate whether their tools rely on easily absorbed features or deeply integrated, compliant workflows. Focusing on execution speed, complex permissions, and domain-specific value is critical when operating alongside rapidly evolving foundation models.",
+      "beginner": "Even when tech giants build similar products, focused startups can still succeed by moving fast, solving niche problems, and executing better.",
+      "advanced": "Prioritize execution velocity and complex workflow integration over static data moats, recognizing that foundational lab capabilities can be leveraged as customer acquisition channels rather than strictly viewed as existential threats.",
+      "tags": [
+        "enterprise",
+        "product",
+        "research"
+      ]
+    },
+    {
+      "id": "1710eb37c656",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "fetchedAt": "2026-12-28T23:16:35.515Z",
+      "contentText": null,
+      "summary": "Google is introducing new features in Search and AI Mode to help users achieve their 2027 resolutions. The updates connect tools like Google Wallet, Calendar, and Canvas to assist with budgeting, workout planning, booking local activities, learning languages, planning trips, and cooking at home. These features aim to turn personal goals into actionable, organized plans.",
+      "enterpriseAngle": "This consumer-facing product update highlights how deeply integrated multimodal AI assistants and cross-platform data connectivity are becoming within search interfaces. Enterprise product teams should note the emphasis on workflow automation and third-party app integration.",
+      "beginner": "Google Search now includes AI-powered tools to help you plan workouts, budget money, learn languages, and organize your daily goals.",
+      "advanced": "Evaluate the design patterns of using Search AI Mode as an orchestration layer connecting fragmented consumer services like Google Wallet, Calendar, and third-party APIs via conversational prompts.",
+      "tags": [
+        "product",
+        "agents"
+      ]
+    },
     {
       "id": "d8e8d9067c21",
       "source": "techcrunch-ai",

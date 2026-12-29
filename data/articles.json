@@ -1,6 +1,89 @@
 {
-  "updatedAt": "2026-12-28T23:17:12.124Z",
+  "updatedAt": "2026-12-29T20:42:08.886Z",
   "articles": [
+    {
+      "id": "55697b2014a8",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "fetchedAt": "2026-12-29T20:41:28.143Z",
+      "contentText": null,
+      "summary": "Nvidia has significantly expanded its influence across the artificial intelligence industry by participating in hundreds of venture deals and backing major AI startups since 2023. Despite recent leadership controversies and a decline in its stock price, the company remains a dominant investor in massive funding rounds for key AI labs, developers, and infrastructure providers. The future pace of Nvidia's investments remains uncertain as the company evaluates its commitments moving forward.",
+      "enterpriseAngle": "Enterprise technology teams should closely monitor how potential shifts in Nvidia's investment strategy and leadership turmoil could impact the valuation, stability, and roadmap of major AI ecosystem partners.",
+      "beginner": "Nvidia is not only the leading maker of chips for artificial intelligence, but it is also one of the most prolific financial backers of major AI startups.",
+      "advanced": "Track Nvidia's corporate venture pace and evolving equity stakes across foundational model developers to anticipate strategic shifts in hardware availability and ecosystem dependencies.",
+      "tags": [
+        "funding",
+        "enterprise",
+        "partnership",
+        "model-release"
+      ]
+    },
+    {
+      "id": "6f15d55e0362",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "fetchedAt": "2026-12-29T20:41:28.143Z",
+      "contentText": null,
+      "summary": "Industry predictions for 2027 indicate that using artificial intelligence will become cheaper, while building it will become more expensive. This shift is expected to cause infrastructure consolidation and put pressure on the pricing power of frontier labs.",
+      "enterpriseAngle": "Organizations can anticipate lower costs for deploying AI intelligence, while developers and infrastructure teams must navigate higher capital expenditures and consolidation among providers.",
+      "beginner": "Using AI is expected to get cheaper over time, but building the underlying technology will cost more.",
+      "advanced": "Anticipate margin compression for frontier model providers and adjust cloud expenditure forecasts as infrastructure consolidation reshapes pricing dynamics in 2027.",
+      "tags": [
+        "infrastructure",
+        "enterprise",
+        "product"
+      ]
+    },
+    {
+      "id": "0a64d9598dfb",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "fetchedAt": "2026-12-29T20:41:26.070Z",
+      "contentText": null,
+      "summary": "Google published a month-by-month recap of its major product, hardware, and model announcements throughout 2026. The list highlights rapid rollouts of new Gemini models like Titanium and Helium, Gemma open-source releases, upgraded hardware including eighth-generation TPUs, and extensive AI integrations across Workspace, Chrome, and Android 17.",
+      "enterpriseAngle": "Organizations can leverage Google's continuous 2026 rollout of specialized Gemini models, eighth-generation TPUs, and advanced agentic tools to scale internal workflows and cloud infrastructure. Enterprise architecture teams should review the expanded model lineup and hardware capabilities to optimize deployment strategies for high-performance inference and training.",
+      "beginner": "Google recapped its biggest AI updates of 2026, showcasing a year filled with new Gemini models, upgraded apps, and faster hardware.",
+      "advanced": "Review the full suite of 2026 model releases—ranging from Gemini 3.7 Flash and Gemma 4 to specialized variants like Gemini Robotics ER 2 and TPU 8i/8t infrastructure—to evaluate their impact on current production pipelines.",
+      "tags": [
+        "model-release",
+        "enterprise",
+        "infrastructure",
+        "product"
+      ]
+    },
+    {
+      "id": "5b47fd950137",
+      "source": "google-ai",
+      "sourceName": "Google AI",
+      "tier": "realtime",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "fetchedAt": "2026-12-29T20:41:26.070Z",
+      "contentText": null,
+      "summary": "Google announced a major wave of AI updates in December 2026, featuring new models focused on efficiency, cybersecurity, and creative tasks. Highlights include Gemini Helium for high-speed business workflows, Gemini Titanium for advanced cybersecurity defense, and specialized tools like Nano Banana 3 for image editing and Lyria 4 for music production.",
+      "enterpriseAngle": "Enterprise teams can leverage high-efficiency models like Gemini Helium to lower operational costs and latency, while security groups can deploy frontier models like Gemini Titanium to proactively uncover critical software vulnerabilities.",
+      "beginner": "Google released a variety of new AI tools in December 2026, including models that make writing code cheaper, editing images more precise, and conversing in real-time more natural.",
+      "advanced": "Integrate Gemini Helium into multi-step business workflows to leverage its top-tier intelligence while reducing output token consumption by over 40%, and evaluate Gemini Titanium for automated vulnerability detection via approved partner tiers.",
+      "tags": [
+        "model-release",
+        "security",
+        "enterprise",
+        "product"
+      ]
+    },
     {
       "id": "c9f18b4d6afc",
       "source": "techcrunch-ai",

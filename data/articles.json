@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-29T20:42:08.886Z",
+  "updatedAt": "2026-12-30T01:49:48.228Z",
   "articles": [
+    {
+      "id": "674dbfc108e9",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "fetchedAt": "2026-12-30T01:49:17.775Z",
+      "contentText": null,
+      "summary": "Private remarks made by Meta's chief AI officer, Wang, contrast sharply with the company's public messaging regarding artificial intelligence. In a recording obtained by The New York Times, Wang suggested that AI could outperform humans in business creation, potentially hollow out the economy, and necessitate wealth redistribution by governments. Wang later apologized on X for offensive language used during the talk, while arguing that his comments were taken out of context.",
+      "enterpriseAngle": "Enterprise leaders must balance public optimism about AI workforce empowerment with internal strategic planning for potential macroeconomic disruption and labor shifts.",
+      "beginner": "While Meta publicly claims AI will empower workers, a leaked private talk from its chief AI officer suggests the technology could drastically reshape the economy and outpace human businesses.",
+      "advanced": "Factor potential macroeconomic labor shifts and aggressive automation timelines into enterprise risk assessments, looking beyond short-term productivity gains.",
+      "tags": [
+        "policy",
+        "workforce"
+      ]
+    },
+    {
+      "id": "9344b62c8f33",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "fetchedAt": "2026-12-30T01:49:17.775Z",
+      "contentText": null,
+      "summary": "TechCrunch reviewed its top investigative scoops and reports from 2026, covering major developments across cybersecurity, AI hardware funding, startup metrics, and autonomous vehicles. Key highlights included investigations into a defense contractor leaking hacking tools, semiconductor startup Positron raising hundreds of millions, and pervasive inflation of annual recurring revenue metrics among AI startups. Additional reporting examined legal challenges facing AI companies over user safety and ongoing friction between autonomous taxi fleets and emergency responders.",
+      "enterpriseAngle": "Enterprise security and product development teams must maintain rigorous due diligence when evaluating startup vendors and financial health, given widespread industry practices like inflated ARR reporting. Furthermore, rising legal scrutiny and liability risks surrounding AI safety failures emphasize the need for robust risk monitoring and governance controls.",
+      "beginner": "TechCrunch highlighted its best investigative reports from 2026, revealing hidden stories about startup financing, AI safety lawsuits, and cybersecurity breaches.",
+      "advanced": "Audit internal valuation metrics and vendor risk assessment processes to account for widespread ARR inflation and emerging product liability precedents in the AI ecosystem.",
+      "tags": [
+        "enterprise",
+        "funding",
+        "security",
+        "product"
+      ]
+    },
+    {
+      "id": "3893ff1c073a",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "fetchedAt": "2026-12-30T01:49:17.775Z",
+      "contentText": null,
+      "summary": "Chinese electric vehicle maker XPeng expects its humanoid robotics business to become more profitable than its automotive division within three to four years. The company plans to begin mass production of its IRON humanoid robot in January 2027, leveraging shared autonomous driving and physical AI technologies. XPeng is initially targeting commercial customers for tasks like greeting visitors and assisting shoppers before expanding globally.",
+      "enterpriseAngle": "Product development teams leveraging physical AI can cross-pollinate architectures between autonomous vehicles and robotics, as shared stacks like VLA systems and custom chips accelerate hardware-software co-design.",
+      "beginner": "Electric vehicle maker XPeng is preparing to mass-produce humanoid robots that share core AI technologies with its cars.",
+      "advanced": "Utilize shared physical AI architectures and custom inference chips across distinct form factors to streamline multi-modal training and reduce R&D cycles for robotic hardware.",
+      "tags": [
+        "product",
+        "hardware",
+        "enterprise"
+      ]
+    },
     {
       "id": "55697b2014a8",
       "source": "techcrunch-ai",
@@ -47486,26 +47546,6 @@
         "infrastructure",
         "product",
         "enterprise"
-      ]
-    },
-    {
-      "id": "5c14792446f5",
-      "source": "xai",
-      "sourceName": "xAI (Grok)",
-      "tier": "realtime",
-      "title": "Introducing Grok Business and Grok Enterprise The best assistant in the world is now Enterprise ready. Dec 30, 2025",
-      "url": "https://x.ai/news/grok-business",
-      "publishedAt": "2025-12-30",
-      "fetchedAt": "2026-07-03T03:06:51.706Z",
-      "contentText": null,
-      "summary": "xAI has launched Grok Business and Grok Enterprise, offering AI assistant capabilities tailored for organizational use. These new tiers provide enhanced security, privacy, and administrative features, including data isolation and integration with company tools like Google Drive. Grok Business is for small to medium teams, while Grok Enterprise adds custom SSO and directory sync for larger organizations.",
-      "enterpriseAngle": "Enterprise security and product development teams can leverage Grok Business and Enterprise for secure AI integration, with features like no data training, customer-managed encryption keys, and permission-aware access to internal documents. This allows for the development of AI-powered workflows that respect existing access controls and data privacy requirements.",
-      "beginner": "Grok Business and Enterprise are new versions of the Grok AI assistant designed specifically for companies, making it easier and safer for employees to use AI with their work information.",
-      "advanced": "Implement Grok Enterprise with Vault for critical applications to ensure data isolation, application-level encryption, and customer-managed encryption keys, thereby enhancing data governance and compliance within your enterprise AI strategy.",
-      "tags": [
-        "enterprise",
-        "product",
-        "security"
       ]
     }
   ]

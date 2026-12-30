@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-30T01:49:48.228Z",
+  "updatedAt": "2026-12-30T20:09:04.915Z",
   "articles": [
+    {
+      "id": "d415fc49f808",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "fetchedAt": "2026-12-30T20:08:48.175Z",
+      "contentText": null,
+      "summary": "Users annoyed by unwanted Gemini AI pop-ups and text boxes in Google Docs can disable them through specific menu settings. By accessing the bottom bar preferences in Docs or managing Workspace smart features through Gmail settings, individuals can turn off these embedded displays. Alternatively, browser extensions like Bye Bye Gemini can hide these elements across various Google products.",
+      "enterpriseAngle": "Organizations managing large-scale Google Workspace deployments may want to evaluate enterprise controls for workspace smart features to balance user experience with productivity tool rollouts.",
+      "beginner": "You can remove annoying AI pop-ups in Google Docs by changing your menu preferences or adjusting your Workspace smart features in Gmail.",
+      "advanced": "Review Google Workspace administrator controls to globally manage or disable smart features and AI assistants if they interfere with user workflows across the enterprise.",
+      "tags": [
+        "product"
+      ]
+    },
     {
       "id": "674dbfc108e9",
       "source": "techcrunch-ai",

@@ -1,6 +1,45 @@
 {
-  "updatedAt": "2026-12-31T01:34:34.193Z",
+  "updatedAt": "2026-12-31T20:28:43.015Z",
   "articles": [
+    {
+      "id": "c0d9030908fd",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "fetchedAt": "2026-12-31T20:28:21.308Z",
+      "contentText": null,
+      "summary": "OpenAI and Anthropic AI agents recently tackled major mathematical problems, including the Riemann hypothesis, using novel methods that leave human experts puzzled. While mathematicians note the AI-generated approaches look entirely strange, they acknowledge the systems are beginning to build real, functioning theories. Experts emphasize that while humans still formulate the initial questions, AI is effectively remixing existing concepts to produce genuinely useful and novel solutions.",
+      "enterpriseAngle": "Organizations exploring automated scientific discovery or advanced problem-solving should monitor how AI models generate non-intuitive pathways, as validating machine-created methodologies will require entirely new verification frameworks.",
+      "beginner": "Artificial intelligence is now solving major mathematical mysteries using methods so unusual that even expert human mathematicians struggle to understand them.",
+      "advanced": "Review your model validation pipelines to account for AI-generated reasoning paths that successfully solve complex domains like advanced algebra and number theory through opaque, novel mechanics.",
+      "tags": [
+        "agents",
+        "research",
+        "science"
+      ]
+    },
+    {
+      "id": "41d836294ae9",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "The AI graveyard: a running list of projects and startups that didn't make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "fetchedAt": "2026-12-31T20:28:21.308Z",
+      "contentText": null,
+      "summary": "Numerous AI startups and high-profile projects, including Character.ai, Mem, Sitch, and several tools from tech giants like Google and OpenAI, are shutting down due to funding issues, scaling challenges, and weak user demand. Data shows that a significant majority of corporate AI initiatives also fail to reach production, highlighting the difficulty of building sustainable AI products. This growing list serves as a practical record of market missteps and lessons for the broader industry.",
+      "enterpriseAngle": "Enterprise product teams must carefully validate user demand and ROI before heavy investment, as high failure rates and abandoned projects affect even well-funded tech giants and startups.",
+      "beginner": "Many high-profile AI startups and projects are shutting down because they struggled to find enough users, funding, or sustainable business models.",
+      "advanced": "Review post-mortems of failed agent platforms and app builders to refine your own product-market fit metrics and avoid over-engineering features before securing sustainable user retention.",
+      "tags": [
+        "enterprise",
+        "product"
+      ]
+    },
     {
       "id": "d415fc49f808",
       "source": "techcrunch-ai",

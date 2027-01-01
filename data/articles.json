@@ -1,6 +1,25 @@
 {
-  "updatedAt": "2027-01-01T01:50:30.230Z",
+  "updatedAt": "2027-01-01T20:45:49.396Z",
   "articles": [
+    {
+      "id": "ade22c93c6bf",
+      "source": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "tier": "daily",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "fetchedAt": "2027-01-01T20:45:37.119Z",
+      "contentText": null,
+      "summary": "Quitting social media can be difficult, but users who want to keep using these platforms can take active steps to regain control of their feeds. By adjusting settings and preferences, people can make social media algorithms work better for their actual interests.",
+      "enterpriseAngle": "Organizations should note how consumer demand for algorithm control highlights the broader need for transparent, user-customizable AI systems in enterprise applications.",
+      "beginner": "You can take control of what you see on social media by actively managing your feed settings instead of letting the algorithm decide everything for you.",
+      "advanced": "Analyze user sentiment regarding algorithmic personalization to inform the design of transparent, configurable preference controls in recommendation systems.",
+      "tags": [
+        "consumer",
+        "product"
+      ]
+    },
     {
       "id": "c0d9030908fd",
       "source": "techcrunch-ai",
